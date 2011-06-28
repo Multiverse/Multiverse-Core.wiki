@@ -1,4 +1,4 @@
-# Welcome to the Multiverse-Core (Multiverse 2) wiki!
+# Welcome to the Multiverse 2 wiki!
 
 Here is where you'll find all the help you need using the coolest world management plugin for Bukkit.
 
