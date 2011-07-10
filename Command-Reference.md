@@ -3,7 +3,9 @@
 2. [List Command](#list)
 3. [Information Command](#info)
 4. [Create Command](#create)
-4. [Import Command](#import)
+5. [Import Command](#import)
+6. [Reload Command](#reload)
+7. [Set Spawn Command](#setspawn)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -177,6 +179,25 @@ Reloads worlds.yml and config.yml
 `multiverse.reload`   
 **DOES** require OP
 #### Details:
-The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values.
+The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the [[`/mvmodify` command]]
+
+[Back to Top](#top)
+
+## <a name="setspawn"></a>Set Spawn Command
+#### Description:
+Sets the respawn point for the current world.
+#### Usage:
+`/mvsetspawn`
+#### Examples:
+`/mvsetspawn`
+#### Aliases:
+`/mvsetspawn`   
+`/mvss`   
+`/mv set spawn`
+#### Permission:
+`multiverse.world.spawn.set`   
+**DOES** require OP
+#### Details:
+The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mvsetspawn` and it's set. To go to the spawn you can use `/mvspawn`.
 
 [Back to Top](#top)
