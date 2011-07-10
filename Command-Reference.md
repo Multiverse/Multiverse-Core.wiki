@@ -3,6 +3,7 @@
 2. [List Command](#list)
 3. [Information Command](#info)
 4. [Create Command](#create)
+4. [Import Command](#import)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -11,7 +12,7 @@ In Multiverse 2, we have included a handy new help system. To access this help, 
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
-Whenever reading this wiki or the ingame `/mv` help, you should remember that items in __ALL CAPPS__ should be replaced with a variable. Items in lowercase should be typed exactly how they appear. 
+Whenever reading this wiki or the in game `/mv` help, you should remember that items in __ALL CAPPS__ should be replaced with a variable. Items in lowercase should be typed exactly how they appear. 
 #### Optional vs. Required Params
 Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly braces (`{}`) are __REQUIRED__ 
 #### Simple command example
@@ -82,12 +83,12 @@ Creates a new world and loads it.
 `/mvcreate my_world NORMAL`
 `/mvcreate my_hell NETHER`
 `/mvcreate my_cloud_world SKYLANDS`   
-`/mvcreate "My World with spaces in the name" NORMAL`[*](#spacesnote)   
-`/mvcreate "My Seed World" NORMAL -s gargamel`[*](#spacesnote)   
-`/mvcreate "My Seed World" NORMAL -s "Seed With Spaces!"`[*](#spacesnote)   
+`/mvcreate "My World with spaces in the name" NORMAL`[\*\*\*](#spacesnote)   
+`/mvcreate "My Seed World" NORMAL -s gargamel`[\*\*\*](#spacesnote)   
+`/mvcreate "My Seed World" NORMAL -s "Seed With Spaces!"`[\*\*\*](#spacesnote)   
 `/mvcreate moon NORMAL -g BukkitFullOfMoon`   
-`/mvcreate "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone`   
-`/mvcreate "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel`   
+`/mvcreate "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone`[\*\*\*](#spacesnote)   
+`/mvcreate "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel`[\*\*\*](#spacesnote)   
 #### Aliases:
 `/mvcreate ...`   
 `/mvc ...`   
@@ -96,11 +97,11 @@ Creates a new world and loads it.
 `multiverse.world.create`   
 **DOES** require OP
 #### Details:
-The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **ingame** by using the `/mvmodify` command. Please see the appropreate section below for [Seeds](#seeds) or [Custom Generators](#generators).
+The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the `/mvmodify` command. Please see the appropriate section below for [Seeds](#seeds) or [Custom Generators](#generators).
 
 
-##### Required Params
-When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using `/mvenv`. Your world names CAN have spaces.[*](#spacesnote)
+##### World Name and Environment
+When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using `/mvenv`. Your world names **CAN** have spaces.[\*\*\*](#spacesnote)
 
 ##### <a name="seeds"></a>Seeds
 You can create a world with a custom seed by adding `-s SEEDNAME` after the 2 required params. Here is an example that creates the famed gargamel world and names it mountain\_world:
@@ -127,11 +128,36 @@ OR
 
 `/mvcreate hell_lake NORMAL -g WaterWorlds:LavaLakes`
 
-#### <a name="spacesnote"></a>A note about spaces in world names:
+#### <a name="spacesnote"></a>\*\*\*A note about spaces in world names:
 You should know that if you decide to use spaces in your world name that whenever people want to use `/mvtp`, `/mvmodify` or any command that takes the world name as a param, they will have to surround the name in quotes, like so:
 
 `/mvtp "My world name with spaces"`
 
 `/mvtp My world name with spaces` will NOT work.
+
+[Back to Top](#top)
+
+## <a name="import"></a>Import Command
+#### Description:
+Imports an existing world folder.
+#### Usage:
+`/mvimport {NAME} {ENV} [GENERATOR[:ID]]`
+#### Examples:
+`/mvimport my_world NORMAL`
+`/mvimport my_hell NETHER`
+`/mvimport my_cloud_world SKYLANDS`   
+`/mvimport "My World with spaces in the name" NORMAL`[\*\*\*](#spacesnote)   
+`/mvimport moon NORMAL -g BukkitFullOfMoon`
+#### Aliases:
+`/mvimport ...`   
+`/mvi ...`   
+`/mv import ...`
+#### Permission:
+`multiverse.world.import`   
+**DOES** require OP
+#### Details:
+The import command is almost identical to the create command apart from the fact that it is used to import a world folder that already exists. Since the world already exists, you cannot apply a new seed to it, however currently you **MUST** provide the correct environment **AND** Generator for the imported world. If you do not, bad things will happen to your world. We are working to remove these requirements. For this command you do NOT need the `-g GENERATOR` and in fact you will reicieve an error message if you provide the `-g`.
+
+Worlds in folders are a [todo item](https://github.com/Herocraft/Multiverse-Core/issues/34). When that item gets completed, this message should be removed.
 
 [Back to Top](#top)
