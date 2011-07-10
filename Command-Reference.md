@@ -156,8 +156,27 @@ Imports an existing world folder.
 `multiverse.world.import`   
 **DOES** require OP
 #### Details:
-The import command is almost identical to the create command apart from the fact that it is used to import a world folder that already exists. Since the world already exists, you cannot apply a new seed to it, however currently you **MUST** provide the correct environment **AND** Generator for the imported world. If you do not, bad things will happen to your world. We are working to remove these requirements. For this command you do NOT need the `-g GENERATOR` and in fact you will reicieve an error message if you provide the `-g`.
+The import command is almost identical to the create command apart from the fact that it is used to import a world folder that already exists. Since the world already exists, you cannot apply a new seed to it, however currently you **MUST** provide the correct environment **AND** Generator for the imported world. If you do not, bad things will happen to your world. We are working to remove these requirements. For this command you do NOT need the `-g GENERATOR` and in fact you will receive an error message if you provide the `-g`.
 
 Worlds in folders are a [todo item](https://github.com/Herocraft/Multiverse-Core/issues/34). When that item gets completed, this message should be removed.
+
+[Back to Top](#top)
+
+## <a name="reload"></a>Reload Command
+#### Description:
+Reloads worlds.yml and config.yml
+#### Usage:
+`/mvreload`
+#### Examples:
+`/mvreload`
+#### Aliases:
+`/mvreload`   
+`/mvr`   
+`/mv reload`
+#### Permission:
+`multiverse.reload`   
+**DOES** require OP
+#### Details:
+The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values.
 
 [Back to Top](#top)
