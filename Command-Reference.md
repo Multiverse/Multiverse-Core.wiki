@@ -6,6 +6,9 @@
 5. [Import Command](#import)
 6. [Reload Command](#reload)
 7. [Set Spawn Command](#setspawn)
+8. [Coordinate Command](#coord)
+9. [Teleport Command](#teleport)
+10. [Who Command](#who)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -199,5 +202,63 @@ Sets the respawn point for the current world.
 **DOES** require OP
 #### Details:
 The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mvsetspawn` and it's set. To go to the spawn you can use `/mvspawn`.
+
+[Back to Top](#top)
+
+## <a name="coord"></a>Coordinate Command
+#### Description:
+Displays your current coordinates.
+#### Usage:
+`/mvcoord`
+#### Examples:
+`/mvcoord`
+#### Aliases:
+`/mvcoord`   
+`/mv coord`
+#### Permission:
+`multiverse.world.coord`   
+Does **NOT** require OP
+#### Details:
+This command simply displays where you are and where you're looking. Useful for debugging.
+
+[Back to Top](#top)
+
+## <a name="teleport"></a>Teleport Command
+#### Description:
+Allows you to teleport to a different world
+#### Usage:
+`/mvtp [PLAYER] {WORLD}`
+#### Examples:
+`/mvtp world`   
+`/mvtp Rigby90 world_nether`
+#### Aliases:
+`/mvtp`   
+`/mv tp`
+#### Permission:
+`multiverse.world.tp.self`   
+`multiverse.world.tp.other`      
+**DOES** require OP (for both self and other)
+#### Details:
+The teleport command allows you to teleport yourself or others to a specified world. There are 2 different permissions associated with this command, `self` and `other` allowing you to teleport yourself and others, respectively. Even if you have the `tp.other` permission, you can only teleport people to worlds where **YOU** can go yourself. This will allow you to teleport a player to a world that they themselves cannot go to, as long as you have the permission to do so.
+
+[Back to Top](#top)
+
+## <a name="who"></a>Who Command
+#### Description:
+Displays who is in which world(s)
+#### Usage:
+`/mvwho [WORLD]`
+#### Examples:
+`/mvwho`   
+`/mvwho world_nether`
+#### Aliases:
+`/mvwho`   
+`/mvw`   
+`/mv who`
+#### Permission:
+`multiverse.world.list.who`         
+Does **NOT** require OP
+#### Details:
+Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter.
 
 [Back to Top](#top)
