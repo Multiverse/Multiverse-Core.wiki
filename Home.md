@@ -7,4 +7,4 @@ Here's some essential reading for you:
  * Multiverse 2 vs Multiverse 1: [[What's changed]]
  * Brief [[Multiverse-Core Tutorial]]
  * The [[Plugins of Multiverse 2]]
- * [[Command Reference]]
+ * A complete [[Command Reference]]
