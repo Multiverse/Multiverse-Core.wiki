@@ -10,11 +10,14 @@
 9. [Teleport Command](#teleport)
 10. [Who Command](#who)
 11. [Spawn Command](#spawn)
+11. [Unload Command](#unload)
+11. [Remove Command](#remove)
+11. [Delete Command](#delete)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
-`/mv`
+[`/mv`](#help)
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
@@ -24,16 +27,16 @@ Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly brac
 #### Simple command example
 Let's look at a simple one first:
 
-`/mvinfo [WORLD]`
+[`/mvinfo [WORLD]`](#info)
 
-This means that this command has one optional parameter, meaning you could type `/mvinfo` __or__ `/mvinfo world`. Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
+This means that this command has one optional parameter, meaning you could type [`/mvinfo`](#info) __or__ [`/mvinfo world`](#info). Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
 #### Complex command example
 Let's look at the most complex example:   
-_NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's actual documentation._
+_NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's [actual documentation](#create)._
 
-`/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]`
+[`/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]`](#create)
 
-At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a seed you must add `-s gargamel` to the command string. If you want a generator the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [Create Command reference](#create)
+At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [seed](#seed) you must add `-s gargamel` to the command string. If you want a [generator](#generator) the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [Create Command reference](#create)
 
 ## <a name="list"></a>List Command
 #### Description:
@@ -103,7 +106,7 @@ Creates a new world and loads it.
 `multiverse.world.create`   
 **DOES** require OP
 #### Details:
-The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the `/mvmodify` command. Please see the appropriate section below for [Seeds](#seeds) or [Custom Generators](#generators).
+The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the [`/mvmodify`](#modify) command. Please see the appropriate section below for [Seeds](#seeds) or [Custom Generators](#generators).
 
 
 ##### World Name and Environment
@@ -170,7 +173,7 @@ Worlds in folders are a [todo item](https://github.com/Herocraft/Multiverse-Core
 
 ## <a name="reload"></a>Reload Command
 #### Description:
-Reloads worlds.yml and config.yml
+Reloads worlds.yml and config.yml.
 #### Usage:
 `/mvreload`
 #### Examples:
@@ -183,7 +186,7 @@ Reloads worlds.yml and config.yml
 `multiverse.reload`   
 **DOES** require OP
 #### Details:
-The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the [[`/mvmodify` command]]
+The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the [`/mvmodify`](#modify) command
 
 [Back to Top](#top)
 
@@ -226,7 +229,7 @@ This command simply displays where you are and where you're looking. Useful for 
 
 ## <a name="teleport"></a>Teleport Command
 #### Description:
-Allows you to teleport to a different world
+Allows you to teleport to a different world.
 #### Usage:
 `/mvtp [PLAYER] {WORLD}`
 #### Examples:
@@ -246,7 +249,7 @@ The teleport command allows you to teleport yourself or others to a specified wo
 
 ## <a name="who"></a>Who Command
 #### Description:
-Displays who is in which world(s)
+Displays who is in which world(s).
 #### Usage:
 `/mvwho [WORLD]`
 #### Examples:
@@ -266,7 +269,7 @@ Displays who is currently in which worlds. If you want to see who is in a specif
 
 ## <a name="spawn"></a>Spawn Command
 #### Description:
-Teleports you to the spawn
+Teleports you to the spawn.
 #### Usage:
 `/mvspawn [PLAYER]`
 #### Examples:
@@ -282,5 +285,69 @@ Teleports you to the spawn
 **DOES** require OP (for both self and other)
 #### Details:
 Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world please see [`/mvtp`](#teleport). This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
+
+[Back to Top](#top)
+
+## <a name="unload"></a>Unload Command
+#### Description:
+Unloads a world from the Bukkit server.
+#### Usage:
+`/mvunload {WORLD}`
+#### Examples:
+`/mvunload world`
+#### Aliases:
+`/mvunload ...`   
+`/mv unload ...`
+#### Permission:
+`multiverse.world.unload`   
+**DOES** require OP
+#### Details:
+This command will **ONLY** unload the world from the server. It does **NOT** remove it from the Multiverse Configs OR delete the world folder.
+
+See also: [`/mvremove`](#remove) and [`/mvdelete`](#delete)
+
+[Back to Top](#top)
+
+## <a name="remove"></a>Remove Command
+#### Description:
+Unloads a world from the Bukkit server and removes it from the MV configs.
+#### Usage:
+`/mvremove {WORLD}`
+#### Examples:
+`/mvremove world`
+#### Aliases:
+`/mvremove ...`   
+`/mv remove ...`
+#### Permission:
+`multiverse.world.remove`   
+**DOES** require OP
+#### Details:
+This command will unload the world from the server **AND** remove it from the Multiverse Configs. It will **NOT** delete the world folder.
+
+See also: [`/mvunload`](#unload) and [`/mvdelete`](#delete)
+
+[Back to Top](#top)
+
+## <a name="delete"></a>Delete Command
+#### Description:
+Unloads a world from the Bukkit server, removes it from the MV configs **AND** _DELETES_ the world folder.
+#### Usage:
+`/mvdelete {WORLD}`
+#### Examples:
+`/mvdelete world`
+#### Aliases:
+`/mvdelete ...`   
+`/mv delete ...`
+#### Permission:
+`multiverse.world.delete`   
+**DOES** require OP
+#### Details:
+This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires `/mvconfirm`. Here is an example usage of `/mvdelete`
+
+`/mvdelete world`
+
+\*You now have 10 seconds to type `/mvconform` or the world will **NOT** be deleted.\*
+
+See also: [`/mvunload`](#unload) and [`/mvremove`](#remove)
 
 [Back to Top](#top)
