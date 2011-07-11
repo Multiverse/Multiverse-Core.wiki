@@ -408,7 +408,7 @@ If you specify the first parameter as `all` All worlds will be purged of the spe
 The modify command has been documented as 4 separate commands. Please see the links below.
 #### Usage:
 [`/mvmodify set ...`](#modify_set)   
-[`/mvmodify add ...`](#modify_add_remove)   
+[`/mvmodify add ...`](#modify_addremove)   
 [`/mvmodify remove ...`](#modify_addremove)   
 [`/mvmodify clear ...`](#modify_clear)
 
@@ -420,12 +420,12 @@ Modifies a world's variable
 #### Usage:
 `/mvmodify set {PROPERTY} {VALUE} [WORLD]`
 #### Examples:
-`/mvmodify set animals false`
+`/mvmodify set animals false`   
 `/mvmodify set pvp true world`
 #### Aliases:
-`/mvmodify set ...`
-`/mv modify set ...`
-`/mvm set ...`
+`/mvmodify set ...`   
+`/mv modify set ...`   
+`/mvm set ...`   
 `/mvmset ...`
 #### Permission:
 `multiverse.world.modify`   
@@ -456,8 +456,8 @@ Adds or Removes a value to a world's property
 #### Usage:
 `/mvmodify {add|remove} {VALUE} {PROPERTY} [WORLD]`
 #### Examples:
-`/mvmodify add fernferret playerwhitelist`
-`/mvmodify remove 3 blockblacklist world_nether`
+`/mvmodify add fernferret playerwhitelist`   
+`/mvmodify remove 3 blockblacklist world_nether`   
 `/mvmodify remove Rigby90 blockblacklist`
 #### Aliases:
 `/mvmodify {add|remove} ...`   
@@ -497,12 +497,12 @@ Clears all values from a list property
 #### Usage:
 `/mvmodify clear {PROPERTY} [WORLD]`
 #### Examples:
-`/mvmodify clear playerwhitelist`
+`/mvmodify clear playerwhitelist`   
 `/mvmodify clear monsters world_nether`
 #### Aliases:
-`/mvmodify clear ...`
-`/mv modify clear ...`
-`/mvm clear ...`
+`/mvmodify clear ...`   
+`/mv modify clear ...`   
+`/mvm clear ...`   
 `/mvmclear ...`
 #### Permission:
 `multiverse.world.modify`   
