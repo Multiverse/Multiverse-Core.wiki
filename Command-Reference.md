@@ -471,7 +471,7 @@ See the [[World Properties]] page for more detail on these variables.
 The second item is the type required. This means you cannot do `/mvmodify set scaling fish` or `/mvmodify set animals 7`
 
 #####A note about animals and monsters:
-The `animals` and `monsters` values when used with `add` or `remove` will add or remove __specific__ animals/monsters. If you have the monsters (the boolean one that you can use `set` with) set to true and then add monsters to the list using `/mvmodify add` You are saying "I want monsters to spawn, __except__ the ones in the monsters list"
+The `animals` and `monsters` values when used with `set` will set the overall spawn behavior of animals/monsters. If you have any monsters in the `monsters` list and you `/mvmodify set monsters true` you're saying: "I want monsters to spawn, __except__ the ones in the monsters list"
 
 See also: [`/mvmodify {add|remove}`](#modify_addremove) and [`/mvmodify clear`](#mvmodify_clear)
 
@@ -564,7 +564,7 @@ Displays the valid environments.
 #### Examples:
 `/mvenv`
 #### Aliases:
-`/mvenv`
+`/mvenv`   
 `/mv env`
 #### Permission:
 `multiverse.world.list.environments`   
