@@ -15,6 +15,11 @@
 14. [Delete Command](#delete)
 15. [Confirm Command](#confirm)
 16. [Purge Command](#purge)
+16. [Modify Command](#modify)
+  * [Set](#modify_set)
+  * [Add](#modify_addremove)
+  * [Remove](#modify_addremove)
+  * [Clear](#modify_clear)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
