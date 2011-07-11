@@ -10,9 +10,11 @@
 9. [Teleport Command](#teleport)
 10. [Who Command](#who)
 11. [Spawn Command](#spawn)
-11. [Unload Command](#unload)
-11. [Remove Command](#remove)
-11. [Delete Command](#delete)
+12. [Unload Command](#unload)
+13. [Remove Command](#remove)
+14. [Delete Command](#delete)
+15. [Confirm Command](#confirm)
+16. [Purge Command](#purge)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -342,12 +344,178 @@ Unloads a world from the Bukkit server, removes it from the MV configs **AND** _
 `multiverse.world.delete`   
 **DOES** require OP
 #### Details:
-This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires `/mvconfirm`. Here is an example usage of `/mvdelete`
+This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires [`/mvconfirm`](#confirm). Here is an example usage of `/mvdelete`
 
 `/mvdelete world`
 
-\*You now have 10 seconds to type `/mvconform` or the world will **NOT** be deleted.\*
+\*You now have 10 seconds to type [`/mvconfirm`](#confirm) or the world will **NOT** be deleted.\*
 
-See also: [`/mvunload`](#unload) and [`/mvremove`](#remove)
+See also: [`/mvconfirm`](#confirm), [`/mvunload`](#unload) and [`/mvremove`](#remove)
+
+[Back to Top](#top)
+
+## <a name="confirm"></a>Confirm Command
+#### Description:
+Confirms an action that could destroy the life, the universe and everything.
+#### Usage:
+`/mvconfirm`
+#### Examples:
+`/mvconfirm`
+#### Aliases:
+`/mvconfirm`
+#### Permission:
+`multiverse.world.confirm`   
+**DOES** require OP
+#### Details:
+This command will confirm a requested action. See the [`/mvdelete`](#delete) command for an example use. If you fire up your server and type `/mvconfirm`, nothing will happen.
+
+See also: [`/mvdelete`](#delete)
+
+[Back to Top](#top)
+
+## <a name="purge"></a>Purge Command
+#### Description:
+Removes the specified entities from the specified worlds
+#### Usage:
+`/mvpurge [WORLD|all] {all|animals|monsters|MOBNAME}`
+#### Examples:
+`/mvpurge all`   
+`/mvpurge world all`   
+`/mvpurge all all`   
+`/mvpurge world CREEPER`
+`/mvpurge world CREEPER,PIG,ZOMBIE`      
+`/mvpurge all monsters`
+#### Aliases:
+`/mvpurge`
+`/mv purge`
+#### Permission:
+`multiverse.world.purge`   
+**DOES** require OP
+#### Details:
+The Purge command allows you to remove all of a specified type of entity from a world. Understand that if the spawn rules allow the purged type of mob to spawn, they'll populate almost instantly after the purge. This is used to clear out any remaining mobs from a setting change or if a user abuses a mob spawn command (Like the `/adopt` command from the awesome WolfPound plugin).
+
+If you specify the first parameter as `all` All worlds will be purged of the specified mob type. You are allowed to specify multiple mob types. Feel free to mix monsters and animals.
+
+[Back to Top](#top)
+
+## <a name="modify"></a>Modify Command
+#### Description:
+The modify command has been documented as 4 separate commands. Please see the links below.
+#### Usage:
+[`/mvmodify set ...`](#modify_set)   
+[`/mvmodify add ...`](#modify_add_remove)   
+[`/mvmodify remove ...`](#modify_addremove)   
+[`/mvmodify clear ...`](#modify_clear)
+
+[Back to Top](#top)
+
+## <a name="modify_set"></a>Modify Command (Set)
+#### Description:
+Modifies a world's variable
+#### Usage:
+`/mvmodify set {PROPERTY} {VALUE} [WORLD]`
+#### Examples:
+`/mvmodify set animals false`
+`/mvmodify set pvp true world`
+#### Aliases:
+`/mvmodify set ...`
+`/mv modify set ...`
+`/mvm set ...`
+`/mvmset ...`
+#### Permission:
+`multiverse.world.modify`   
+**DOES** require OP
+#### Details:
+The modify command lets you set the variables for your Multiverse worlds in game without needing to ever edit a config file. The `set` command sets a non-array value. An example would be turning animal spawning on, or setting the world scale to 2. The PROPERTY value that is required for this command must be one of the values listed below. If you do not specify a world, the current world will be used. A world is __required__ from the console.
+
+##### Variables you can set:
+
+* alias - String
+* animals - Boolean
+* monsters - Boolean
+* pvp - Boolean
+* scaling - Double
+
+See the [[World Properties]] page for more detail on these variables.
+
+The second item is the type required. This means you cannot do `/mvmodify set scaling fish` or `/mvmodify set animals 7`
+
+#####A note about animals and monsters:
+The `animals` and `monsters` values when used with `add` or `remove` will add or remove __specific__ animals/monsters. If you have the monsters (the boolean one that you can use `set` with) set to true and then add monsters to the list using `/mvmodify add` You are saying "I want monsters to spawn, __except__ the ones in the monsters list"
+
+[Back to Top](#top)
+
+## <a name="modify_addremove"></a>Modify Command (Add/Remove)
+#### Description:
+Adds or Removes a value to a world's property
+#### Usage:
+`/mvmodify {add|remove} {VALUE} {PROPERTY} [WORLD]`
+#### Examples:
+`/mvmodify add fernferret playerwhitelist`
+`/mvmodify remove 3 blockblacklist world_nether`
+`/mvmodify remove Rigby90 blockblacklist`
+#### Aliases:
+`/mvmodify {add|remove} ...`   
+`/mv modify {add|remove} ...`   
+`/mvm add|remove} ...`   
+`/mvmadd ...`   
+`/mvmremove ...`
+#### Permission:
+`multiverse.world.modify`   
+**DOES** require OP
+#### Details:
+The modify command lets you add or remove values in each world without needing to ever edit a config file. The `add` and `remove` sub-commands allow you to add and remove values from variables that contain lists, such as player white lists or which animals are allowed to spawn. If you do not specify a world, the current world will be used. A world is __required__ from the console.
+
+##### Variables you can add to or remove from:
+
+* blockblacklist - Integer
+* playerwhitelist - String
+* playerblacklist - String
+* editwhitelist - String
+* editblacklist - String
+* worldblacklist - String
+* animals - String
+* monsters - String
+
+See the [[World Properties]] page for more detail on these variables.
+
+The second item is the type required. This means you cannot do `/mvmodify add fernferret blockblacklist
+
+#####A note about animals and monsters:
+The `animals` and `monsters` values when used with `add` or `remove` will add or remove __specific__ animals/monsters. If you have the monsters (the boolean one that you can use `set` with) set to true and then add monsters to the list using `/mvmodify add` You are saying "I want monsters to spawn, __except__ the ones in the monsters list"
+
+[Back to Top](#top)
+
+## <a name="modify_clear"></a>Modify Command (Clear)
+#### Description:
+Clears all values from a list property
+#### Usage:
+`/mvmodify clear {PROPERTY} [WORLD]`
+#### Examples:
+`/mvmodify clear playerwhitelist`
+`/mvmodify clear monsters world_nether`
+#### Aliases:
+`/mvmodify clear ...`
+`/mv modify clear ...`
+`/mvm clear ...`
+`/mvmclear ...`
+#### Permission:
+`multiverse.world.modify`   
+**DOES** require OP
+#### Details:
+The modify command lets you clear an entire list withought having to use a bunch of `/mvmremove ...` commands. If you do not specify a world, the current world will be used. A world is __required__ from the console.
+
+##### Variables you can clear:
+
+* blockblacklist
+* playerwhitelist
+* playerblacklist
+* editwhitelist
+* editblacklist
+* worldblacklist
+* animals
+* monsters
+
+See the [[World Properties]] page for more detail on these variables.
 
 [Back to Top](#top)
