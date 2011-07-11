@@ -1,25 +1,28 @@
 ## <a name="top"></a>Index
 1. [Introduction](#intro)
-2. [List Command](#list)
-3. [Information Command](#info)
-4. [Create Command](#create)
-5. [Import Command](#import)
-6. [Reload Command](#reload)
-7. [Set Spawn Command](#setspawn)
-8. [Coordinate Command](#coord)
-9. [Teleport Command](#teleport)
-10. [Who Command](#who)
-11. [Spawn Command](#spawn)
-12. [Unload Command](#unload)
-13. [Remove Command](#remove)
-14. [Delete Command](#delete)
-15. [Confirm Command](#confirm)
-16. [Purge Command](#purge)
-16. [Modify Command](#modify)
+1. [Help Command](#help)
+1. [List Command](#list)
+1. [Information Command](#info)
+1. [Create Command](#create)
+1. [Import Command](#import)
+1. [Reload Command](#reload)
+1. [Set Spawn Command](#setspawn)
+1. [Coordinate Command](#coord)
+1. [Teleport Command](#teleport)
+1. [Who Command](#who)
+1. [Spawn Command](#spawn)
+1. [Unload Command](#unload)
+1. [Remove Command](#remove)
+1. [Delete Command](#delete)
+1. [Confirm Command](#confirm)
+1. [Purge Command](#purge)
+1. [Modify Command](#modify)
   * [Set](#modify_set)
   * [Add](#modify_addremove)
   * [Remove](#modify_addremove)
   * [Clear](#modify_clear)
+1. [Environment Command](#env)  
+1. [Sleep Command](#sleep)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -67,6 +70,28 @@ The list command will only show you the worlds that you have access to enter. Fo
     world_nether - NETHER
 
 This allows you to have worlds that are completely unknown to people. Keep in mind though, if you're in a world that someone else cannot view, and you chat from it, your chat prefix would be of that world.
+
+[Back to Top](#top)
+
+## <a name="help"></a>Help Command
+#### Description:
+Displays the Multiverse help pages
+#### Usage:
+`/mv [PAGE #]`
+#### Examples:
+`/mv`   
+`/mv 3`
+#### Aliases:
+`/mv`   
+`/mvhelp`   
+`/mv help`
+#### Permission:
+`multiverse.help`   
+Does **NOT** require OP
+#### Details:
+Displays an in game help menu for Multiverse. This will only show users commands they have access to. Use the optional integer parameter to indicate which page you would like to view. The total number of pages will be displayed once you use `/mv` for the first time.
+
+The items in this Wiki are organized in the order they will appear in the help pages, except for the Help Command. It is assumed that you understand the usage of the command since you will have had to use it to show the help menu...
 
 [Back to Top](#top)
 
@@ -448,6 +473,8 @@ The second item is the type required. This means you cannot do `/mvmodify set sc
 #####A note about animals and monsters:
 The `animals` and `monsters` values when used with `add` or `remove` will add or remove __specific__ animals/monsters. If you have the monsters (the boolean one that you can use `set` with) set to true and then add monsters to the list using `/mvmodify add` You are saying "I want monsters to spawn, __except__ the ones in the monsters list"
 
+See also: [`/mvmodify {add|remove}`](#modify_addremove) and [`/mvmodify clear`](#mvmodify_clear)
+
 [Back to Top](#top)
 
 ## <a name="modify_addremove"></a>Modify Command (Add/Remove)
@@ -489,6 +516,8 @@ The second item is the type required. This means you cannot do `/mvmodify add fe
 #####A note about animals and monsters:
 The `animals` and `monsters` values when used with `add` or `remove` will add or remove __specific__ animals/monsters. If you have the monsters (the boolean one that you can use `set` with) set to true and then add monsters to the list using `/mvmodify add` You are saying "I want monsters to spawn, __except__ the ones in the monsters list"
 
+See also: [`/mvmodify set`](#modify_set) and [`/mvmodify clear`](#modify_clear)
+
 [Back to Top](#top)
 
 ## <a name="modify_clear"></a>Modify Command (Clear)
@@ -508,7 +537,7 @@ Clears all values from a list property
 `multiverse.world.modify`   
 **DOES** require OP
 #### Details:
-The modify command lets you clear an entire list withought having to use a bunch of `/mvmremove ...` commands. If you do not specify a world, the current world will be used. A world is __required__ from the console.
+The modify command lets you clear an entire list without having to use a bunch of `/mvmremove ...` commands. If you do not specify a world, the current world will be used. A world is __required__ from the console.
 
 ##### Variables you can clear:
 
@@ -522,5 +551,42 @@ The modify command lets you clear an entire list withought having to use a bunch
 * monsters
 
 See the [[World Properties]] page for more detail on these variables.
+
+See also: [`/mvmodify set`](#modify_set) and [`/mvmodify {add|remove}`](#modify_addremove)
+
+[Back to Top](#top)
+
+## <a name="env"></a>Environment Command
+#### Description:
+Displays the valid environments.
+#### Usage:
+`/mvenv`
+#### Examples:
+`/mvenv`
+#### Aliases:
+`/mvenv`
+`/mv env`
+#### Permission:
+`multiverse.world.list.environments`   
+Does **NOT** require OP
+#### Details:
+Displays all valid environments that this Bukkit server knows about.
+
+[Back to Top](#top)
+
+## <a name="sleep"></a>Sleep Command \*\*WARNING: THIS COMMAND MAY GO AWAY!!!\*\*
+#### Description:
+Takes you to the last bed you slept in.
+#### Usage:
+`/mv sleep`
+#### Examples:
+`/mv sleep`
+#### Aliases:
+`/mv sleep`
+#### Permission:
+`multiverse.sleep`   
+**DOES** require OP
+#### Details:
+Takes you to the last bed you slept in.
 
 [Back to Top](#top)
