@@ -2,6 +2,9 @@ Here you will find a list of __open source__ generator plugins. If there is no s
 ##BukkitFullOfMoon
 __Description__: Generates a moon made of sponge with cool little US flags.
 
+__Author__: [Dinnerbone](https://github.com/Dinnerbone)
+
 __Source__: [https://github.com/Dinnerbone/BukkitFullOfMoon](https://github.com/Dinnerbone/BukkitFullOfMoon)
 
 __bukkit.org Thread__: N/A
+
