@@ -9,6 +9,7 @@
 8. [Coordinate Command](#coord)
 9. [Teleport Command](#teleport)
 10. [Who Command](#who)
+11. [Spawn Command](#spawn)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -232,8 +233,8 @@ Allows you to teleport to a different world
 `/mvtp world`   
 `/mvtp Rigby90 world_nether`
 #### Aliases:
-`/mvtp`   
-`/mv tp`
+`/mvtp ...`   
+`/mv tp ...`
 #### Permission:
 `multiverse.world.tp.self`   
 `multiverse.world.tp.other`      
@@ -252,13 +253,34 @@ Displays who is in which world(s)
 `/mvwho`   
 `/mvwho world_nether`
 #### Aliases:
-`/mvwho`   
-`/mvw`   
-`/mv who`
+`/mvwho ...`   
+`/mvw ...`   
+`/mv who ...`
 #### Permission:
 `multiverse.world.list.who`         
 Does **NOT** require OP
 #### Details:
 Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter.
+
+[Back to Top](#top)
+
+## <a name="spawn"></a>Spawn Command
+#### Description:
+Teleports you to the spawn
+#### Usage:
+`/mvspawn [PLAYER]`
+#### Examples:
+`/mvspawn`   
+`/mvspawn lithium3141`
+#### Aliases:
+`/mvspawn ...`   
+`/mvs ...`   
+`/mv spawn ...`
+#### Permission:
+`multiverse.world.spawn.self`   
+`multiverse.world.spawn.other`   
+**DOES** require OP (for both self and other)
+#### Details:
+Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world please see [`/mvtp`](#teleport). This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
 
 [Back to Top](#top)
