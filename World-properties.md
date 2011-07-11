@@ -1,0 +1,1 @@
+TODO: Document each property of a world that can be in worlds.yml
