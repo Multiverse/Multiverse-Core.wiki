@@ -461,6 +461,8 @@ The modify command lets you set the variables for your Multiverse worlds in game
 ##### Variables you can set:
 
 * alias - String
+* color - String
+  - Must be one of these: `AQUA, BLACK, BLUE, DARKAQUA, DARKBLUE, DARKGRAY, DARKGREEN, DARKPURPLE, DARKRED, GOLD, GRAY, GREEN, LIGHTPURPLE, RED, YELLOW, WHITE`
 * animals - Boolean
 * monsters - Boolean
 * pvp - Boolean
@@ -471,7 +473,7 @@ See the [[World Properties]] page for more detail on these variables.
 The second item is the type required. This means you cannot do `/mvmodify set scaling fish` or `/mvmodify set animals 7`
 
 #####A note about animals and monsters:
-The `animals` and `monsters` values when used with `set` will set the overall spawn behavior of animals/monsters. If you have any monsters in the `monsters` list and you `/mvmodify set monsters true` you're saying: "I want monsters to spawn, __except__ the ones in the monsters list"
+The `animals` and `monsters` values when used with `set` will set the overall spawn behavior of animals/monsters. If you have any monsters in the `monsters` list and you `/mvmodify set monsters true` you're saying:   "I want monsters to spawn, __except__ the ones in the monsters list"
 
 See also: [`/mvmodify {add|remove}`](#modify_addremove) and [`/mvmodify clear`](#mvmodify_clear)
 
