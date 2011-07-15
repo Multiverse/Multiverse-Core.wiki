@@ -8,3 +8,4 @@ Here's some essential reading for you:
  * Brief [[Multiverse-Core Tutorial]]
  * The [[Plugins of Multiverse 2]]
  * A complete [[Command Reference]]
+ * [[FAQ]]
