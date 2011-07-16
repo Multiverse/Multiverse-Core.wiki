@@ -1,2 +1,2 @@
-* Is there a way to have each world's inventories separate from each other?<br />
+### Q: Is there a way to have each world's inventories separate from each other?
 Yes. MultiInv is a plugin designed for this purpose. http://forums.bukkit.org/threads/mech-multiinv-v2-3-0-per-world-inventories-935.4742/
