@@ -467,6 +467,8 @@ The modify command lets you set the variables for your Multiverse worlds in game
 * monsters - Boolean
 * pvp - Boolean
 * scaling - Double
+* respawn - String
+  - This value can either be the Name of a world or the Alias of that world. Space CAN be used.
 
 See the [[World Properties]] page for more detail on these variables.
 
@@ -505,8 +507,6 @@ The modify command lets you add or remove values in each world without needing t
 * blockblacklist - Integer
 * playerwhitelist - String
 * playerblacklist - String
-* editwhitelist - String
-* editblacklist - String
 * worldblacklist - String
 * animals - String
 * monsters - String
@@ -546,8 +546,6 @@ The modify command lets you clear an entire list without having to use a bunch o
 * blockblacklist
 * playerwhitelist
 * playerblacklist
-* editwhitelist
-* editblacklist
 * worldblacklist
 * animals
 * monsters
