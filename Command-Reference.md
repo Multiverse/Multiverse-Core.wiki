@@ -1,3 +1,4 @@
+# Multiverse Command Reference
 ## <a name="top"></a>Index
 1. [Introduction](#intro)
 1. [Help Command](#help)
