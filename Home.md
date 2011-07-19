@@ -6,8 +6,8 @@ Here is where you'll find all the help you need using the coolest world manageme
 
 Here's some essential reading for you:
 
- * Multiverse 2 vs Multiverse 1: [[What's changed]]
- * Brief [[Multiverse-Core Tutorial]]
+ * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version)
+ * If you've never used Multiverse before you should check out the [[Multiverse-Core Tutorial]]
  * The [[Plugins of Multiverse 2]]
  * A complete [[Command Reference]]
  * [[FAQ]]
