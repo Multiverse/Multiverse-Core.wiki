@@ -1,3 +1,6 @@
+## About PermissionsBucket
+PermissionsBucket is the official bukkit plugin to manage permissions using the new permissions api. Other permission plugins will probably begin incorperating the api to manage your servers permissions, but for now the official plugin is what we have. Luckily, there is a bridge included with PermissionBucket to satisfy plugins still requesting Permissions 2.7/3.1 and will bridge those requests through and handle them. The bridge is not necessary for Multiverse 2 permissions.
+
 ## PermissionsBuckit config.yml
 Setting up the permissions in the config is pretty straight forward. You may find it similar to pre-1000 permission plugins. Here is an example config file which includes some permissions for Multiverse 2:
 
