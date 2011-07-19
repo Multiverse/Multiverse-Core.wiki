@@ -2,6 +2,18 @@ Here you will find a list of __open source__ generator plugins. If there is no s
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
 
+##CleanroomGenerator
+__Description__: Generates a nice flat landscape for building anything you could want!
+
+__Author__: [NVX](https://github.com/NVX)
+
+__Github Wiki__: Someone should bug [NVX](https://github.com/NVX) to create a wiki :)
+
+__Source__: [https://github.com/Dinnerbone/BukkitFullOfMoon](https://github.com/nvx/CleanroomGenerator)
+
+__bukkit.org Thread__: http://forums.bukkit.org/threads/24791/
+
+
 ##BukkitFullOfMoon
 __Description__: Generates a moon made of sponge with cool little US flags.
 
