@@ -64,7 +64,7 @@ Displays a listing of all worlds that you can enter.
 `/mvl ...`   
 `/mv list ...`
 #### Permission:
-`multiverse.world.list`   
+`multiverse.core.list`   
 Does **NOT** require OP
 #### Details:
 The list command will only show you the worlds that you have access to enter. For example, if you are blacklisted in `sky` but not in `world` and `world_nether`, when you type `/mvlist` you would see:
@@ -112,7 +112,7 @@ Displays information about the world you're in or the world you pass in.
 `/mvi ...`   
 `/mv info ...`
 #### Permission:
-`multiverse.world.info`   
+`multiverse.core.info`   
 Does **NOT** require OP
 #### Details:
 The info command is currently __UNFINISHED__ it is primarily used so that you can tell the developers exactly how MV knows your world is configured. You can also use it to ensure that the world is behaving the way you want it to. Please consider this a debug command for right now.
@@ -139,7 +139,7 @@ Creates a new world and loads it.
 `/mvc ...`   
 `/mv create ...`
 #### Permission:
-`multiverse.world.create`   
+`multiverse.core.create`   
 **DOES** require OP
 #### Details:
 The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the [`/mvmodify`](#modify) command. Please see the appropriate section below for [Seeds](#seeds) or [Custom Generators](#generators).
@@ -198,7 +198,7 @@ Imports an existing world folder.
 `/mvi ...`   
 `/mv import ...`
 #### Permission:
-`multiverse.world.import`   
+`multiverse.core.import`   
 **DOES** require OP
 #### Details:
 The import command is almost identical to the create command apart from the fact that it is used to import a world folder that already exists. Since the world already exists, you cannot apply a new seed to it, however currently you **MUST** provide the correct environment **AND** Generator for the imported world. If you do not, bad things will happen to your world. We are working to remove these requirements. For this command you do NOT need the `-g GENERATOR` and in fact you will receive an error message if you provide the `-g`.
@@ -238,7 +238,7 @@ Sets the respawn point for the current world.
 `/mvss`   
 `/mv set spawn`
 #### Permission:
-`multiverse.world.spawn.set`   
+`multiverse.core.spawn.set`   
 **DOES** require OP
 #### Details:
 The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mvsetspawn` and it's set. To go to the spawn you can use `/mvspawn`.
@@ -256,7 +256,7 @@ Displays your current coordinates.
 `/mvcoord`   
 `/mv coord`
 #### Permission:
-`multiverse.world.coord`   
+`multiverse.core.coord`   
 Does **NOT** require OP
 #### Details:
 This command simply displays where you are and where you're looking. Useful for debugging.
@@ -275,8 +275,8 @@ Allows you to teleport to a different world.
 `/mvtp ...`   
 `/mv tp ...`
 #### Permission:
-`multiverse.world.tp.self`   
-`multiverse.world.tp.other`      
+`multiverse.core.tp.self`   
+`multiverse.core.tp.other`      
 **DOES** require OP (for both self and other)
 #### Details:
 The teleport command allows you to teleport yourself or others to a specified world. There are 2 different permissions associated with this command, `self` and `other` allowing you to teleport yourself and others, respectively. Even if you have the `tp.other` permission, you can only teleport people to worlds where **YOU** can go yourself. This will allow you to teleport a player to a world that they themselves cannot go to, as long as you have the permission to do so.
@@ -296,7 +296,7 @@ Displays who is in which world(s).
 `/mvw ...`   
 `/mv who ...`
 #### Permission:
-`multiverse.world.list.who`         
+`multiverse.core.list.who`         
 Does **NOT** require OP
 #### Details:
 Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter.
@@ -316,8 +316,8 @@ Teleports you to the spawn.
 `/mvs ...`   
 `/mv spawn ...`
 #### Permission:
-`multiverse.world.spawn.self`   
-`multiverse.world.spawn.other`   
+`multiverse.core.spawn.self`   
+`multiverse.core.spawn.other`   
 **DOES** require OP (for both self and other)
 #### Details:
 Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world please see [`/mvtp`](#teleport). This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
@@ -335,7 +335,7 @@ Unloads a world from the Bukkit server.
 `/mvunload ...`   
 `/mv unload ...`
 #### Permission:
-`multiverse.world.unload`   
+`multiverse.core.unload`   
 **DOES** require OP
 #### Details:
 This command will **ONLY** unload the world from the server. It does **NOT** remove it from the Multiverse Configs OR delete the world folder.
@@ -355,7 +355,7 @@ Unloads a world from the Bukkit server and removes it from the MV configs.
 `/mvremove ...`   
 `/mv remove ...`
 #### Permission:
-`multiverse.world.remove`   
+`multiverse.core.remove`   
 **DOES** require OP
 #### Details:
 This command will unload the world from the server **AND** remove it from the Multiverse Configs. It will **NOT** delete the world folder.
@@ -375,7 +375,7 @@ Unloads a world from the Bukkit server, removes it from the MV configs **AND** _
 `/mvdelete ...`   
 `/mv delete ...`
 #### Permission:
-`multiverse.world.delete`   
+`multiverse.core.delete`   
 **DOES** require OP
 #### Details:
 This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires [`/mvconfirm`](#confirm). Here is an example usage of `/mvdelete`
@@ -398,7 +398,7 @@ Confirms an action that could destroy the life, the universe and everything.
 #### Aliases:
 `/mvconfirm`
 #### Permission:
-`multiverse.world.confirm`   
+`multiverse.core.confirm`   
 **DOES** require OP
 #### Details:
 This command will confirm a requested action. See the [`/mvdelete`](#delete) command for an example use. If you fire up your server and type `/mvconfirm`, nothing will happen.
@@ -423,7 +423,7 @@ Removes the specified entities from the specified worlds
 `/mvpurge`
 `/mv purge`
 #### Permission:
-`multiverse.world.purge`   
+`multiverse.core.purge`   
 **DOES** require OP
 #### Details:
 The Purge command allows you to remove all of a specified type of entity from a world. Understand that if the spawn rules allow the purged type of mob to spawn, they'll populate almost instantly after the purge. This is used to clear out any remaining mobs from a setting change or if a user abuses a mob spawn command (Like the `/adopt` command from the awesome WolfPound plugin).
@@ -457,7 +457,7 @@ Modifies a world's variable
 `/mvm set ...`   
 `/mvmset ...`
 #### Permission:
-`multiverse.world.modify`   
+`multiverse.core.modify`   
 **DOES** require OP
 #### Details:
 The modify command lets you set the variables for your Multiverse worlds in game without needing to ever edit a config file. The `set` command sets a non-array value. An example would be turning animal spawning on, or setting the world scale to 2. The PROPERTY value that is required for this command must be one of the values listed below. If you do not specify a world, the current world will be used. A world is __required__ from the console.
@@ -501,7 +501,7 @@ Adds or Removes a value to a world's property
 `/mvmadd ...`   
 `/mvmremove ...`
 #### Permission:
-`multiverse.world.modify`   
+`multiverse.core.modify`   
 **DOES** require OP
 #### Details:
 The modify command lets you add or remove values in each world without needing to ever edit a config file. The `add` and `remove` sub-commands allow you to add and remove values from variables that contain lists, such as player white lists or which animals are allowed to spawn. If you do not specify a world, the current world will be used. A world is __required__ from the console.
@@ -540,7 +540,7 @@ Clears all values from a list property
 `/mvm clear ...`   
 `/mvmclear ...`
 #### Permission:
-`multiverse.world.modify`   
+`multiverse.core.modify`   
 **DOES** require OP
 #### Details:
 The modify command lets you clear an entire list without having to use a bunch of `/mvmremove ...` commands. If you do not specify a world, the current world will be used. A world is __required__ from the console.
@@ -571,7 +571,7 @@ Displays the valid environments.
 `/mvenv`   
 `/mv env`
 #### Permission:
-`multiverse.world.list.environments`   
+`multiverse.core.list.environments`   
 Does **NOT** require OP
 #### Details:
 Displays all valid environments that this Bukkit server knows about.
