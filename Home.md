@@ -1,6 +1,6 @@
 # Welcome to the Multiverse 2 wiki!
 
-## [[What-is-left-before-Release]] of Multiverse 2
+## [[What is left before release]] of Multiverse 2
 
 Here is where you'll find all the help you need using the coolest world management plugin for Bukkit.
 
