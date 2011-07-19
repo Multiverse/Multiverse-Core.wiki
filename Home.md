@@ -11,3 +11,4 @@ Here's some essential reading for you:
  * The [[Plugins of Multiverse 2]]
  * A complete [[Command Reference]]
  * [[FAQ]]
+ * Read how to use [[MV2 with PermissionsBukkit]]
