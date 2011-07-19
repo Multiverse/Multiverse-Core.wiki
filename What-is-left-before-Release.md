@@ -11,7 +11,7 @@
 
 ## What's not done
  * Payments. In any form or fashion.
- * Permissions. If you use P3 or P2, you should be ok, I'm still working with the Bukkit guys to support Permission mutability and deletion.
+ * Permissions. **If you use Permissions 3.x or 2.x or GroupManager with FakePermissions, you should be ok**, I'm still working with the Bukkit guys to support Permission mutability and deletion.
  * Bugs. If there are bugs, they will be fixed.
  * Multiworld Beds. We're not really sure what's going to happen here. Maybe integration here. Maybe a Multiverse-Beds Plugin. Who knows!
  * Multiverse-Portals is not yet done. When it is, and it's tested, we will release [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki), [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki) and [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki)
