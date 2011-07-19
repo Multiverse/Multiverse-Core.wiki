@@ -1,4 +1,7 @@
 # Multiverse Command Reference
+
+If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
+
 ## <a name="top"></a>Index
 1. [Introduction](#intro)
 1. [Help Command](#help)
