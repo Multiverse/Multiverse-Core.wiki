@@ -2,16 +2,27 @@ Here you will find a list of __open source__ generator plugins. If there is no s
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
 
-##CleanroomGenerator
+##Cleanroom Generator
 __Description__: Generates a nice flat landscape for building anything you could want!
 
 __Author__: [NVX](https://github.com/NVX)
 
-__Github Wiki__: Someone should bug [NVX](https://github.com/NVX) to create a wiki :)
+__Github Wiki__: [Wiki](https://github.com/nvx/CleanroomGenerator)
 
-__Source__: [https://github.com/Dinnerbone/BukkitFullOfMoon](https://github.com/nvx/CleanroomGenerator)
+__Source__: [https://github.com/nvx/CleanroomGenerator](https://github.com/nvx/CleanroomGenerator)
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/24791/
+
+##Banana Image To Map
+__Description__: Turn any image into a world! (With custom generator features like stone mushrooms and random torches!)
+
+__Author__: [codename-B](https://github.com/codename-B)
+
+__Github Wiki__: Someone should bug [codename-B](https://github.com/codename-B) to create a wiki :)
+
+__Source__: [https://github.com/codename-B/BananaImageToMap](https://github.com/codename-B/BananaImageToMap)
+
+__bukkit.org Thread__: http://forums.bukkit.org/threads/22623/
 
 
 ##BukkitFullOfMoon
