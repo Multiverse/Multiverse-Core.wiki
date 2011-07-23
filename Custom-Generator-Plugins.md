@@ -7,7 +7,7 @@ __Description__: Generates a nice flat landscape for building anything you could
 
 __Author__: [NVX](https://github.com/NVX)
 
-__Github Wiki__: [Wiki](https://github.com/nvx/CleanroomGenerator)
+__Github Wiki__: [Wiki](https://github.com/nvx/CleanroomGenerator/wiki)
 
 __Source__: [https://github.com/nvx/CleanroomGenerator](https://github.com/nvx/CleanroomGenerator)
 
