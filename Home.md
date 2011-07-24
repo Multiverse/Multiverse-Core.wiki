@@ -7,7 +7,7 @@ Here is where you'll find all the help you need using the coolest world manageme
 Here's some essential reading for you:
 ## Basics
 
- * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version) or [[how to install Multiverse-Core]] from scratch!
+ * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version) or how to [[Install Multiverse-Core]] from scratch!
  * If you've never used Multiverse before you should check out the [[Multiverse-Core Tutorial]].
  * [[FAQ]]
  * Read how to use [[MV2 with PermissionsBukkit]]
