@@ -1,8 +1,11 @@
 ## Multiverse-Core and ALL plugins are in BETA
-This message will go away at release, but before reading any further, __PLEASE__ backup all of your files. We will not be responsible for ANYTHING Multiverse-Core or its plugins do to your server.
+Before reading any further, __PLEASE__ backup all of your files. We will not be responsible for ANYTHING Multiverse-Core or its plugins do to your server.
 
 ## Welcome to Multiverse 2
-Hello there. Looks like you've gotten to this page because you want to upgrade to Multiverse 2! First you should checkout [[what is left before release]]. If something is on that page that concerns you, __DO NOT__ install Multiverse 2. You should also understand the [[Multiverse 2 Tutorial]]. It contains a bit of terminology that you should understand (ie. what the difference between Multiverse-Core and Multiverse 2). Once you've read all of that, continue reading...
+Hello there. Looks like you've gotten to this page because you want to upgrade to Multiverse 2! Thanks for being a tester and Multiverse user!
+
+## Before you begin
+First you should checkout [[what is left before release]]. If something is on that page that concerns you, __DO NOT__ install Multiverse 2. You should also understand the [[Multiverse 2 Tutorial]]. It contains a bit of terminology that you should understand (e.g., the difference between Multiverse-Core and Multiverse 2). Once you've read all of that, continue reading...
 
 ## Step 1
 
