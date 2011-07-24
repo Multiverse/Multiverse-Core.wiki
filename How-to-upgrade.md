@@ -40,8 +40,7 @@ Not sure why you need a picture of this, but here it is:
  * If you do not have backups yet, make a backup of `MultiVerse/`.
  * Remove `MultiVerse.jar` and the `MultiVerse/` folder.
 
-Your plugins folder should look similar to this:   
-_**NOTE**: I have left my MultiVerse folder because it does not hurt anything._
+Your plugins folder should look similar to this:
 [[images/step5.png]]
 
 ## Step 6
