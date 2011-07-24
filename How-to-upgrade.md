@@ -24,7 +24,7 @@ Place it in your plugins folder like so:
 ## Step 3
 
 Start your server. You should see something similar to this:   
-_(Your lines will __NOT__ be colored. I have colored them for reference)_
+_**NOTE:** Your lines will __NOT__ be colored. I have colored them for reference._
 [[images/step3_fixed.png]]
 You should see all of the green lines and the yellow line. If your green lines do __NOT__ match. Hop into our IRC (`#multiverse` on esper.net) channel for help.
 
