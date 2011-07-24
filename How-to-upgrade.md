@@ -16,7 +16,7 @@ Make sure you leave your `MultiVerse.jar` and `MultiVerse/` folder in place for 
 
 ## Step 2
 
-Download the Multiverse-Core JAR from [The Multiverse 2 Build Site](http://ci.onarandombox.com/job/Multiverse-Core/lastSuccessfulBuild/)
+Download the Multiverse-Core JAR from [The Multiverse 2 Build Site](http://bukkit.onarandombox.com/index.php?dir=multiverse-core)
 
 Place it in your plugins folder like so:
 [[images/step2_fixed.png]]
