@@ -1,4 +1,4 @@
-## Multiverse-Core
+## [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki)
 This is the base plugin. All the other plugins below require Core.   
 ### Core allows you to:
 
@@ -7,7 +7,7 @@ This is the base plugin. All the other plugins below require Core.
  * Restrict access to worlds via permissions
  * See who's in a world
 
-## Multiverse-Portals
+## [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki)
 Multiverse-Portals is a new implementation of the MultiVerse 1 style portals. If you used those, you'll most likely want this one. It's the same apart from a few new features.
 ### Portals allows you to:
 
@@ -15,7 +15,7 @@ Multiverse-Portals is a new implementation of the MultiVerse 1 style portals. If
  * Restrict portal usage based on permission
  * Travel through Multiverse worlds on foot or in a vehicle
 
-## Multiverse-NetherPortals
+## [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki)
 NetherPortals plays off of the variable `splike` from MultiVerse 1, but improves on it a lot. This plugin is for those of you who want a more authentic feeling experience, by allowing players to create Nether Portals that will take them to given worlds. All of the portals in X world will go to Y world, but that is configurable from in-game.
 ### NetherPortals allows you to:
 
