@@ -471,6 +471,8 @@ The modify command lets you set the variables for your Multiverse worlds in game
 * monsters - Boolean
 * pvp - Boolean
 * scaling - Double
+* price - How much it costs to enter the world. Enter 0 for free
+* currency/curr - What it costs to enter the world in the form of an Item ID
 * respawn - String
   - This value can either be the Name of a world or the Alias of that world. Space CAN be used.
 
@@ -491,9 +493,8 @@ Adds or Removes a value to a world's property
 #### Usage:
 `/mvmodify {add|remove} {VALUE} {PROPERTY} [WORLD]`
 #### Examples:
-`/mvmodify add fernferret playerwhitelist`   
-`/mvmodify remove 3 blockblacklist world_nether`   
-`/mvmodify remove Rigby90 blockblacklist`
+`/mvmodify add creeper monsters`   
+`/mvmodify remove sheep animals world_nether`
 #### Aliases:
 `/mvmodify {add|remove} ...`   
 `/mv modify {add|remove} ...`   
@@ -508,10 +509,7 @@ The modify command lets you add or remove values in each world without needing t
 
 ##### Variables you can add to or remove from:
 
-* blockblacklist - Integer
-* playerwhitelist - String
-* playerblacklist - String
-* worldblacklist - String
+* worldblacklist - String: What worlds can you not go to from here.
 * animals - String
 * monsters - String
 
@@ -547,9 +545,6 @@ The modify command lets you clear an entire list without having to use a bunch o
 
 ##### Variables you can clear:
 
-* blockblacklist
-* playerwhitelist
-* playerblacklist
 * worldblacklist
 * animals
 * monsters
