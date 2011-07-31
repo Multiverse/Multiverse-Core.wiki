@@ -2,6 +2,18 @@ Here you will find a list of __open source__ generator plugins. If there is no s
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
 
+##[Null Terrain](http://forums.bukkit.org/threads/27362/)
+__Description__: Generates an empty landscape! Look mum, no terrain! Useful for space areas and voids.
+
+__Author__: [Elizacat](https://github.com/Elizacat)
+
+__Github Wiki__: What wiki? **whistles innocently**
+
+__Source__: [https://github.com/Elizacat/NullTerrain](https://github.com/Elizacat/NullTerrain)
+
+__bukkit.org Thread__: http://forums.bukkit.org/threads/27362/
+
+
 ##[Cleanroom Generator](http://forums.bukkit.org/threads/24791/)
 __Description__: Generates a nice flat landscape for building anything you could want!
 
