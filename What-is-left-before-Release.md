@@ -12,6 +12,6 @@
  * Payments. You can charge for world entry AND/OR portal entry.
 
 ## What's not done
+ * __Bukkit RB of 1024+__ We obviously have no control over this.
  * Bugs. If there are bugs, they will be fixed.
  * Docs. Everything needs to be documented. Writing in blank pages (red-lettered links) and such would be a big help!
- * Multiworld Beds. We're not really sure what's going to happen here. Maybe integration here. Maybe a Multiverse-Beds Plugin. Who knows!
