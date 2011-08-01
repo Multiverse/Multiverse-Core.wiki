@@ -11,6 +11,7 @@ Here's some essential reading for you:
  * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial]].
  * [[FAQ]]
  * Read how to use [[MV2 with PermissionsBukkit]]
+
 Multiverse 2 needs Bukkit build 1024+ to run.
 
 ## Multiverse Addons
