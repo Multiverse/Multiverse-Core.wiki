@@ -52,12 +52,12 @@ Ok, so you're sick of creepers blowing your stuff up, and you want to turn off t
 
 `/mvmodify set monsters false`
 
-You can change a load of other settings very easily.
+You can change a load of other settings very easily (such as turn off animal spawning and PvP).
 
 ##Purging monsters and other fun things
 So you're sick of a bunch of animals getting in the way of your building. Perhaps some jackass op spawned a bunch of cows where you were building. No matter! Just clean them up with:
 
-`/mvpurge testworld monsters`
+`/mvpurge testworld animals`
 
 You can also use ALL instead of testworld to do it to all worlds. Instead of monsters, you can specify a comma-separated list of mobs to purge, animals, or "all" for all animals. Beautiful.
 
