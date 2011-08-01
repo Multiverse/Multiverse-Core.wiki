@@ -9,61 +9,92 @@ You must have `spawn-monsters=true` set in your server.properties to ensure Mult
 
 ## Importing Your existing worlds
 Presuming you have op on your server, when you log in the _first time_ after installing Multiverse-Core, you will see the following notification:
-[[INSERT SS]]
+[[images/tutorial/newserver.png]]
+
+This tells you that even though you may have a bunch of world folders already created, you'll have to tell Multiverse-Core about them. The reason for this is that we don't know if your main world is a normal world or a floating skyland! Doing this is very simple in Multiverse-Core. Type:
+
+    /mv import WORLD ENV
+
+Now, you'll have to replace WORLD with your __folder name__ and ENV with the __environment type__. There are 3 currently available: `normal`, `nether` and `skylands`. If you forget these you can alway use `/mv env`. It will always list all of these choices.
+
+So, most servers will have a world named `world`. I do for this example. Here is what I typed:
+
+[[images/tutorial/importworld.png]]
+
+You should then see the following result:
+
+[[images/tutorial/importcomplete.png]]
+
+Sweet! Now just repeat the process for all of your worlds! Don't like the folder name you have? __Don't rename the folder__ simply set a [[Multiverse World Alias]] instead!
 
 ##Creating your first world
-World creation is a relatively simple process. The magic invocation is as follows:
+So, you've imported your `world` and `world_nether`, but you want a `creative` world now! World creation is a relatively simple process. The magic invocation is as follows:
 
-`/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]`
+    /mv create {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]
 
+Don't worry about all the parameters for now, all you need to know is that any text enclosed inside __{}__ is __REQUIRED__ and anything enclosed inside __[]__ is __OPTIONAL__.
 For our example, let's simply do
 
-`/mvcreate testworld NORMAL`
+    /mv create creative NORMAL
+    
+This will take a bit longer than the import did and you can see progress in your server console.
 
-To create a test world with a NORMAL (overworld) type environment. If you are particularly clever, you could set the seed here or change the environment to NETHER or SKYLANDS, or if you're really clever, you can figure out how to set the generator to create all sorts of cool terrain (e.g., -g BukkitFullOfMoon). Let's not concern ourselves with that just yet.
+This creates a world named creative with a `NORMAL` (overworld) type environment. If you are particularly clever, you could set the seed here or change the environment to `NETHER` or `SKYLANDS`, or if you're really clever, you can figure out how to set the [generator](Link to world generators here!) to create all sorts of cool terrain (e.g., `-g BukkitFullOfMoon`). Let's not concern ourselves with that just yet.
 
 With that invocation, your world should now be created. Horray!
 
 ##Teleporting to your new world
 Well now you have your world, fantastic! But... you need to get to it now, don't you? Well, that's simple too, just do:
 
-`/mvtp testworld`
+    /mv tp testworld
 
 And tada, you should now be in your new world! If you want to bring along a mate and he doesn't care if you teleport him all over the bloody place, just do
 
-`/mvtp yourmate testworld`
+    /mv tp YOURMATE testworld
 
 ##Setting the new world's spawn
-Well let's say your new world's 0, 0 isn't exactly the most... ideal of places. You'd rather players not be dumped there when they mvtp to it! So, move to where you want your new spawn to be, and then just do
+Well let's say your new world's 0, 0 isn't exactly the most... ideal of places. You'd rather players not be dumped there when they teleport to or spawn in it! Simply walk/climb/mine to where you want your new spawn to be, and then type:
 
-`/mvsetspawn`
+    /mv set spawn
 
 It's like magic!
 
 ##Getting back to spawn
 Oh no! You got lost in your world! You need to go back to spawn! Well that's pretty simple:
 
-`/mvspawn`
+    /mv spawn
 
 Tada! Welcome home!
 
 ##Modifying some parameters
 Ok, so you're sick of creepers blowing your stuff up, and you want to turn off the hostiles? No problem!
 
-`/mvmodify set monsters false`
+    /mv modify set monsters false
 
 You can change a load of other settings very easily.
 
 ##Purging monsters and other fun things
 So you're sick of a bunch of animals getting in the way of your building. Perhaps some jackass op spawned a bunch of cows where you were building. No matter! Just clean them up with:
 
-`/mvpurge testworld monsters`
+    /mv purge testworld monsters
 
-You can also use ALL instead of testworld to do it to all worlds. Instead of monsters, you can specify a comma-separated list of mobs to purge, animals, or "all" for all animals. Beautiful.
+You can also use ALL instead of `testworld` to do it to all worlds. Instead of monsters, you can specify a comma-separated list of mobs to purge, animals, or "all" for all animals. Beautiful.
 
 ##Removing the world
 You're so sick of this world! You quit! It's enough! Well, then you can nuke the world! To nuke it, just do:
 
-`/mvdelete testworld`
+    /mv delete testworld
+    
+[[images/tutorial/dangercommand.png]]
 
-After confirming (not discussed here), your world will be completely destroyed. Gone. Not coming back. Ever. Use this command with extreme care!
+You will then have 10 seconds to type: 
+
+_Remember:_ Once you __confirm__ your world will be completely destroyed. Gone. Not coming back. Ever. Use this command with __extreme care__!
+
+    /mv confirm
+
+## Conclusion
+
+Well that's about it. Once you get curious about more advanced usage, checkout both the `/mv` command ingame and the [[Command Reference]].
+
+For clarity, we have used the most verbose command names in this tutorial. To check out help for a specific command simply type: `/COMMAND ?` and the in-game help will be shown. It should also be noted that around 90% of the Multiverse commands __CAN__ be used from the console. Only commands that do not make sense are not supported (for example, `/mv set spawn`)
