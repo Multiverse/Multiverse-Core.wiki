@@ -15,4 +15,3 @@
  * Bugs. If there are bugs, they will be fixed.
  * Docs. Everything needs to be documented. Writing in blank pages (red-lettered links) and such would be a big help!
  * Multiworld Beds. We're not really sure what's going to happen here. Maybe integration here. Maybe a Multiverse-Beds Plugin. Who knows!
- * Multiverse-Portals is not yet done. When it is, and it's tested, we will release [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki), [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki) and [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki)
