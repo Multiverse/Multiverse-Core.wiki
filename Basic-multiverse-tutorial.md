@@ -59,7 +59,7 @@ So you're sick of a bunch of animals getting in the way of your building. Perhap
 
 `/mvpurge testworld animals`
 
-You can also use ALL instead of testworld to do it to all worlds. Instead of monsters, you can specify a comma-separated list of mobs to purge, animals, or "all" for all animals. Beautiful.
+You can also use ALL instead of testworld to do it to all worlds. Instead of animals, you can specify a comma-separated list of mobs to purge, monsters, or "all" for all mobs. Beautiful.
 
 ##Removing the world
 You're so sick of this world! You quit! It's enough! Well, then you can nuke the world! To nuke it, just do:
