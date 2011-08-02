@@ -470,7 +470,7 @@ The modify command lets you set the variables for your Multiverse worlds in game
 * animals - Boolean
 * monsters - Boolean
 * pvp - Boolean
-* scaling - Double
+* scale/scaling - Double
 * price - How much it costs to enter the world. Enter 0 for free
 * currency/curr - What it costs to enter the world in the form of an Item ID
 * respawn - String
@@ -478,7 +478,7 @@ The modify command lets you set the variables for your Multiverse worlds in game
 
 See the [[World Properties]] page for more detail on these variables.
 
-The second item is the type required. This means you cannot do `/mvmodify set scaling fish` or `/mvmodify set animals 7`
+The second item is the type required. This means you cannot do `/mvmodify set scale fish` or `/mvmodify set animals 7`
 
 #####A note about animals and monsters:
 The `animals` and `monsters` values when used with `set` will set the overall spawn behavior of animals/monsters. If you have any monsters in the `monsters` list and you `/mvmodify set monsters true` you're saying:   "I want monsters to spawn, __except__ the ones in the monsters list"
