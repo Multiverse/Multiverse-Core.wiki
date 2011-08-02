@@ -1,6 +1,6 @@
 # Welcome to the Multiverse 2 wiki!
 
-# NOTE: Multiverse 2 REQUIRES CraftBukkit 1024+!! Get it at ci.bukkit.org!
+## NOTE: Multiverse 2 REQUIRES CraftBukkit 1024+!! Get it at ci.bukkit.org!
 
 ## [[What is left before release]] of Multiverse 2
 
