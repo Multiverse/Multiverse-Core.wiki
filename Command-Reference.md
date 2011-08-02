@@ -81,19 +81,28 @@ This allows you to have worlds that are completely unknown to people. Keep in mi
 #### Description:
 Displays the Multiverse help pages
 #### Usage:
-`/mv [PAGE #]`
+`/mv [FILTER] [PAGE #]`
 #### Examples:
 `/mv`   
-`/mv 3`
+`/mv 3`   
+`/mvh del`   
+`/mvh mod 2`
 #### Aliases:
 `/mv`   
+`/mvh`   
 `/mvhelp`   
-`/mv help`
+`/mv help`   
+`/mvsearch`   
+`/mv search`
 #### Permission:
 `multiverse.help`   
 Does **NOT** require OP
 #### Details:
 Displays an in game help menu for Multiverse. This will only show users commands they have access to. Use the optional integer parameter to indicate which page you would like to view. The total number of pages will be displayed once you use `/mv` for the first time.
+
+The help command now supports searching! This means if you type `/mvh del` you will see a list of all commands whose `name`, `description`, `alias(s)` or `usage` contain 'del'. These results may be paged, depending on how long your search string, so  to see another page of a search simply do: `/mvh del 2`.
+
+__NOTE:__ When searching, if you try: `/mv delete` you will see the help for the __Delete Command__. This is because you have hit the nail on the head with your search: you typed the exact name of a command! If you wish to __search__ for any commands that contain the word 'delete', use any of the other help aliases: `/mvh delete`, `/mvhelp delete`, `/mv help delete`...
 
 The items in this Wiki are organized in the order they will appear in the help pages, except for the Help Command. It is assumed that you understand the usage of the command since you will have had to use it to show the help menu...
 
