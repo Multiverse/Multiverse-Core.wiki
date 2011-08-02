@@ -41,18 +41,19 @@ Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly brac
 #### Simple command example
 Let's look at a simple one first:
 
-[`/mvinfo [WORLD]`](#info)
+`[[/mvinfo [WORLD]|Command-Reference#info]]`
 
 This means that this command has one optional parameter, meaning you could type [`/mvinfo`](#info) __or__ [`/mvinfo world`](#info). Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
 #### Complex command example
 Let's look at the most complex example:   
 _NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's [actual documentation](#create)._
 
-[`/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]`](#create)
+`[[/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]|Command-Reference#create]]`
 
-At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [seed](#seed) you must add `-s gargamel` to the command string. If you want a [generator](#generator) the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [Create Command reference](#create)
 
-## <a name="list"></a>List Command
+At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [[seed|World-Properties#seed]] you must add `-s gargamel` to the command string. If you want a [[generator|World-Properties#generator]] the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [[Create Command reference|Command-Reference#create]]
+
+## [](#list)List Command
 #### Description:
 Displays a listing of all worlds that you can enter.
 #### Usage:
@@ -75,7 +76,7 @@ The list command will only show you the worlds that you have access to enter. Fo
 
 This allows you to have worlds that are completely unknown to people. Keep in mind though, if you're in a world that someone else cannot view, and you chat from it, your chat prefix would be of that world.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="help"></a>Help Command
 #### Description:
@@ -106,16 +107,18 @@ __NOTE:__ When searching, if you try: `/mv delete` you will see the help for the
 
 The items in this Wiki are organized in the order they will appear in the help pages, except for the Help Command. It is assumed that you understand the usage of the command since you will have had to use it to show the help menu...
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="info"></a>Information Command
 #### Description:
 Displays information about the world you're in or the world you pass in.
 #### Usage:
-`/mvinfo [WORLD]`
+`/mvinfo [WORLD] [PAGE #]`
 #### Examples:
 `/mvinfo`   
-`/mvinfo world`
+`/mvinfo 2`   
+`/mvinfo world`   
+`/mvinfo world 2`
 #### Aliases:
 `/mvinfo ...`   
 `/mvi ...`   
@@ -126,7 +129,9 @@ Does **NOT** require OP
 #### Details:
 The info command is currently __UNFINISHED__ it is primarily used so that you can tell the developers exactly how MV knows your world is configured. You can also use it to ensure that the world is behaving the way you want it to. Please consider this a debug command for right now.
 
-[Back to Top](#top)
+__NOTE:__ This command has been finished. @fernferret will remove that message when he posts a screenshot of this in action.
+
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="create"></a>Create Command
 #### Description:
@@ -137,12 +142,12 @@ Creates a new world and loads it.
 `/mvcreate my_world NORMAL`
 `/mvcreate my_hell NETHER`
 `/mvcreate my_cloud_world SKYLANDS`   
-`/mvcreate "My World with spaces in the name" NORMAL`[\*\*\*](#spacesnote)   
-`/mvcreate "My Seed World" NORMAL -s gargamel`[\*\*\*](#spacesnote)   
-`/mvcreate "My Seed World" NORMAL -s "Seed With Spaces!"`[\*\*\*](#spacesnote)   
+`/mvcreate "My World with spaces in the name" NORMAL`[[\*\*\*|Command-Reference#spacesnote]]   
+`/mvcreate "My Seed World" NORMAL -s gargamel`[[\*\*\*|Command-Reference#spacesnote]]   
+`/mvcreate "My Seed World" NORMAL -s "Seed With Spaces!"`[[\*\*\*|Command-Reference#spacesnote]]   
 `/mvcreate moon NORMAL -g BukkitFullOfMoon`   
-`/mvcreate "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone`[\*\*\*](#spacesnote)   
-`/mvcreate "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel`[\*\*\*](#spacesnote)   
+`/mvcreate "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone`[[\*\*\*|Command-Reference#spacesnote]]   
+`/mvcreate "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel`[[\*\*\*|Command-Reference#spacesnote]]   
 #### Aliases:
 `/mvcreate ...`   
 `/mvc ...`   
@@ -151,7 +156,7 @@ Creates a new world and loads it.
 `multiverse.core.create`   
 **DOES** require OP
 #### Details:
-The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the [`/mvmodify`](#modify) command. Please see the appropriate section below for [Seeds](#seeds) or [Custom Generators](#generators).
+The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the [[`/mvmodify`|Command-Reference#modify]] command. Please see the appropriate section below for [[Seeds|World-Properties#seeds]] or [[Custom Generators|World-Properties#generators].
 
 
 ##### World Name and Environment
@@ -189,7 +194,7 @@ You should know that if you decide to use spaces in your world name that wheneve
 
 `/mvtp My world name with spaces` will NOT work.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="import"></a>Import Command
 #### Description:
@@ -214,7 +219,7 @@ The import command is almost identical to the create command apart from the fact
 
 Worlds in folders are a [todo item](https://github.com/Herocraft/Multiverse-Core/issues/34). When that item gets completed, this message should be removed.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="reload"></a>Reload Command
 #### Description:
@@ -233,7 +238,7 @@ Reloads worlds.yml and config.yml.
 #### Details:
 The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the [`/mvmodify`](#modify) command
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="setspawn"></a>Set Spawn Command
 #### Description:
@@ -252,7 +257,7 @@ Sets the respawn point for the current world.
 #### Details:
 The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mvsetspawn` and it's set. To go to the spawn you can use `/mvspawn`.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="coord"></a>Coordinate Command
 #### Description:
@@ -270,7 +275,7 @@ Does **NOT** require OP
 #### Details:
 This command simply displays where you are and where you're looking. Useful for debugging.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="teleport"></a>Teleport Command
 #### Description:
@@ -290,7 +295,7 @@ Allows you to teleport to a different world.
 #### Details:
 The teleport command allows you to teleport yourself or others to a specified world. There are 2 different permissions associated with this command, `self` and `other` allowing you to teleport yourself and others, respectively. Even if you have the `tp.other` permission, you can only teleport people to worlds where **YOU** can go yourself. This will allow you to teleport a player to a world that they themselves cannot go to, as long as you have the permission to do so.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="who"></a>Who Command
 #### Description:
@@ -310,7 +315,7 @@ Does **NOT** require OP
 #### Details:
 Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="spawn"></a>Spawn Command
 #### Description:
@@ -331,7 +336,7 @@ Teleports you to the spawn.
 #### Details:
 Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world please see [`/mvtp`](#teleport). This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="unload"></a>Unload Command
 #### Description:
@@ -351,7 +356,7 @@ This command will **ONLY** unload the world from the server. It does **NOT** rem
 
 See also: [`/mvremove`](#remove) and [`/mvdelete`](#delete)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="remove"></a>Remove Command
 #### Description:
@@ -371,7 +376,7 @@ This command will unload the world from the server **AND** remove it from the Mu
 
 See also: [`/mvunload`](#unload) and [`/mvdelete`](#delete)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="delete"></a>Delete Command
 #### Description:
@@ -395,7 +400,7 @@ This command will destroy the life, universe and everything associated with the 
 
 See also: [`/mvconfirm`](#confirm), [`/mvunload`](#unload) and [`/mvremove`](#remove)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="confirm"></a>Confirm Command
 #### Description:
@@ -414,7 +419,7 @@ This command will confirm a requested action. See the [`/mvdelete`](#delete) com
 
 See also: [`/mvdelete`](#delete)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="purge"></a>Purge Command
 #### Description:
@@ -439,7 +444,7 @@ The Purge command allows you to remove all of a specified type of entity from a 
 
 If you specify the first parameter as `all` All worlds will be purged of the specified mob type. You are allowed to specify multiple mob types. Feel free to mix monsters and animals.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="modify"></a>Modify Command
 #### Description:
@@ -450,7 +455,7 @@ The modify command has been documented as 4 separate commands. Please see the li
 [`/mvmodify remove ...`](#modify_addremove)   
 [`/mvmodify clear ...`](#modify_clear)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="modify_set"></a>Modify Command (Set)
 #### Description:
@@ -494,7 +499,7 @@ The `animals` and `monsters` values when used with `set` will set the overall sp
 
 See also: [`/mvmodify {add|remove}`](#modify_addremove) and [`/mvmodify clear`](#mvmodify_clear)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="modify_addremove"></a>Modify Command (Add/Remove)
 #### Description:
@@ -531,7 +536,7 @@ The `animals` and `monsters` values when used with `add` or `remove` will add or
 
 See also: [`/mvmodify set`](#modify_set) and [`/mvmodify clear`](#modify_clear)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="modify_clear"></a>Modify Command (Clear)
 #### Description:
@@ -562,7 +567,7 @@ See the [[World Properties]] page for more detail on these variables.
 
 See also: [`/mvmodify set`](#modify_set) and [`/mvmodify {add|remove}`](#modify_addremove)
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="env"></a>Environment Command
 #### Description:
@@ -580,7 +585,7 @@ Does **NOT** require OP
 #### Details:
 Displays all valid environments that this Bukkit server knows about.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
 
 ## <a name="sleep"></a>Sleep Command \*\*WARNING: THIS COMMAND MAY GO AWAY!!!\*\*
 #### Description:
@@ -597,4 +602,4 @@ Takes you to the last bed you slept in.
 #### Details:
 Takes you to the last bed you slept in.
 
-[Back to Top](#top)
+[[Back to Top|Command-Reference#top]]
