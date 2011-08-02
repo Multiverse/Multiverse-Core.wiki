@@ -31,7 +31,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Mult
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
-[`/mv`](#help)
+`[[/mv|Command-Reference#help]]`
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
