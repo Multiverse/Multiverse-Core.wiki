@@ -8,26 +8,25 @@ If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Mult
 1. [[List Command|Command-Reference#list]]
 1. [[Information Command|Command-Reference#info]]
 1. [[Create Command|Command-Reference#create]]
-1. [Create Command](#create)
-1. [Import Command](#import)
-1. [Reload Command](#reload)
-1. [Set Spawn Command](#setspawn)
-1. [Coordinate Command](#coord)
-1. [Teleport Command](#teleport)
-1. [Who Command](#who)
-1. [Spawn Command](#spawn)
-1. [Unload Command](#unload)
-1. [Remove Command](#remove)
-1. [Delete Command](#delete)
-1. [Confirm Command](#confirm)
-1. [Purge Command](#purge)
-1. [Modify Command](#modify)
-  * [Set](#modify_set)
-  * [Add](#modify_addremove)
-  * [Remove](#modify_addremove)
-  * [Clear](#modify_clear)
-1. [Environment Command](#env)  
-1. [Sleep Command](#sleep)
+1. [[Import Command|Command-Reference#import]]
+1. [[Reload Command|Command-Reference#reload]]
+1. [[Set Spawn Command|Command-Reference#setspawn]]
+1. [[Coordinate Command|Command-Reference#coord]]
+1. [[Teleport Command|Command-Reference#teleport]]
+1. [[Who Command|Command-Reference#who]]
+1. [[Spawn Command|Command-Reference#spawn]]
+1. [[Unload Command|Command-Reference#unload]]
+1. [[Remove Command|Command-Reference#remove]]
+1. [[Delete Command|Command-Reference#delete]]
+1. [[Confirm Command|Command-Reference#confirm]]
+1. [[Purge Command|Command-Reference#purge]]
+1. [[Modify Command|Command-Reference#modify]]
+  * [[Set|Command-Reference#modify_set]]
+  * [[Add|Command-Reference#modify_addremove]]
+  * [[Remove|Command-Reference#modify_addremove]]
+  * [[Clear|Command-Reference#modify_clear]]
+1. [[Environment Command|Command-Reference#env]]
+1. [[Sleep Command(DISABLED)|Command-Reference#sleep]]
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
