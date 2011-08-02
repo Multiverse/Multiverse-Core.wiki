@@ -2,7 +2,7 @@
 
 If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
-## <a name="top"></a>Index
+## [](#top)Index
 1. [[Introduction|Command-Reference#intro]]
 1. [[Help Command|Command-Reference#help]]
 1. [[List Command|Command-Reference#list]]
@@ -26,7 +26,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Mult
   * [[Remove|Command-Reference#modify_addremove]]
   * [[Clear|Command-Reference#modify_clear]]
 1. [[Environment Command|Command-Reference#env]]
-1. [[Sleep Command(DISABLED)|Command-Reference#sleep]]
+1. [[Sleep Command\(DISABLED\)|Command-Reference#sleep]]
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
