@@ -3,10 +3,11 @@
 If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 ## <a name="top"></a>Index
-1. [Introduction](#intro)
-1. [Help Command](#help)
-1. [List Command](#list)
-1. [Information Command](#info)
+1. [[Introduction|Command-Reference#intro]]
+1. [[Help Command|Command-Reference#help]]
+1. [[List Command|Command-Reference#list]]
+1. [[Information Command|Command-Reference#info]]
+1. [[Create Command|Command-Reference#create]]
 1. [Create Command](#create)
 1. [Import Command](#import)
 1. [Reload Command](#reload)
