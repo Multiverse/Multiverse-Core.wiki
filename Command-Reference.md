@@ -1,5 +1,9 @@
 # Multiverse Command Reference
 
+
+[an example][id]
+
+
 If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 ## [](#top)Index
@@ -46,9 +50,9 @@ Let's look at a simple one first:
 This means that this command has one optional parameter, meaning you could type [`/mvinfo`](#info) __or__ [`/mvinfo world`](#info). Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
 #### Complex command example
 Let's look at the most complex example:   
-_NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's [actual documentation](#create)._
+_NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's [[actual documentation|Command-Reference#create]]._
 
-`[[/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]|Command-Reference#create]]`
+[[ ```/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]``` |Command-Reference#create]]
 
 
 At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [[seed|World-Properties#seed]] you must add `-s gargamel` to the command string. If you want a [[generator|World-Properties#generator]] the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [[Create Command reference|Command-Reference#create]]
