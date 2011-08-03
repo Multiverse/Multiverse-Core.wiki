@@ -1,9 +1,5 @@
 # Multiverse Command Reference
 
-
-[an example][id]
-
-
 If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 ## [](#top)Index
