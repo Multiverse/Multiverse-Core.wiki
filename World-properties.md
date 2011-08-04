@@ -1,4 +1,4 @@
-Here are the various properties of worlds that can be set in worlds.yml
+Here are the various properties of worlds that can be set in worlds.yml. This is a typical plugin configuration file and follows the same syntax.
 
 ***NOTE***: Huge WIP.
 
