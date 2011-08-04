@@ -1,1 +1,22 @@
-TODO: Document each property of a world that can be in worlds.yml
+Here are the various properties of worlds that can be set in worlds.yml
+
+***NOTE***: Huge WIP.
+
+#animals
+##spawn
+###Type
+Boolean
+###Description
+If true, animals will spawn in this world.
+
+#environment
+###Type
+String
+###Description
+The type of environment this world is under. Can currently be SKYLANDS, NETHER, and NORMAL.
+
+#generator
+###Type
+String
+###Description
+The terrain generator for this world. This is optional. See the generator syntax for details.
