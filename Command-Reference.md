@@ -95,8 +95,7 @@ Displays the Multiverse help pages.
 `/mvsearch`   
 `/mv search`
 #### Permission:
-`multiverse.help`   
-Does **NOT** require OP
+`multiverse.help`
 #### Details:
 Displays an in game help menu for Multiverse. This will only show users commands they have access to. Use the optional integer parameter to indicate which page you would like to view. The total number of pages will be displayed once you use `/mv` for the first time.
 
@@ -149,8 +148,7 @@ Creates a new world and loads it.
 `/mvc ...`   
 `/mv create ...`
 #### Permission:
-`multiverse.core.create`   
-**DOES** require OP
+`multiverse.core.create`
 #### Details:
 The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the `[[/mvmodify|Command-Reference#modify]]` command. Please see the appropriate section below for [[Seeds|World-Properties#seeds]] or [[Custom Generators|World-Properties#generators].
 
@@ -208,12 +206,9 @@ Imports an existing world folder.
 `/mvi ...`   
 `/mv import ...`
 #### Permission:
-`multiverse.core.import`   
-**DOES** require OP
+`multiverse.core.import`
 #### Details:
-The import command is almost identical to the create command apart from the fact that it is used to import a world folder that already exists. Since the world already exists, you cannot apply a new seed to it, however currently you **MUST** provide the correct environment **AND** Generator for the imported world. If you do not, bad things will happen to your world. We are working to remove these requirements. For this command you do NOT need the `-g GENERATOR` and in fact you will receive an error message if you provide the `-g`.
-
-Worlds in folders are a [todo item](https://github.com/Herocraft/Multiverse-Core/issues/34). When that item gets completed, this message should be removed.
+The import command is almost identical to the create command apart from the fact that it is used to import a world folder that already exists. Since the world already exists, you cannot apply a new seed to it, however currently you **MUST** provide the correct environment **AND** Generator for the imported world. If you do not, bad things will happen to your world. We are working to remove these requirements. For this command you do NOT need the `-g` when specifying a generator and in fact you will receive an error message if you provide the `-g`.
 
 [[Back to Top|Command-Reference#top]]
 
@@ -229,10 +224,9 @@ Reloads worlds.yml and config.yml.
 `/mvr`   
 `/mv reload`
 #### Permission:
-`multiverse.reload`   
-**DOES** require OP
+`multiverse.reload`
 #### Details:
-The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the [`/mvmodify`](#modify) command
+The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the `[[/mvmodify|Command-Reference#modify]]`command
 
 [[Back to Top|Command-Reference#top]]
 
@@ -248,10 +242,9 @@ Sets the respawn point for the current world.
 `/mvss`   
 `/mv set spawn`
 #### Permission:
-`multiverse.core.spawn.set`   
-**DOES** require OP
+`multiverse.core.spawn.set`
 #### Details:
-The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mvsetspawn` and it's set. To go to the spawn you can use `/mvspawn`.
+The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mvsetspawn` and it's set. To go to the spawn you can use `[[/mvspawn|Command-Reference#spawn]]`.
 
 [[Back to Top|Command-Reference#top]]
 
@@ -266,10 +259,9 @@ Displays your current coordinates.
 `/mvcoord`   
 `/mv coord`
 #### Permission:
-`multiverse.core.coord`   
-Does **NOT** require OP
+`multiverse.core.coord`
 #### Details:
-This command simply displays where you are and where you're looking. Useful for debugging.
+This command simply displays where you are and where you're looking/standing. Useful for getting un-lost.
 
 [[Back to Top|Command-Reference#top]]
 
@@ -286,8 +278,7 @@ Allows you to teleport to a different world.
 `/mv tp ...`
 #### Permission:
 `multiverse.core.tp.self`   
-`multiverse.core.tp.other`      
-**DOES** require OP (for both self and other)
+`multiverse.core.tp.other`
 #### Details:
 The teleport command allows you to teleport yourself or others to a specified world. There are 2 different permissions associated with this command, `self` and `other` allowing you to teleport yourself and others, respectively. Even if you have the `tp.other` permission, you can only teleport people to worlds where **YOU** can go yourself. This will allow you to teleport a player to a world that they themselves cannot go to, as long as you have the permission to do so.
 
@@ -306,8 +297,7 @@ Displays who is in which world(s).
 `/mvw ...`   
 `/mv who ...`
 #### Permission:
-`multiverse.core.list.who`         
-Does **NOT** require OP
+`multiverse.core.list.who`
 #### Details:
 Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter.
 
@@ -327,10 +317,9 @@ Teleports you to the spawn.
 `/mv spawn ...`
 #### Permission:
 `multiverse.core.spawn.self`   
-`multiverse.core.spawn.other`   
-**DOES** require OP (for both self and other)
+`multiverse.core.spawn.other`
 #### Details:
-Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world please see [`/mvtp`](#teleport). This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
+Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world or different location within a world please see `[[/mvtp|Command-Reference#teleport]]. This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
 
 [[Back to Top|Command-Reference#top]]
 
@@ -350,7 +339,7 @@ Unloads a world from the Bukkit server.
 #### Details:
 This command will **ONLY** unload the world from the server. It does **NOT** remove it from the Multiverse Configs OR delete the world folder.
 
-See also: [`/mvremove`](#remove) and [`/mvdelete`](#delete)
+See also: `[[/mv remove|Command-Reference#remove]]` and `[[/mv delete|Command-Reference#delete]]`
 
 [[Back to Top|Command-Reference#top]]
 
@@ -358,19 +347,19 @@ See also: [`/mvremove`](#remove) and [`/mvdelete`](#delete)
 #### Description:
 Unloads a world from the Bukkit server and removes it from the MV configs.
 #### Usage:
-`/mvremove {WORLD}`
+`/mv remove {WORLD}`
 #### Examples:
-`/mvremove world`
+`/mv remove world`
 #### Aliases:
-`/mvremove ...`   
-`/mv remove ...`
+`/mv remove ...`   
+`/mvremove ...`
 #### Permission:
 `multiverse.core.remove`   
 **DOES** require OP
 #### Details:
 This command will unload the world from the server **AND** remove it from the Multiverse Configs. It will **NOT** delete the world folder.
 
-See also: [`/mvunload`](#unload) and [`/mvdelete`](#delete)
+See also: `[[/mv unload|Command-Reference#unload]]` and `[[/mv delete|Command-Reference#delete]]`
 
 [[Back to Top|Command-Reference#top]]
 
@@ -388,13 +377,14 @@ Unloads a world from the Bukkit server, removes it from the MV configs **AND** _
 `multiverse.core.delete`   
 **DOES** require OP
 #### Details:
-This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires [`/mvconfirm`](#confirm). Here is an example usage of `/mvdelete`
+This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires `[[/mv confirm|Command-Reference#confirm]]`. Here is an example usage of `/mvdelete`
 
 `/mvdelete world`
 
-\*You now have 10 seconds to type [`/mvconfirm`](#confirm) or the world will **NOT** be deleted.\*
+\*You now have 10 seconds to type `[[/mv confirm|Command-Reference#confirm]]` or the world will **NOT** be deleted.\*
 
 See also: [`/mvconfirm`](#confirm), [`/mvunload`](#unload) and [`/mvremove`](#remove)
+See also: `[[/mv confirm|Command-Reference#confirm]]`, `[[/mv unload|Command-Reference#unload]]` and `[[/mv remove|Command-Reference#remove]]`
 
 [[Back to Top|Command-Reference#top]]
 
