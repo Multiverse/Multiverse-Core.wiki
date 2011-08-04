@@ -538,10 +538,9 @@ Clears all values from a list property
 `/mvm clear ...`   
 `/mvmclear ...`
 #### Permission:
-`multiverse.core.modify`   
-**DOES** require OP
+`multiverse.core.modify`
 #### Details:
-The modify command lets you clear an entire list without having to use a bunch of `/mvmremove ...` commands. If you do not specify a world, the current world will be used. A world is __required__ from the console.
+The modify clear command lets you clear an entire list without having to use a bunch of `/mv modify remove ...` commands. If you do not specify a world, the current world will be used. A world is __required__ from the console.
 
 ##### Variables you can clear:
 
@@ -551,7 +550,7 @@ The modify command lets you clear an entire list without having to use a bunch o
 
 See the [[World Properties]] page for more detail on these variables.
 
-See also: [`/mvmodify set`](#modify_set) and [`/mvmodify {add|remove}`](#modify_addremove)
+See also: `[[/mv modify set|Command-Reference#modify_set]]` and [[/mv modify {add&#166;remove}|Command-Reference#modify_addremove]]`
 
 [[Back to Top|Command-Reference#top]]
 
@@ -566,14 +565,13 @@ Displays the valid environments.
 `/mvenv`   
 `/mv env`
 #### Permission:
-`multiverse.core.list.environments`   
-Does **NOT** require OP
+`multiverse.core.list.environments`
 #### Details:
 Displays all valid environments that this Bukkit server knows about.
 
 [[Back to Top|Command-Reference#top]]
 
-## <a name="sleep"></a>Sleep Command \*\*WARNING: THIS COMMAND MAY GO AWAY!!!\*\*
+## <a name="sleep"></a>Sleep Command \*\*WARNING: THIS COMMAND IS CURRENTLY BROKEN!!!\*\*
 #### Description:
 Takes you to the last bed you slept in.
 #### Usage:
@@ -583,8 +581,7 @@ Takes you to the last bed you slept in.
 #### Aliases:
 `/mv sleep`
 #### Permission:
-`multiverse.sleep`   
-**DOES** require OP
+`multiverse.sleep`
 #### Details:
 Takes you to the last bed you slept in.
 
