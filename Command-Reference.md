@@ -35,7 +35,7 @@ In Multiverse 2, we have included a handy new help system. To access this help, 
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
-Whenever reading this wiki or the in game `/mv` help, you should remember that items in __ALL CAPPS__ should be replaced with a variable. Items in lowercase should be typed exactly how they appear. 
+Whenever reading this wiki or the in game `[[/mv|Command-Reference#help]]` help, you should remember that items in __ALL CAPPS__ should be replaced with a variable. Items in lowercase should be typed exactly how they appear. 
 #### Optional vs. Required Params
 Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly braces (`{}`) are __REQUIRED__ 
 #### Simple command example
@@ -43,12 +43,12 @@ Let's look at a simple one first:
 
 `[[/mvinfo [WORLD]|Command-Reference#info]]`
 
-This means that this command has one optional parameter, meaning you could type [`/mvinfo`](#info) __or__ [`/mvinfo world`](#info). Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
+This means that this command has one optional parameter, meaning you could type `[[/mv info|Command-Reference#info]]` __or__ `[[/mv info world|Command-Reference#info]]`. Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
 #### Complex command example
 Let's look at the most complex example:   
-_NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's [[actual documentation|Command-Reference#create]]._
+_NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to the [[Create Command|Command-Reference#create]]._
 
-[[ ```/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]``` |Command-Reference#create]]
+`[[/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID&#93;&#93;|Command-Reference#create]]`
 
 
 At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [[seed|World-Properties#seed]] you must add `-s gargamel` to the command string. If you want a [[generator|World-Properties#generator]] the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [[Create Command reference|Command-Reference#create]]
@@ -65,8 +65,7 @@ Displays a listing of all worlds that you can enter.
 `/mvl ...`   
 `/mv list ...`
 #### Permission:
-`multiverse.core.list`   
-Does **NOT** require OP
+`multiverse.core.list`
 #### Details:
 The list command will only show you the worlds that you have access to enter. For example, if you are blacklisted in `sky` but not in `world` and `world_nether`, when you type `/mvlist` you would see:
 
@@ -78,9 +77,9 @@ This allows you to have worlds that are completely unknown to people. Keep in mi
 
 [[Back to Top|Command-Reference#top]]
 
-## <a name="help"></a>Help Command
+## [](#help)Help Command
 #### Description:
-Displays the Multiverse help pages
+Displays the Multiverse help pages.
 #### Usage:
 `/mv [FILTER] [PAGE #]`
 #### Examples:
@@ -105,11 +104,9 @@ The help command now supports searching! This means if you type `/mvh del` you w
 
 __NOTE:__ When searching, if you try: `/mv delete` you will see the help for the __Delete Command__. This is because you have hit the nail on the head with your search: you typed the exact name of a command! If you wish to __search__ for any commands that contain the word 'delete', use any of the other help aliases: `/mvh delete`, `/mvhelp delete`, `/mv help delete`...
 
-The items in this Wiki are organized in the order they will appear in the help pages, except for the Help Command. It is assumed that you understand the usage of the command since you will have had to use it to show the help menu...
-
 [[Back to Top|Command-Reference#top]]
 
-## <a name="info"></a>Information Command
+## [](#info)Information Command
 #### Description:
 Displays information about the world you're in or the world you pass in.
 #### Usage:
@@ -124,8 +121,7 @@ Displays information about the world you're in or the world you pass in.
 `/mvi ...`   
 `/mv info ...`
 #### Permission:
-`multiverse.core.info`   
-Does **NOT** require OP
+`multiverse.core.info`
 #### Details:
 The info command is currently __UNFINISHED__ it is primarily used so that you can tell the developers exactly how MV knows your world is configured. You can also use it to ensure that the world is behaving the way you want it to. Please consider this a debug command for right now.
 
@@ -133,7 +129,7 @@ __NOTE:__ This command has been finished. @fernferret will remove that message w
 
 [[Back to Top|Command-Reference#top]]
 
-## <a name="create"></a>Create Command
+## [](#create)Create Command
 #### Description:
 Creates a new world and loads it.
 #### Usage:
@@ -142,12 +138,12 @@ Creates a new world and loads it.
 `/mvcreate my_world NORMAL`
 `/mvcreate my_hell NETHER`
 `/mvcreate my_cloud_world SKYLANDS`   
-`/mvcreate "My World with spaces in the name" NORMAL`[[\*\*\*|Command-Reference#spacesnote]]   
-`/mvcreate "My Seed World" NORMAL -s gargamel`[[\*\*\*|Command-Reference#spacesnote]]   
-`/mvcreate "My Seed World" NORMAL -s "Seed With Spaces!"`[[\*\*\*|Command-Reference#spacesnote]]   
+`/mvcreate "My World with spaces in the name" NORMAL` [[***|Command-Reference#spacesnote]]   
+`/mvcreate "My Seed World" NORMAL -s gargamel` [[***|Command-Reference#spacesnote]]   
+`/mvcreate "My Seed World" NORMAL -s "Seed With Spaces!"` [[***|Command-Reference#spacesnote]]   
 `/mvcreate moon NORMAL -g BukkitFullOfMoon`   
-`/mvcreate "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone`[[\*\*\*|Command-Reference#spacesnote]]   
-`/mvcreate "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel`[[\*\*\*|Command-Reference#spacesnote]]   
+`/mvcreate "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone` [[***|Command-Reference#spacesnote]]   
+`/mvcreate "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel` [[***|Command-Reference#spacesnote]]   
 #### Aliases:
 `/mvcreate ...`   
 `/mvc ...`   
@@ -160,9 +156,9 @@ The create command allows you to add new worlds to your server thus allowing man
 
 
 ##### World Name and Environment
-When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using `/mvenv`. Your world names **CAN** have spaces.[\*\*\*](#spacesnote)
+When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using [[`/mvenv`|Command-Reference#env]]. Your world names **CAN** have spaces[[***|Command-Reference#spacesnote]], but we recommend you keep your folder names sensible and use the [[Alias Feature|World-Properties#alias]]
 
-##### <a name="seeds"></a>Seeds
+##### [](#seeds)Seeds
 You can create a world with a custom seed by adding `-s SEEDNAME` after the 2 required params. Here is an example that creates the famed gargamel world and names it mountain\_world:
 
 `/mvcreate mountain_world NORMAL -s gargamel`
@@ -170,16 +166,16 @@ You can create a world with a custom seed by adding `-s SEEDNAME` after the 2 re
 You can use spaces in your seeds as long as you surround them with quotes. You cannot use a seed name with quotes in it
 
 
-##### <a name="generators"></a>Generators
+##### [](#generators)Generators
 
-Multiverse 2 supports Custom Generators. What does this mean? We support any plugin that makes use of the Bukkit custom generator feature. If an author has implemented their own style that does NOT use the custom generator method [described here](http://forums.bukkit.org/threads/chunkgenerators-blockpopulators-faq.22795/), it may not work with MV. We will try and keep an updated page of [[Custom Generator Plugins]].
+Multiverse 2 supports Custom Generators. What does this mean? We support any plugin that makes use of the Bukkit custom generator feature. If an author has implemented their own style that does NOT use the custom generator method [described here](http://forums.bukkit.org/threads/22795/), it may not work with MV. We will try and keep an updated page of [[Custom Generator Plugins]].
 
 Once you've found a plugin you want to use, copy the jar of that plugin to your plugins folder. Then all that's left to do is type a single command:   
 (For this example I've decided to use [BukkitFullOfMoon](https://github.com/Dinnerbone/BukkitFullOfMoon) which will generate a cratered moon world by @Dinnerbone).
 
 `/mvcreate moon NORMAL -g BukkitFullOfMoon`
 
-The `BukkitFullOfMoon` above is the plugin name. This plugin only has one generator, and it's defined correctly, so no `:GENID` is needed. Some plugins may contain multiple generators, in which case you would type this: (This next one I'm making up entirely...)
+The `BukkitFullOfMoon` above is the plugin name. This plugin only has one generator, and it's defined correctly, so the `:GENID` is needed. Some plugins may contain multiple generators, in which case you would type this: (This next one I'm making up entirely...)
 
 `/mvcreate land_lake NORMAL -g WaterWorlds:Lakes`
 
@@ -187,8 +183,8 @@ OR
 
 `/mvcreate hell_lake NORMAL -g WaterWorlds:LavaLakes`
 
-#### <a name="spacesnote"></a>\*\*\*A note about spaces in world names:
-You should know that if you decide to use spaces in your world name that whenever people want to use `/mvtp`, `/mvmodify` or any command that takes the world name as a param, they will have to surround the name in quotes, like so:
+#### [](#spacesnote)\*\*\*A note about spaces in world names:
+You should know that if you decide to use spaces in your world name that whenever people want to use [[`/mvtp`|Command-Reference#mvtp]], `[[/mvmodify|Command-Reference#modify]]` or any command that takes the world name as a param, they will have to surround the name in quotes, like so:
 
 `/mvtp "My world name with spaces"`
 
