@@ -182,7 +182,7 @@ OR
 `/mv create hell_lake NORMAL -g WaterWorlds:LavaLakes`
 
 #### [](#spacesnote)\*\*\*A note about spaces in world names:
-You should know that if you decide to use spaces in your world name that whenever people want to use [[`/mvtp`|Command-Reference#mvtp]], `[[/mvmodify|Command-Reference#modify]]` or any command that takes the world name as a param, they will have to surround the name in quotes, like so:
+You should know that if you decide to use spaces in your world name that whenever people want to use `[[/mv tp|Command-Reference#teleport]]`, `[[/mv modify|Command-Reference#modify]]` or any command that takes the world name as a param, they will have to surround the name in quotes, like so:
 
 `/mv tp "My world name with spaces"`
 
