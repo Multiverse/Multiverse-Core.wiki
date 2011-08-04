@@ -41,14 +41,14 @@ Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly brac
 #### Simple command example
 Let's look at a simple one first:
 
-`[[/mvinfo [WORLD]|Command-Reference#info]]`
+`[[/mv info [WORLD]|Command-Reference#info]]`
 
 This means that this command has one optional parameter, meaning you could type `[[/mv info|Command-Reference#info]]` __or__ `[[/mv info world|Command-Reference#info]]`. Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
 #### Complex command example
 Let's look at the most complex example:   
 _NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to the [[Create Command|Command-Reference#create]]._
 
-`[[/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID&#93;&#93;|Command-Reference#create]]`
+`[[/mv create {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID&#93;&#93;|Command-Reference#create]]`
 
 
 At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [[seed|World-Properties#seed]] you must add `-s gargamel` to the command string. If you want a [[generator|World-Properties#generator]] the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [[Create Command reference|Command-Reference#create]]
@@ -57,13 +57,13 @@ At first you will notice that there are 2 required params, __NAME__ and __ENV__.
 #### Description:
 Displays a listing of all worlds that you can enter.
 #### Usage:
-`/mvlist`
+`/mv list`
 #### Example:
-`/mvlist`
+`/mv list`
 #### Aliases:
-`/mvlist ...`   
-`/mvl ...`   
-`/mv list ...`
+`/mv list`   
+`/mvl`   
+`/mvlist`
 #### Permission:
 `multiverse.core.list`
 #### Details:
@@ -109,16 +109,16 @@ __NOTE:__ When searching, if you try: `/mv delete` you will see the help for the
 #### Description:
 Displays information about the world you're in or the world you pass in.
 #### Usage:
-`/mvinfo [WORLD] [PAGE #]`
+`/mv info [WORLD] [PAGE #]`
 #### Examples:
-`/mvinfo`   
-`/mvinfo 2`   
-`/mvinfo world`   
-`/mvinfo world 2`
+`/mv info`   
+`/mv info 2`   
+`/mv info world`   
+`/mv info world 2`
 #### Aliases:
-`/mvinfo ...`   
+`/mv info ...`   
 `/mvi ...`   
-`/mv info ...`
+`/mvinfo ...`
 #### Permission:
 `multiverse.core.info`
 #### Details:
@@ -132,34 +132,34 @@ __NOTE:__ This command has been finished. @fernferret will remove that message w
 #### Description:
 Creates a new world and loads it.
 #### Usage:
-`/mvcreate {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]`
+`/mv create {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]`
 #### Examples:
-`/mvcreate my_world NORMAL`
-`/mvcreate my_hell NETHER`
-`/mvcreate my_cloud_world SKYLANDS`   
-`/mvcreate "My World with spaces in the name" NORMAL` [[***|Command-Reference#spacesnote]]   
-`/mvcreate "My Seed World" NORMAL -s gargamel` [[***|Command-Reference#spacesnote]]   
-`/mvcreate "My Seed World" NORMAL -s "Seed With Spaces!"` [[***|Command-Reference#spacesnote]]   
-`/mvcreate moon NORMAL -g BukkitFullOfMoon`   
-`/mvcreate "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone` [[***|Command-Reference#spacesnote]]   
-`/mvcreate "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel` [[***|Command-Reference#spacesnote]]   
+`/mv create my_world NORMAL`
+`/mv create my_hell NETHER`
+`/mv create my_cloud_world SKYLANDS`   
+`/mv create "My World with spaces in the name" NORMAL` [[***|Command-Reference#spacesnote]]   
+`/mv create "My Seed World" NORMAL -s gargamel` [[***|Command-Reference#spacesnote]]   
+`/mv create "My Seed World" NORMAL -s "Seed With Spaces!"` [[***|Command-Reference#spacesnote]]   
+`/mv create moon NORMAL -g BukkitFullOfMoon`   
+`/mv create "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone` [[***|Command-Reference#spacesnote]]   
+`/mv create "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel` [[***|Command-Reference#spacesnote]]   
 #### Aliases:
-`/mvcreate ...`   
+`/mv create ...`   
 `/mvc ...`   
-`/mv create ...`
+`/mvcreate ...`
 #### Permission:
 `multiverse.core.create`
 #### Details:
-The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the `[[/mvmodify|Command-Reference#modify]]` command. Please see the appropriate section below for [[Seeds|World-Properties#seeds]] or [[Custom Generators|World-Properties#generators].
+The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the `[[/mv modify|Command-Reference#modify]]` command. Please see the appropriate section below for [[Seeds|World-Properties#seeds]] or [[Custom Generators|World-Properties#generators].
 
 
 ##### World Name and Environment
-When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using [[`/mvenv`|Command-Reference#env]]. Your world names **CAN** have spaces[[***|Command-Reference#spacesnote]], but we recommend you keep your folder names sensible and use the [[Alias Feature|World-Properties#alias]]
+When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using [[`/mv env`|Command-Reference#env]]. Your world names **CAN** have spaces[[***|Command-Reference#spacesnote]], but we recommend you keep your folder names sensible and use the [[Alias Feature|World-Properties#alias]]
 
 ##### <a name="seeds"></a>Seeds
 You can create a world with a custom seed by adding `-s SEEDNAME` after the 2 required params. Here is an example that creates the famed gargamel world and names it mountain\_world:
 
-`/mvcreate mountain_world NORMAL -s gargamel`
+`/mv create mountain_world NORMAL -s gargamel`
 
 You can use spaces in your seeds as long as you surround them with quotes. You cannot use a seed name with quotes in it
 
@@ -171,22 +171,22 @@ Multiverse 2 supports Custom Generators. What does this mean? We support any plu
 Once you've found a plugin you want to use, copy the jar of that plugin to your plugins folder. Then all that's left to do is type a single command:   
 (For this example I've decided to use [BukkitFullOfMoon](https://github.com/Dinnerbone/BukkitFullOfMoon) which will generate a cratered moon world by @Dinnerbone).
 
-`/mvcreate moon NORMAL -g BukkitFullOfMoon`
+`/mv create moon NORMAL -g BukkitFullOfMoon`
 
 The `BukkitFullOfMoon` above is the plugin name. This plugin only has one generator, and it's defined correctly, so the `:GENID` is needed. Some plugins may contain multiple generators, in which case you would type this: (This next one I'm making up entirely...)
 
-`/mvcreate land_lake NORMAL -g WaterWorlds:Lakes`
+`/mv create land_lake NORMAL -g WaterWorlds:Lakes`
 
 OR
 
-`/mvcreate hell_lake NORMAL -g WaterWorlds:LavaLakes`
+`/mv create hell_lake NORMAL -g WaterWorlds:LavaLakes`
 
 #### [](#spacesnote)\*\*\*A note about spaces in world names:
 You should know that if you decide to use spaces in your world name that whenever people want to use [[`/mvtp`|Command-Reference#mvtp]], `[[/mvmodify|Command-Reference#modify]]` or any command that takes the world name as a param, they will have to surround the name in quotes, like so:
 
-`/mvtp "My world name with spaces"`
+`/mv tp "My world name with spaces"`
 
-`/mvtp My world name with spaces` will NOT work.
+`/mv tp My world name with spaces` will NOT work.
 
 [[Back to Top|Command-Reference#top]]
 
@@ -194,17 +194,17 @@ You should know that if you decide to use spaces in your world name that wheneve
 #### Description:
 Imports an existing world folder.
 #### Usage:
-`/mvimport {NAME} {ENV} [GENERATOR[:ID]]`
+`/mv import {NAME} {ENV} [GENERATOR[:ID]]`
 #### Examples:
-`/mvimport my_world NORMAL`
-`/mvimport my_hell NETHER`
-`/mvimport my_cloud_world SKYLANDS`   
-`/mvimport "My World with spaces in the name" NORMAL`[\*\*\*](#spacesnote)   
-`/mvimport moon NORMAL -g BukkitFullOfMoon`
+`/mv import my_world NORMAL`
+`/mv import my_hell NETHER`
+`/mv import my_cloud_world SKYLANDS`   
+`/mv import "My World with spaces in the name" NORMAL`[\*\*\*](#spacesnote)   
+`/mv import moon NORMAL -g BukkitFullOfMoon`
 #### Aliases:
-`/mvimport ...`   
+`/mv import ...`   
 `/mvi ...`   
-`/mv import ...`
+`/mvimport ...`
 #### Permission:
 `multiverse.core.import`
 #### Details:
@@ -216,17 +216,17 @@ The import command is almost identical to the create command apart from the fact
 #### Description:
 Reloads worlds.yml and config.yml.
 #### Usage:
-`/mvreload`
-#### Examples:
-`/mvreload`
-#### Aliases:
-`/mvreload`   
-`/mvr`   
 `/mv reload`
+#### Examples:
+`/mv reload`
+#### Aliases:
+`/mv reload`   
+`/mvr`   
+`/mvreload`
 #### Permission:
-`multiverse.reload`
+`multiverse.core.reload`
 #### Details:
-The reload command simply reads your `worlds.yml` and `config.yml` files. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the `[[/mvmodify|Command-Reference#modify]]`command
+The reload command will reload any Multiverse-Core as well as __any Official Multiverse Plugin__ configs. Any values currently loaded into memory will be replaced with the config values. These configs also get reloaded on plugin load/server restart, so there is no need to use if after one of those. Any value in `worlds.yml` can be modified in game by using the `[[/mvmodify|Command-Reference#modify]]`command
 
 [[Back to Top|Command-Reference#top]]
 
@@ -234,17 +234,17 @@ The reload command simply reads your `worlds.yml` and `config.yml` files. Any va
 #### Description:
 Sets the respawn point for the current world.
 #### Usage:
-`/mvsetspawn`
-#### Examples:
-`/mvsetspawn`
-#### Aliases:
-`/mvsetspawn`   
-`/mvss`   
 `/mv set spawn`
+#### Examples:
+`/mv set spawn`
+#### Aliases:
+`/mv set spawn`   
+`/mvss`   
+`/mvsetspawn`
 #### Permission:
 `multiverse.core.spawn.set`
 #### Details:
-The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mvsetspawn` and it's set. To go to the spawn you can use `[[/mvspawn|Command-Reference#spawn]]`.
+The set spawn command does exactly what it sounds like. You can walk to where you want players to spawn, type `/mv set spawn` and it's set. To go to the spawn you can use `[[/mv spawn|Command-Reference#spawn]]`.
 
 [[Back to Top|Command-Reference#top]]
 
@@ -252,12 +252,12 @@ The set spawn command does exactly what it sounds like. You can walk to where yo
 #### Description:
 Displays your current coordinates.
 #### Usage:
-`/mvcoord`
-#### Examples:
-`/mvcoord`
-#### Aliases:
-`/mvcoord`   
 `/mv coord`
+#### Examples:
+`/mv coord`
+#### Aliases:
+`/mv coord`   
+`/mvcoord`
 #### Permission:
 `multiverse.core.coord`
 #### Details:
@@ -269,13 +269,13 @@ This command simply displays where you are and where you're looking/standing. Us
 #### Description:
 Allows you to teleport to a different world.
 #### Usage:
-`/mvtp [PLAYER] {WORLD}`
+`/mv tp [PLAYER] {WORLD}`
 #### Examples:
-`/mvtp world`   
-`/mvtp Rigby90 world_nether`
+`/mv tp world`   
+`/mv tp Rigby90 world_nether`
 #### Aliases:
-`/mvtp ...`   
-`/mv tp ...`
+`/mv tp ...`   
+`/mvtp ...`
 #### Permission:
 `multiverse.core.tp.self`   
 `multiverse.core.tp.other`
@@ -288,14 +288,14 @@ The teleport command allows you to teleport yourself or others to a specified wo
 #### Description:
 Displays who is in which world(s).
 #### Usage:
-`/mvwho [WORLD]`
+`/mv who [WORLD]`
 #### Examples:
-`/mvwho`   
-`/mvwho world_nether`
+`/mv who`   
+`/mv who world_nether`
 #### Aliases:
-`/mvwho ...`   
+`/mv who ...`   
 `/mvw ...`   
-`/mv who ...`
+`/mvwho ...`
 #### Permission:
 `multiverse.core.list.who`
 #### Details:
@@ -307,19 +307,19 @@ Displays who is currently in which worlds. If you want to see who is in a specif
 #### Description:
 Teleports you to the spawn.
 #### Usage:
-`/mvspawn [PLAYER]`
+`/mv spawn [PLAYER]`
 #### Examples:
-`/mvspawn`   
-`/mvspawn lithium3141`
+`/mv spawn`   
+`/mv spawn lithium3141`
 #### Aliases:
-`/mvspawn ...`   
+`/mv spawn ...`   
 `/mvs ...`   
-`/mv spawn ...`
+`/mvspawn ...`
 #### Permission:
 `multiverse.core.spawn.self`   
 `multiverse.core.spawn.other`
 #### Details:
-Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world or different location within a world please see `[[/mvtp|Command-Reference#teleport]]. This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
+Allows you to teleport yourself (or another player) to the current world's spawn. If you want to teleport a player to a different world or different location within a world please see `[[/mv tp|Command-Reference#teleport]]. This command does tell the teleportee who teleported them, even if it was the console. This is done to prevent admin abuse.
 
 [[Back to Top|Command-Reference#top]]
 
@@ -327,12 +327,12 @@ Allows you to teleport yourself (or another player) to the current world's spawn
 #### Description:
 Unloads a world from the Bukkit server.
 #### Usage:
-`/mvunload {WORLD}`
+`/mv unload {WORLD}`
 #### Examples:
-`/mvunload world`
+`/mv unload world`
 #### Aliases:
-`/mvunload ...`   
-`/mv unload ...`
+`/mv unload ...`   
+`/mvunload ...`
 #### Permission:
 `multiverse.core.unload`   
 **DOES** require OP
@@ -367,23 +367,22 @@ See also: `[[/mv unload|Command-Reference#unload]]` and `[[/mv delete|Command-Re
 #### Description:
 Unloads a world from the Bukkit server, removes it from the MV configs **AND** _DELETES_ the world folder.
 #### Usage:
-`/mvdelete {WORLD}`
+`/mv delete {WORLD}`
 #### Examples:
-`/mvdelete world`
+`/mv delete world`
 #### Aliases:
-`/mvdelete ...`   
-`/mv delete ...`
+`/mv delete ...`   
+`/mvdelete ...`
 #### Permission:
 `multiverse.core.delete`   
 **DOES** require OP
 #### Details:
-This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires `[[/mv confirm|Command-Reference#confirm]]`. Here is an example usage of `/mvdelete`
+This command will destroy the life, universe and everything associated with the world you pass as a parameter. For this reason, this command requires `[[/mv confirm|Command-Reference#confirm]]`. Here is an example usage:
 
-`/mvdelete world`
+`/mv delete world`
 
 \*You now have 10 seconds to type `[[/mv confirm|Command-Reference#confirm]]` or the world will **NOT** be deleted.\*
 
-See also: [`/mvconfirm`](#confirm), [`/mvunload`](#unload) and [`/mvremove`](#remove)
 See also: `[[/mv confirm|Command-Reference#confirm]]`, `[[/mv unload|Command-Reference#unload]]` and `[[/mv remove|Command-Reference#remove]]`
 
 [[Back to Top|Command-Reference#top]]
@@ -392,18 +391,18 @@ See also: `[[/mv confirm|Command-Reference#confirm]]`, `[[/mv unload|Command-Ref
 #### Description:
 Confirms an action that could destroy the life, the universe and everything.
 #### Usage:
-`/mvconfirm`
+`/mv confirm`
 #### Examples:
-`/mvconfirm`
+`/mv confirm`
 #### Aliases:
+`/mv confirm`   
 `/mvconfirm`
 #### Permission:
-`multiverse.core.confirm`   
-**DOES** require OP
+`multiverse.core.confirm`
 #### Details:
-This command will confirm a requested action. See the [`/mvdelete`](#delete) command for an example use. If you fire up your server and type `/mvconfirm`, nothing will happen.
+This command will confirm a requested action. See the `[[/mv delete|Command-Reference#delete]]` command for an example use. If you fire up your server and type `/mv confirm`, nothing will happen.
 
-See also: [`/mvdelete`](#delete)
+See also: `[[/mv delete|Command-Reference#delete]]` and `[[/mv tp|Command-Reference#teleport]]`
 
 [[Back to Top|Command-Reference#top]]
 
@@ -411,17 +410,17 @@ See also: [`/mvdelete`](#delete)
 #### Description:
 Removes the specified entities from the specified worlds
 #### Usage:
-`/mvpurge [WORLD|all] {all|animals|monsters|MOBNAME}`
+`/mv purge [WORLD|all] {all|animals|monsters|MOBNAME}`
 #### Examples:
-`/mvpurge all`   
-`/mvpurge world all`   
-`/mvpurge all all`   
-`/mvpurge world CREEPER`
-`/mvpurge world CREEPER,PIG,ZOMBIE`      
-`/mvpurge all monsters`
+`/mv purge all`   
+`/mv purge world all`   
+`/mv purge all all`   
+`/mv purge world CREEPER`
+`/mv purge world CREEPER,PIG,ZOMBIE`      
+`/mv purge all monsters`
 #### Aliases:
-`/mvpurge`
 `/mv purge`
+`/mvpurge`
 #### Permission:
 `multiverse.core.purge`   
 **DOES** require OP
@@ -436,10 +435,10 @@ If you specify the first parameter as `all` All worlds will be purged of the spe
 #### Description:
 The modify command has been documented as 4 separate commands. Please see the links below.
 #### Usage:
-[`/mvmodify set ...`](#modify_set)   
-[`/mvmodify add ...`](#modify_addremove)   
-[`/mvmodify remove ...`](#modify_addremove)   
-[`/mvmodify clear ...`](#modify_clear)
+`[[/mv modify set ...|Command-Reference#modify_set]]`   
+`[[/mv modify add ...|Command-Reference#modify_addremove]]`   
+`[[/mv modify remove ...|Command-Reference#modify_addremove]]`   
+`[[/mv modify clear ...|Command-Reference#modify_clear]]`
 
 [[Back to Top|Command-Reference#top]]
 
@@ -447,13 +446,13 @@ The modify command has been documented as 4 separate commands. Please see the li
 #### Description:
 Modifies a world's variable
 #### Usage:
-`/mvmodify set {PROPERTY} {VALUE} [WORLD]`
+`/mv modify set {PROPERTY} {VALUE} [WORLD]`
 #### Examples:
-`/mvmodify set animals false`   
-`/mvmodify set pvp true world`
+`/mv modify set animals false`   
+`/mv modify set pvp true world`
 #### Aliases:
-`/mvmodify set ...`   
 `/mv modify set ...`   
+`/mvmodify set ...`   
 `/mvm set ...`   
 `/mvmset ...`
 #### Permission:
@@ -478,12 +477,12 @@ The modify command lets you set the variables for your Multiverse worlds in game
 
 See the [[World Properties]] page for more detail on these variables.
 
-The second item is the type required. This means you cannot do `/mvmodify set scale fish` or `/mvmodify set animals 7`
+The second item is the type required. This means you cannot do `/mv modify set scale fish` or `/mv modify set animals 7`
 
 #####A note about animals and monsters:
-The `animals` and `monsters` values when used with `set` will set the overall spawn behavior of animals/monsters. If you have any monsters in the `monsters` list and you `/mvmodify set monsters true` you're saying:   "I want monsters to spawn, __except__ the ones in the monsters list"
+The `animals` and `monsters` values when used with `set` will set the overall spawn behavior of animals/monsters. If you have any monsters in the `monsters` list and you `/mv modify set monsters true` you're saying:   "I want monsters to spawn, __except__ the ones in the monsters list"
 
-See also: [`/mvmodify {add|remove}`](#modify_addremove) and [`/mvmodify clear`](#mvmodify_clear)
+See also: `[[/mv modify {add/remove}|Command-Reference#modify_addremove]]` and `[[/mv modify clear|Command-Reference#modify_clear]]`
 
 [[Back to Top|Command-Reference#top]]
 
@@ -528,10 +527,10 @@ See also: [`/mvmodify set`](#modify_set) and [`/mvmodify clear`](#modify_clear)
 #### Description:
 Clears all values from a list property
 #### Usage:
-`/mvmodify clear {PROPERTY} [WORLD]`
+`/mv modify clear {PROPERTY} [WORLD]`
 #### Examples:
-`/mvmodify clear playerwhitelist`   
-`/mvmodify clear monsters world_nether`
+`/mv modify clear playerwhitelist`   
+`/mv modify clear monsters world_nether`
 #### Aliases:
 `/mvmodify clear ...`   
 `/mv modify clear ...`   
@@ -558,9 +557,9 @@ See also: `[[/mv modify set|Command-Reference#modify_set]]` and [[/mv modify {ad
 #### Description:
 Displays the valid environments.
 #### Usage:
-`/mvenv`
+`/mv env`
 #### Examples:
-`/mvenv`
+`/mv env`
 #### Aliases:
 `/mvenv`   
 `/mv env`
