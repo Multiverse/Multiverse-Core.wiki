@@ -53,7 +53,7 @@ _NOTE: This is the most complex command in MV2 and in order to use it correctly,
 
 At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [[seed|World-Properties#seed]] you must add `-s gargamel` to the command string. If you want a [[generator|World-Properties#generator]] the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [[Create Command reference|Command-Reference#create]]
 
-## [](#list)List Command
+## <a name="list"></a>List Command
 #### Description:
 Displays a listing of all worlds that you can enter.
 #### Usage:
@@ -77,7 +77,7 @@ This allows you to have worlds that are completely unknown to people. Keep in mi
 
 [[Back to Top|Command-Reference#top]]
 
-## [](#help)Help Command
+## <a name="help"></a>Help Command
 #### Description:
 Displays the Multiverse help pages.
 #### Usage:
@@ -106,7 +106,7 @@ __NOTE:__ When searching, if you try: `/mv delete` you will see the help for the
 
 [[Back to Top|Command-Reference#top]]
 
-## [](#info)Information Command
+## <a name="info"></a>Information Command
 #### Description:
 Displays information about the world you're in or the world you pass in.
 #### Usage:
@@ -129,7 +129,7 @@ __NOTE:__ This command has been finished. @fernferret will remove that message w
 
 [[Back to Top|Command-Reference#top]]
 
-## [](#create)Create Command
+## <a name="create"></a>Create Command
 #### Description:
 Creates a new world and loads it.
 #### Usage:
@@ -152,13 +152,13 @@ Creates a new world and loads it.
 `multiverse.core.create`   
 **DOES** require OP
 #### Details:
-The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the [[`/mvmodify`|Command-Reference#modify]] command. Please see the appropriate section below for [[Seeds|World-Properties#seeds]] or [[Custom Generators|World-Properties#generators].
+The create command allows you to add new worlds to your server thus allowing many different worlds of many different types. Each world has many properties that you can edit and tweak. Please see the [[World Properties]] page for information on each of these settings. In addition, you can modify worlds **in game** by using the `[[/mvmodify|Command-Reference#modify]]` command. Please see the appropriate section below for [[Seeds|World-Properties#seeds]] or [[Custom Generators|World-Properties#generators].
 
 
 ##### World Name and Environment
 When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using [[`/mvenv`|Command-Reference#env]]. Your world names **CAN** have spaces[[***|Command-Reference#spacesnote]], but we recommend you keep your folder names sensible and use the [[Alias Feature|World-Properties#alias]]
 
-##### [](#seeds)Seeds
+##### <a name="seeds"></a>Seeds
 You can create a world with a custom seed by adding `-s SEEDNAME` after the 2 required params. Here is an example that creates the famed gargamel world and names it mountain\_world:
 
 `/mvcreate mountain_world NORMAL -s gargamel`
@@ -166,7 +166,7 @@ You can create a world with a custom seed by adding `-s SEEDNAME` after the 2 re
 You can use spaces in your seeds as long as you surround them with quotes. You cannot use a seed name with quotes in it
 
 
-##### [](#generators)Generators
+##### <a name="generators"></a>Generators
 
 Multiverse 2 supports Custom Generators. What does this mean? We support any plugin that makes use of the Bukkit custom generator feature. If an author has implemented their own style that does NOT use the custom generator method [described here](http://forums.bukkit.org/threads/22795/), it may not work with MV. We will try and keep an updated page of [[Custom Generator Plugins]].
 
