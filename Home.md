@@ -23,3 +23,4 @@ Multiverse 2 needs Bukkit build 1024+ to run.
 
 ## Advanced
  * A complete [[Command Reference]]
+ * A list of all [[World Properties that you can edit|World-Properties]]
