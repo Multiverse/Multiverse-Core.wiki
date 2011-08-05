@@ -50,6 +50,8 @@ You should read this as "Animals __can__ spawn __except__ for pigs."
 `[[/mv modify remove pig animals|Command-Reference#modify_set]]` - Removes the animal type `pig` to the exemption list.   
 `[[/mv modify clear animals|Command-Reference#modify_set]]` - Clears the animal exemption list.
 
+[[Back to Top|World-Properties#top]]
+
 ## <a name="monsters"></a>Monsters
 ### Spawning
 The overall control of the spawning of monsters on a world. If true, monsters (anything not in the animals list above) will spawn in this world. If the spawn variable is set to true, __regardless of the exemptions__, players health will not regenerate.
@@ -90,6 +92,8 @@ You should read this as "Monsters __can__ spawn __except__ for creepers."
 `[[/mv modify remove creeper monsters|Command-Reference#modify_set]]` - Removes the monster type `creeper` to the exemption list.   
 `[[/mv modify clear monsters|Command-Reference#modify_set]]` - Clears the monster exemption list.
 
+[[Back to Top|World-Properties#top]]
+
 ## <a name="env"></a>Environment
 The type of environment this world is under. Can currently be `SKYLANDS`, `NETHER`, and `NORMAL`. You __should not__ change this value in the config.
 
@@ -102,6 +106,8 @@ __Example:__
 __In Game Usage:__   
 `[[/mv create myworld NORMAL|Command-Reference#create]]`   
 `[[/mv import mynether NETHER|Command-Reference#import]]`
+
+[[Back to Top|World-Properties#top]]
 
 ## <a name="generator"></a>Generators
 Multiverse 2 allows you to use custom world generators via a [[Custom Generator Plugin|Custom-Generator-Plugins]]. This line contains the information multiverse needs to load your worlds properly. You __should not__ touch this value unless you know what you're doing.
@@ -117,7 +123,9 @@ __Example:__
 __In Game Usage:__   
 `[[/mv create moon NORMAL -g BukkitFullOfMoon|Command-Reference#create]]`
 
-## World Fees
+[[Back to Top|World-Properties#top]]
+
+## <a name="fees"></a>World Fees
 You can charge users to enter various worlds. The coolest part is you don't have to use an econ plugin! You can simply use minecraft items!
 
 ### Amount vs. Currency
@@ -138,7 +146,9 @@ __NOTE:__ You MUST have either iConomy (4/5), BOSEconomy, RealShop or Essentials
         amount: 13.75
         currency: -1
 
-## PVP
+[[Back to Top|World-Properties#top]]
+
+## <a name="pvp"></a>PVP
 Whether or not players may harm each other in this world. If set to true, they may.
 
 __Type:__   
@@ -152,13 +162,16 @@ World aliases allow you to name a world differently than what the folder name is
 
 The alias attribute can also include a color. Worlds will show up colored when your users chat and via `[[/mv list|Command-Reference#list]]` or `[[/mv who|Command-Reference#who]]`.
 
-The color must be one of these: 
+The color must be one of these:   
+`AQUA, BLACK, BLUE, DARKAQUA, DARKBLUE, DARKGRAY, DARKGREEN, DARKPURPLE, DARKRED, GOLD, GRAY, GREEN, LIGHTPURPLE, RED, YELLOW, WHITE`
 
 ### Example: World named FernWorld colored Green
 
     alias:
         color: GREEN
         name: FernWorld
+
+[[Back to Top|World-Properties#top]]
 
 ## <a name="blacklist"></a>World Blacklist
 The world blacklist allows you to specify worlds that people __cannot go__ to from the specified world. For example, if you add `world_gold` to `world`'s `worldblacklist`, then players could teleport TO `world_gold` from `world` but not back.
@@ -172,6 +185,8 @@ The world blacklist allows you to specify worlds that people __cannot go__ to fr
     - world_fish
     - world_dog
 
+[[Back to Top|World-Properties#top]]
+
 ## <a name="seed"></a>Seed
 The seed for this world. Do not change unless you are aware of the consequences of doing so (**WILL** cause chunk errors!).
 
@@ -181,7 +196,9 @@ __Type:__
 __Example:__   
 `seed: 'gargamel'`
 
-## Scale
+[[Back to Top|World-Properties#top]]
+
+## <a name="scale"></a>Scale
 Scaling of worlds when using Multiverse-NetherPortals. Setting this value will have no effect on anything but Multiverse-NetherPortals. See [the Multiverse-Netherportals documentation](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Simple-tutorial) for how this works.
 
 __Type:__   
@@ -189,7 +206,9 @@ __Type:__
 
 __NOTE:__ If you see a `scaling` value, you can delete it. It got carried over in early versions of the migrator and the value is now `scale`.
 
-## Respawn World
+[[Back to Top|World-Properties#top]]
+
+## <a name="respawn"></a>Respawn World
 The world you will respawn to if you die in this world. This value can be the same as this world.
 
 __Type:__   
@@ -199,3 +218,5 @@ __Example:__
 `respawnworld: 'hellplanet'`
 
 __NOTE:__ If you see a `temprespawn` value, you can delete it. It got carried over in early versions of the migrator.
+
+[[Back to Top|World-Properties#top]]
