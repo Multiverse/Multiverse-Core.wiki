@@ -12,7 +12,7 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [[Scaling|World-Properties#scaling]]
 1. [[Respawn World|World-Properties#respawn]]
 
-## <a href="animals"></a>Animals
+## <a name="animals"></a>Animals
 ### Spawning
 The overall control of the spawning of animals on a world. If true, animals (pigs, chickens, cows and squids) will spawn in this world.
 
@@ -50,7 +50,7 @@ You should read this as "Animals __can__ spawn __except__ for pigs."
 `[[/mv modify remove pig animals|Command-Reference#modify_set]]` - Removes the animal type `pig` to the exemption list.   
 `[[/mv modify clear animals|Command-Reference#modify_set]]` - Clears the animal exemption list.
 
-## <a href="monsters"></a>Monsters
+## <a name="monsters"></a>Monsters
 ### Spawning
 The overall control of the spawning of monsters on a world. If true, monsters (anything not in the animals list above) will spawn in this world. If the spawn variable is set to true, __regardless of the exemptions__, players health will not regenerate.
 
@@ -81,7 +81,7 @@ You should read this as "Monsters __can not__ spawn __except__ for creepers."
         exemptions:
         - creeper
 
-You should read this as "Animals __can__ spawn __except__ for pigs."
+You should read this as "Monsters __can__ spawn __except__ for creepers."
 
 **In Game Usage:**   
 `[[/mv modify set monsters true|Command-Reference#modify_set]]`- Enables monster spawning in the current world (and disables auto-heal).   
@@ -90,66 +90,75 @@ You should read this as "Animals __can__ spawn __except__ for pigs."
 `[[/mv modify remove creeper monsters|Command-Reference#modify_set]]` - Removes the monster type `creeper` to the exemption list.   
 `[[/mv modify clear monsters|Command-Reference#modify_set]]` - Clears the monster exemption list.
 
-## Environment
-Type
-String
-###Description
-The type of environment this world is under. Can currently be SKYLANDS, NETHER, and NORMAL.
-###Example
+## <a name="env"></a>Environment
+The type of environment this world is under. Can currently be `SKYLANDS`, `NETHER`, and `NORMAL`. You __should not__ change this value in the config.
+
+__Type:__   
+`String`
+
+__Example:__   
 `environment: NORMAL`
 
-## Generator
-###Type
-String
-###Description
-The terrain generator for this world. This is optional. See the generator syntax for details.
-###Example
-`generator: NullTerrain`
+__In Game Usage:__   
+`[[/mv create myworld NORMAL|Command-Reference#create]]`   
+`[[/mv import mynether NETHER|Command-Reference#import]]`
 
-#entryfee
-##amount
-###Type
-float
-###Description
-Amount of currency you wish to charge for entry to this world.
-###Example
-`amount: 50.0`
+## <a name="generator"></a>Generators
+Multiverse 2 allows you to use custom world generators via a [[Custom Generator Plugin|Custom-Generator-Plugins]]. This line contains the information multiverse needs to load your worlds properly. You __should not__ touch this value unless you know what you're doing.
 
-##currency
-###Type
-integer
-###Description
-Type of currency you wish to charge (item ID). Set to -1 if you are using an economy plugin.
-###Example
-This would set the currency to bedrock:
-`currency: 7`
+This value may or may not be present. That's ok.
 
-#pvp
-###Type
-boolean
-###Description
+__Type__:   
+`String`
+
+__Example:__   
+`generator: BukkitFullOfMoon`
+
+__In Game Usage:__   
+`[[/mv create moon NORMAL -g BukkitFullOfMoon|Command-Reference#create]]`
+
+## World Fees
+You can charge users to enter various worlds. The coolest part is you don't have to use an econ plugin! You can simply use minecraft items!
+
+### Amount vs. Currency
+The `amount` field is __how much__ you want to charge people. This can be an integer or double. (1 or 1.75)
+
+The `currency` field is __what__ you want to charge people. This is an item id, or `-1` if you want to use virtual dollars in an econ plugin.
+
+### EXAMPLE: Charging 5 Dirt to enter a world
+
+    entryfee:
+        amount: 5
+        currency: 3
+
+### EXAMPLE: Charging $13.75 to enter a world
+__NOTE:__ You MUST have either iConomy (4/5), BOSEconomy, RealShop or Essentials Economy installed to use this!
+
+    entryfee:
+        amount: 13.75
+        currency: -1
+
+## PVP
 Whether or not players may harm each other in this world. If set to true, they may.
-###Example
+
+__Type:__   
+`boolean`
+
+__Example:__   
 `pvp: true`
 
-#alias
-##name
-###Type
-string
-###Description
-**THE** alias for the world. There may only be one. Use for giving worlds friendly names as opposed to their normal names.
-###Example
-`name: elizaworld`
+## Alias
+World aliases allow you to name a world differently than what the folder name is. This lets you choose fancy names for your worlds while keeping the folders nice and neat. 
 
-##color
-###Type
-string
-###Description
-Color[sic] to use for this world for the prefix in the chat. Must be a valid minecraft colour value.
-###Example
-`color: white`
-###Future
-`colour` may be added as an alias for `color`
+The alias attribute can also include a color. Worlds will show up colored when your users chat and via `[[/mv list|Command-Reference#list]]` or `[[/mv who|Command-Reference#who]]`.
+
+The color must be one of these: 
+
+### Example: World named FernWorld colored Green
+
+    alias:
+        color: GREEN
+        name: FernWorld
 
 #worldblacklist
 **Type:**   
