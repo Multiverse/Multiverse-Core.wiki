@@ -160,40 +160,42 @@ The color must be one of these:
         color: GREEN
         name: FernWorld
 
-#worldblacklist
+## <a name="blacklist"></a>World Blacklist
+The world blacklist allows you to specify worlds that people __cannot go__ to from the specified world. For example, if you add `world_gold` to `world`'s `worldblacklist`, then players could teleport TO `world_gold` from `world` but not back.
+
 **Type:**   
-list of strings
+`List<String>`
 
-**Description:***   
-People to blacklist from the world.
+**Example:** 
 
-**Example:**   
-`worldblacklist: [ wankerface, bollocksbag, grieferman ]`
+    worldblacklist:
+    - world_fish
+    - world_dog
 
-#seed
-###Type
-string
-###Description
+## <a name="seed"></a>Seed
 The seed for this world. Do not change unless you are aware of the consequences of doing so (**WILL** cause chunk errors!).
-###Example
+
+__Type:__   
+`String`
+
+__Example:__   
 `seed: 'gargamel'`
 
-#scale
-###Type
-float
-###Description
-Scaling of worlds when using Multiverse-NetherPortals. See [the Multiverse-Netherportals documentation](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Simple-tutorial) for how this works.
+## Scale
+Scaling of worlds when using Multiverse-NetherPortals. Setting this value will have no effect on anything but Multiverse-NetherPortals. See [the Multiverse-Netherportals documentation](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Simple-tutorial) for how this works.
 
-#scaling
-**REMOVED** - renamed to scale in MV2. If you have this, it is a leftover from MV1.
+__Type:__   
+`int`
 
-#respawnworld
-###Type
-string
-###Description
-The world you will respawn to if you die in this world.
-###Example
+__NOTE:__ If you see a `scaling` value, you can delete it. It got carried over in early versions of the migrator and the value is now `scale`.
+
+## Respawn World
+The world you will respawn to if you die in this world. This value can be the same as this world.
+
+__Type:__   
+`String`
+
+__Example:__   
 `respawnworld: 'hellplanet'`
 
-#tempspawn
-**REMOVED** - If you have this, it is a leftover from MV1.
+__NOTE:__ If you see a `temprespawn` value, you can delete it. It got carried over in early versions of the migrator.
