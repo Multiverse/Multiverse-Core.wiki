@@ -6,10 +6,12 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [[Monsters|World-Properties#monsters]]
 1. [[Environment|World-Properties#env]]
 1. [[Generators|World-Properties#generator]]
-1. [[World Fees|World-Properties#money]]
+1. [[World Fees|World-Properties#fees]]
 1. [[PVP|World-Properties#pvp]]
 1. [[Alias|World-Properties#alias]]
-1. [[Scaling|World-Properties#scaling]]
+1. [[World Blacklist|World-Properties#blacklist]]
+1. [[Seed|World-Properties#seed]]
+1. [[Scaling|World-Properties#scale]]
 1. [[Respawn World|World-Properties#respawn]]
 
 ## <a name="animals"></a>Animals
@@ -157,7 +159,7 @@ __Type:__
 __Example:__   
 `pvp: true`
 
-## Alias
+## <a name="alias"></a>Alias
 World aliases allow you to name a world differently than what the folder name is. This lets you choose fancy names for your worlds while keeping the folders nice and neat. 
 
 The alias attribute can also include a color. Worlds will show up colored when your users chat and via `[[/mv list|Command-Reference#list]]` or `[[/mv who|Command-Reference#who]]`.
