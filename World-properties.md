@@ -159,6 +159,8 @@ __Type:__
 __Example:__   
 `pvp: true`
 
+[[Back to Top|World-Properties#top]]
+
 ## <a name="alias"></a>Alias
 World aliases allow you to name a world differently than what the folder name is. This lets you choose fancy names for your worlds while keeping the folders nice and neat. 
 
