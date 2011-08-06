@@ -1,6 +1,7 @@
 ## [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki)
 This is the base plugin. All the other plugins below require Core.   
-### Core allows you to:
+
+__Core allows you to:__
 
  * Create/Modify/Delete worlds
  * Teleport to/from worlds
@@ -9,7 +10,8 @@ This is the base plugin. All the other plugins below require Core.
 
 ## [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki)
 Multiverse-Portals is a new implementation of the MultiVerse 1 style portals. If you used those, you'll most likely want this one. It's the same apart from a few new features.
-### Portals allows you to:
+
+__Portals allows you to:__
 
  * Create/Modify/Delete Multiverse Style Portals
  * Restrict portal usage based on permission
@@ -17,10 +19,12 @@ Multiverse-Portals is a new implementation of the MultiVerse 1 style portals. If
 
 ## [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki)
 NetherPortals plays off of the variable `splike` from MultiVerse 1, but improves on it a lot. This plugin is for those of you who want a more authentic feeling experience, by allowing players to create Nether Portals that will take them to given worlds. All of the portals in X world will go to Y world, but that is configurable from in-game.
-### NetherPortals allows you to:
+
+__NetherPortals allows you to:__
 
  * Customize where the NetherPortals in a world go.
  * Auto link worlds that have a specified naming pattern (ex: WORLD and WORLD_nether)
 
-## Multiverse-SignPortals
-TODO.
+## Multiverse-SignPortals - Coming Soon!
+
+## Multiverse-Layers - Coming Soon!
