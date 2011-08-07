@@ -14,7 +14,7 @@ Here's some essential reading for you:
  * [[FAQ]]
  * Read how to use [[MV2 with PermissionsBukkit]]
 
-Multiverse 2 needs Bukkit build 1024+ to run.
+Multiverse 2 needs Bukkit build 1042+ to run.
 
 ## Multiverse Addons
 
