@@ -69,3 +69,15 @@ __Github Wiki__: Of course! [Wiki](https://github.com/iffa/StyxSpace/wiki)
 __Source__: https://github.com/iffa/StyxSpace
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/21281/
+
+##[BananaGen](http://forums.bukkit.org/threads/30579/)
+
+__Description__: Long description coming soon!
+
+__Author__: [BananaCode](https://github.com/BananaCode)
+
+__Github Wiki__: [Wiki](https://github.com/BananaCode/BananaGen/wiki)
+
+__Source__: https://github.com/BananaCode/BananaGen
+
+__bukkit.org Thread__: http://forums.bukkit.org/threads/30579/
