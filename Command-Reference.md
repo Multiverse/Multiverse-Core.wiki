@@ -2,7 +2,8 @@
 
 If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
-## [](#top)Index
+## <a name="top"></a>Index
+#### It appears Github has broken our wiki links again... Sorry. Please use Ctrl-F to find what you want on this page until we can get this fixed!
 1. [[Introduction|Command-Reference#intro]]
 1. [[Help Command|Command-Reference#help]]
 1. [[List Command|Command-Reference#list]]
