@@ -144,6 +144,7 @@ Creates a new world and loads it.
 `/mv create moon NORMAL -g BukkitFullOfMoon`   
 `/mv create "Custom world with a generator and an ID" NORMAL -g BukkitFullOfMoon:Dinnerbone` [[***|Command-Reference#spacesnote]]   
 `/mv create "Custom generator world with seed" NORMAL -g BukkitFullOfMoon:Dinnerbone -s gargamel` [[***|Command-Reference#spacesnote]]   
+`/mv create example NORMAL -g "BananaGen:hilly,tscale=35.0,terrainheight=15.0,notorches"` [[***|Command-Reference#spacesnote]]
 #### Aliases:
 `/mv create ...`   
 `/mvc ...`   
