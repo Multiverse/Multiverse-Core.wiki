@@ -1,3 +1,6 @@
+## Why are there more than 1 plugin for Multiverse?
+We decided to break Multiverse up for many reasons, the simplest being for development. It's a lot easier to pin down issues with portals since there's enough code for that to be its own plugin.
+
 ## [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki)
 This is the base plugin. All the other plugins below require Core.   
 
