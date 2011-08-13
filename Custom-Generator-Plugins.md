@@ -69,15 +69,3 @@ __Github Wiki__: Someone should bug [Wicth](https://github.com/Wickth) to create
 __Source__: https://github.com/Wickth/PTMBukkit/
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/28520/
-
-##[StyxSpace](http://forums.bukkit.org/threads/21281/)
-
-__Description__: Generates space! (okay, okay, it is Null Terrain's father! Or so I believe!) Cool planets and some spacehelmets to keep your players inside without one!
-
-__Author__: [iffa](https://github.com/iffa)
-
-__Github Wiki__: Of course! [Wiki](https://github.com/iffa/StyxSpace/wiki)
-
-__Source__: https://github.com/iffa/StyxSpace
-
-__bukkit.org Thread__: http://forums.bukkit.org/threads/21281/
