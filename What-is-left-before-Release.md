@@ -10,8 +10,8 @@
  * Setting/Teleporting to a World's spawn. You can set unique spawns per world.
  * Permissions. You can use whatever flavor you like (Permissions 3.x or 2.x or GroupManager with FakePermissions), but @fernferret will be able to help you with PermissionBukkit
  * Payments. You can charge for world entry AND/OR portal entry.
+ * __Bukkit RB of 1042+__ We obviously have no control over this. Latest RB is 1060
 
 ## What's not done
- * __Bukkit RB of 1042+__ We obviously have no control over this.
  * Bugs. If there are bugs, they will be fixed.
  * Docs. Everything needs to be documented. Writing in blank pages (red-lettered links) and such would be a big help!
