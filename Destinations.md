@@ -25,6 +25,12 @@ Exact destinations are useful if you know exactly where someone should spawn, bu
 
 Player destinations are exactly what they sound like, they will always teleport you to a _specific_ player! If that player is not online, you will not teleport, or if you're using a portal, it will act as if it's inactive. If a player tries to teleport to themselves, nothing will happen.
 
+## <a name="cannon"></a>Cannon Destinations
+`/mvtp cannon-2`   
+`/mvtp ca:world:x,y,z:pitch:yaw:speed`
+
+The thing you have to remember with Cannon Destinations is that __you will never see a cannon__. This basically creates an exact destination with a velocity. The reason it's a different dest type entirely is due to the fact that we have provided a convince method: `cannon-X` where X is a velocity.
+
 ## <a name="portal"></a>Portal Destinations - _REQUIRES:_ [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/)
 `/mvtp p:portal`   
 `/mvtp p:portal:n`   
