@@ -6,7 +6,7 @@
  * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version) or how to [[Install Multiverse-Core]] from scratch!
  * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial]].
  * [[FAQ]]
- * Read how to use [[MV2 with PermissionsBukkit]]
+ * Read how to use [[MV2 with Permissions|Permissions]]
 
 Multiverse 2 needs Bukkit build 1060 to run.
 
