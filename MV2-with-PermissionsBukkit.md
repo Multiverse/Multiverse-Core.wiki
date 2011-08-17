@@ -1,3 +1,9 @@
+## <a name="perm"></a>Multiverse World Permissions
+Multiverse allows you to control who can enter worlds via permissions! When you create a world or import a world into Multiverse-Core, it automatically creates a permission: `multiverse.access.WORLDNAME`. If a player _has_ `multiverse.access.WORLDNAME`, then they can enter that world.
+
+**NOTE:** Ensure you have opfallback **disabled** in your Multiverse `config.yml`. If `opfallback` is set to `true` (and it is by default currently) _anyone_ can go to _any_ world.
+
+If you give a user `multiverse.access.*` they can go to all worlds.
 
 ## About PermissionsBukkit
 [PermissionsBukkit](http://forums.bukkit.org/threads/26785) is the Official Bukkit plugin to manage permissions using the new [Permissions API](http://forums.bukkit.org/threads/25080/). Other permission plugins will probably begin incorporating the API to manage your servers permissions, but for now the official plugin([PermissionsBukkit](http://forums.bukkit.org/threads/26785)) is what we have. Luckily, there is a bridge included with [PermissionsBukkit](http://forums.bukkit.org/threads/26785) to satisfy plugins still requesting Permissions 2.7/3.1 and will bridge those requests through and handle them. The bridge is not required to use permissions with Multiverse 2.
