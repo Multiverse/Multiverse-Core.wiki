@@ -1,4 +1,4 @@
-Here are the various properties of worlds that can be set in `worlds.yml`. __Normally you should not have to edit this__, but if you are an advanced user, you may. This is a typical plugin configuration file and follows the same syntax. __All of these settings can be changed from in-game__ using [[Modify Command|Command-Reference#modify]]
+Here are the various properties of worlds that can be set in `worlds.yml`. __Normally you should not have to edit this__, but if you are an advanced user, you may. This is a typical plugin configuration file and follows the same syntax. __All of these settings can be changed from in-game__ using [[Modify Command|Command-Reference#wiki-modify]]
 
 **NOTE**: Huge WIP.
 ## Index
@@ -53,11 +53,11 @@ You should read this as "Animals __can not__ spawn __except__ for pigs."
 You should read this as "Animals __can__ spawn __except__ for pigs."
 
 **In Game Usage:**   
-`[[/mv modify set animals true|Command-Reference#modify_set]]`- Enables animal spawning in the current world.   
-`[[/mv modify set animals false|Command-Reference#modify_set]]`- Disables animal spawning in the current world.   
-`[[/mv modify add pig animal|Command-Reference#modify_set]]` - Adds the animal type `pig` to the exemption list.   
-`[[/mv modify remove pig animals|Command-Reference#modify_set]]` - Removes the animal type `pig` to the exemption list.   
-`[[/mv modify clear animals|Command-Reference#modify_set]]` - Clears the animal exemption list.
+`[[/mv modify set animals true|Command-Reference#wiki-modify_set]]`- Enables animal spawning in the current world.   
+`[[/mv modify set animals false|Command-Reference#wiki-modify_set]]`- Disables animal spawning in the current world.   
+`[[/mv modify add pig animal|Command-Reference#wiki-modify_set]]` - Adds the animal type `pig` to the exemption list.   
+`[[/mv modify remove pig animals|Command-Reference#wiki-modify_set]]` - Removes the animal type `pig` to the exemption list.   
+`[[/mv modify clear animals|Command-Reference#wiki-modify_set]]` - Clears the animal exemption list.
 
 [[Back to Top|World-Properties#top]]
 
@@ -95,11 +95,11 @@ You should read this as "Monsters __can not__ spawn __except__ for creepers."
 You should read this as "Monsters __can__ spawn __except__ for creepers."
 
 **In Game Usage:**   
-`[[/mv modify set monsters true|Command-Reference#modify_set]]`- Enables monster spawning in the current world (and disables auto-heal).   
-`[[/mv modify set monsters false|Command-Reference#modify_set]]`- Disables monster spawning in the current world (and enables auto-heal).   
-`[[/mv modify add creeper monsters|Command-Reference#modify_set]]` - Adds the monster type `creeper` to the exemption list.   
-`[[/mv modify remove creeper monsters|Command-Reference#modify_set]]` - Removes the monster type `creeper` to the exemption list.   
-`[[/mv modify clear monsters|Command-Reference#modify_set]]` - Clears the monster exemption list.
+`[[/mv modify set monsters true|Command-Reference#wiki-modify_set]]`- Enables monster spawning in the current world (and disables auto-heal).   
+`[[/mv modify set monsters false|Command-Reference#wiki-modify_set]]`- Disables monster spawning in the current world (and enables auto-heal).   
+`[[/mv modify add creeper monsters|Command-Reference#wiki-modify_set]]` - Adds the monster type `creeper` to the exemption list.   
+`[[/mv modify remove creeper monsters|Command-Reference#wiki-modify_set]]` - Removes the monster type `creeper` to the exemption list.   
+`[[/mv modify clear monsters|Command-Reference#wiki-modify_set]]` - Clears the monster exemption list.
 
 [[Back to Top|World-Properties#top]]
 
@@ -113,8 +113,8 @@ __Example:__
 `environment: NORMAL`
 
 __In Game Usage:__   
-`[[/mv create myworld NORMAL|Command-Reference#create]]`   
-`[[/mv import mynether NETHER|Command-Reference#import]]`
+`[[/mv create myworld NORMAL|Command-Reference#wiki-create]]`   
+`[[/mv import mynether NETHER|Command-Reference#wiki-import]]`
 
 [[Back to Top|World-Properties#top]]
 
@@ -171,7 +171,7 @@ __Example:__
 ## <a name="alias"></a>Alias
 World aliases allow you to name a world differently than what the folder name is. This lets you choose fancy names for your worlds while keeping the folders nice and neat. 
 
-The alias attribute can also include a color. Worlds will show up colored when your users chat and via `[[/mv list|Command-Reference#list]]` or `[[/mv who|Command-Reference#who]]`.
+The alias attribute can also include a color. Worlds will show up colored when your users chat and via `[[/mv list|Command-Reference#wiki-list]]` or `[[/mv who|Command-Reference#wiki-who]]`.
 
 The color must be one of these:   
 `AQUA, BLACK, BLUE, DARKAQUA, DARKBLUE, DARKGRAY, DARKGREEN, DARKPURPLE, DARKRED, GOLD, GRAY, GREEN, LIGHTPURPLE, RED, YELLOW, WHITE`
@@ -229,5 +229,16 @@ __Example:__
 `respawnworld: 'hellplanet'`
 
 __NOTE:__ If you see a `temprespawn` value, you can delete it. It got carried over in early versions of the migrator.
+
+[[Back to Top|World-Properties#top]]
+
+## <a name="spawn"></a>Keep Spawn in Memory
+If you disable this, bukkit will not keep this world's spawn chunks in memory, resulting in less memory for your server when people are not logged in.
+
+__Type:__   
+`String`
+
+__Example:__   
+`keepspawninmemory: true`
 
 [[Back to Top|World-Properties#top]]
