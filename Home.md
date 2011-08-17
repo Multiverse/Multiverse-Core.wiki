@@ -1,12 +1,6 @@
 # Welcome to the Multiverse 2 wiki!
 
-## NOTE: Multiverse 2 REQUIRES CraftBukkit 1060!! Get it at ci.bukkit.org!
-
-## [[What is left before release]] of Multiverse 2
-
-Here is where you'll find all the help you need using the coolest world management plugin for Bukkit.
-
-Here's some essential reading for you:
+<center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
 ## Basics
 
  * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version) or how to [[Install Multiverse-Core]] from scratch!
