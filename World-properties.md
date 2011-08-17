@@ -232,7 +232,7 @@ __NOTE:__ If you see a `temprespawn` value, you can delete it. It got carried ov
 
 [[Back to Top|World-Properties#top]]
 
-## <a name="spawn"></a>Keep Spawn in Memory
+## <a name="memory"></a>Keep Spawn in Memory
 If you disable this, bukkit will not keep this world's spawn chunks in memory, resulting in less memory for your server when people are not logged in.
 
 __Type:__   
