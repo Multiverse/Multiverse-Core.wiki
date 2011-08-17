@@ -1,6 +1,7 @@
 # Welcome to the Multiverse 2 wiki!
 
 <center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
+# <center><span style="font-size:30px;font-weight:bold">Core | [Portals](https://github.com/Herocraft/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki)</font></center>
 ## Basics
 
  * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version) or how to [[Install Multiverse-Core]] from scratch!
