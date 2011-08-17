@@ -18,3 +18,4 @@ Multiverse 2 needs Bukkit build 1060 to run.
 ## Advanced
  * A complete [[Command Reference]]
  * A list of all [[World Properties that you can edit|World-Properties]]
+ * Various [[Destinations]] you can teleport to
