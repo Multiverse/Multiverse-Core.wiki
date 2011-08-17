@@ -20,7 +20,7 @@ You can easily control who can enter various worlds in Multiverse 2. To allow pe
 
 *__NOTE:__ If you have `opfallback` set to `true` in the Multiverse-Core `config.yml` then _anyone_ can enter _any world_. This is done to support people who are using ops.txt. If you are using a permissions plugin, you will most likely want to set `opfallback=false`*
 
-## <a name="animals"></a>Animals
+## <a name="animals">test</a>Animals
 ### Spawning
 The overall control of the spawning of animals on a world. If true, animals (pigs, chickens, cows and squids) will spawn in this world.
 
