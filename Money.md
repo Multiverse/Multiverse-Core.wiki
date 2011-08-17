@@ -1,4 +1,4 @@
-## <a href="#wiki-example" name="example">Supported Currency Plugins</a>
+## <a href="#wiki-plugins" name="plugins">Supported Currency Plugins</a>
 Multiverse uses AllPay. This allows us to support a __bunch__ of different economy plugins as well as items. Please check the [AllPay Wiki](https://github.com/FernFerret/AllPay/wiki/Supported-plugins)
 
 ## <a href="#wiki-price" name="price">Setting the Price to Enter a world</a>
