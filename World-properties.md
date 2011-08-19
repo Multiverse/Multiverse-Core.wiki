@@ -177,7 +177,7 @@ The alias attribute can also include a color. Worlds will show up colored when y
 The color must be one of these:   
 `AQUA, BLACK, BLUE, DARKAQUA, DARKBLUE, DARKGRAY, DARKGREEN, DARKPURPLE, DARKRED, GOLD, GRAY, GREEN, LIGHTPURPLE, RED, YELLOW, WHITE`
 
-![Example of World Aliases](http://i.min.us/ielLOjTOP.png)
+![Example of World Aliases With Color](http://i.minus.com/ielLOjTOP.png)
 
 ### Example: World named FernWorld colored Green
 
