@@ -129,7 +129,7 @@ Displays information about the world you're in or the world you pass in.
 #### Details:
 The info command is currently __UNFINISHED__ it is primarily used so that you can tell the developers exactly how MV knows your world is configured. You can also use it to ensure that the world is behaving the way you want it to. Please consider this a debug command for right now.
 
-__NOTE:__ This command has been finished. @fernferret will remove that message when he posts a screenshot of this in action.
+![Page 1 of the Information Command](http://i.minus.com/icuU8nvs6.png)
 
 [Back to Top](#wiki-top)
 
