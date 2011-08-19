@@ -294,10 +294,12 @@ The teleport command allows you to teleport yourself or others to a specified wo
 #### Description:
 Displays who is in which world(s).
 #### Usage:
-`/mv who [WORLD]`
+`/mv who [WORLD|-a]`
 #### Examples:
 `/mv who`   
 `/mv who world_nether`
+`/mv who -a`
+`/mv who --all`
 #### Aliases:
 `/mv who ...`   
 `/mvw ...`   
@@ -305,10 +307,10 @@ Displays who is in which world(s).
 #### Permission:
 `multiverse.core.list.who`
 #### Details:
-Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter.
+Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter. By default, `/mv who` will __not__ show worlds that are empty. If you want to see __all__ worlds simply add either `-a` or `--all` to the end of your command: `/mvwho -a`. The `-a`/`--all` flag will __override__ a world provided.
 
 ![An example showing who's in what world](http://i.minus.com/ibNugBltq.png)
-Here is an example of the `mvwho` command in use combined with both [[world aliases and colors|World-properties#wiki-alias]].
+Here is an example of the `mv who` command in use combined with both [[world aliases and colors|World-properties#wiki-alias]].
 
 [Back to Top](#wiki-top)
 
