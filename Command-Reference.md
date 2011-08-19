@@ -307,6 +307,9 @@ Displays who is in which world(s).
 #### Details:
 Displays who is currently in which worlds. If you want to see who is in a specific world, pass the world name in as the only parameter.
 
+![An example showing who's in what world](http://i.minus.com/ibNugBltq.png)
+Here is an example of the `mvwho` command in use combined with both [[world aliases and colors|World-properties#wiki-alias]].
+
 [Back to Top](#wiki-top)
 
 ## <a name="spawn"></a>Spawn Command
