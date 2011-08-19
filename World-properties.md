@@ -15,6 +15,7 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [Scaling](#wiki-scale)
 1. [Respawn World](#wiki-respawn)
 1. [Keep Spawn in Memory](#wiki-memory)
+1. [Weather](#wiki-weather)
 
 ## <a name="perms"></a>World Permissions
 You can easily control who can enter various worlds in Multiverse 2. To allow people access to a world, simply grant them access to `multiverse.access.WORLDNAME` where WORLDNAME is the name of the world. By default (with PermissionsBukkit) people _can_ enter newly created worlds. You can give users `multiverse.access.*` to let them access all worlds, or set the same to false to deny access to all worlds.
@@ -176,6 +177,8 @@ The alias attribute can also include a color. Worlds will show up colored when y
 The color must be one of these:   
 `AQUA, BLACK, BLUE, DARKAQUA, DARKBLUE, DARKGRAY, DARKGREEN, DARKPURPLE, DARKRED, GOLD, GRAY, GREEN, LIGHTPURPLE, RED, YELLOW, WHITE`
 
+![Example of World Aliases](http://i.min.us/ielLOjTOP.png)
+
 ### Example: World named FernWorld colored Green
 
     alias:
@@ -236,9 +239,20 @@ __NOTE:__ If you see a `temprespawn` value, you can delete it. It got carried ov
 If you disable this, bukkit will not keep this world's spawn chunks in memory, resulting in less memory for your server when people are not logged in.
 
 __Type:__   
-`String`
+`boolean`
 
 __Example:__   
 `keepspawninmemory: true`
+
+[Back to Top](#wiki-top)
+
+## <a name="weather"></a>Weather
+If this value is true, a world will have weather events, if false, it will not. If you want to turn off the current storm, just type `/mvm set weather false`, wait for the weather to subside, and then `/mvm set weather true`.
+
+__Type:__   
+`boolean`
+
+__Example:__   
+`weather: true`
 
 [Back to Top](#wiki-top)
