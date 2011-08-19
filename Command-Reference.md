@@ -74,6 +74,8 @@ The list command will only show you the worlds that you have access to enter. Fo
     world_nether - NETHER
 
 This allows you to have worlds that are completely unknown to people. Keep in mind though, if you're in a world that someone else cannot view, and you chat from it, your chat prefix would be of that world.
+![Example World List](http://i.minus.com/ielLOjTOP.png)
+Here is an example of a world listing. __NOTE:__ To get colored worlds, you will need to use the [[world alias feature|World-properties#wiki-alias]].
 
 [Back to Top](#wiki-top)
 
