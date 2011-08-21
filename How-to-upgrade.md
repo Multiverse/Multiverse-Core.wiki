@@ -1,4 +1,4 @@
-## Multiverse-Core and ALL plugins are in BETA
+## Backup Warning.
 Before reading any further, __PLEASE__ backup all of your files. We will not be responsible for ANYTHING Multiverse-Core or its plugins do to your server.
 
 ## Welcome to Multiverse 2
