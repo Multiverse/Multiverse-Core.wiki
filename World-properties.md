@@ -150,11 +150,15 @@ The `currency` field is __what__ you want to charge people. This is an item id, 
         currency: 3
 
 ### EXAMPLE: Charging $13.75 to enter a world
-__NOTE:__ You MUST have either iConomy (4/5), BOSEconomy, RealShop or Essentials Economy installed to use this!
+__NOTE:__ You MUST have a [valid economy plugin installed](https://github.com/FernFerret/AllPay/wiki/Supported-plugins) to use 'money' (currency value -1).
 
     entryfee:
         amount: 13.75
         currency: -1
+
+__In Game Usage:__   
+`mvm set currency 3` - Sets the item to dirt   
+`mvm set price 3` - Requires 3 of item
 
 [Back to Top](#wiki-top)
 
@@ -166,6 +170,9 @@ __Type:__
 
 __Example:__   
 `pvp: true`
+
+__In Game Usage:__   
+`mvm set pvp false`
 
 [Back to Top](#wiki-top)
 
@@ -199,6 +206,10 @@ The world blacklist allows you to specify worlds that people __cannot go__ to fr
     - world_fish
     - world_dog
 
+__In Game Usage:__   
+`mvm set color green`   
+`mvm set alias FernLand`
+
 [Back to Top](#wiki-top)
 
 ## <a name="seed"></a>Seed
@@ -210,16 +221,21 @@ __Type:__
 __Example:__   
 `seed: 'gargamel'`
 
+__In Game Usage:__   
+__This command can not be used in-game. You cannot change the seed of a generated world.__
+
 [Back to Top](#wiki-top)
 
 ## <a name="scale"></a>Scale
 Scaling of worlds when using Multiverse-NetherPortals. Setting this value will have no effect on anything but Multiverse-NetherPortals. See [the Multiverse-Netherportals documentation](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Simple-tutorial) for how this works.
 
 __Type:__   
-`int`
+`double`
 
 __NOTE:__ If you see a `scaling` value, you can delete it. It got carried over in early versions of the migrator and the value is now `scale`.
 
+__In Game Usage:__   
+`mvm set scale 1.2`
 [Back to Top](#wiki-top)
 
 ## <a name="respawn"></a>Respawn World
@@ -233,6 +249,8 @@ __Example:__
 
 __NOTE:__ If you see a `temprespawn` value, you can delete it. It got carried over in early versions of the migrator.
 
+__In Game Usage:__   
+`mvm set respawn MyWorld`
 [Back to Top](#wiki-top)
 
 ## <a name="memory"></a>Keep Spawn in Memory
@@ -244,6 +262,9 @@ __Type:__
 __Example:__   
 `keepspawninmemory: true`
 
+__In Game Usage:__   
+`mvm set memory false`
+
 [Back to Top](#wiki-top)
 
 ## <a name="weather"></a>Weather
@@ -254,5 +275,8 @@ __Type:__
 
 __Example:__   
 `weather: true`
+
+__In Game Usage:__   
+`mvm set weather false`
 
 [Back to Top](#wiki-top)
