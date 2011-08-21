@@ -5,7 +5,7 @@ Multiverse uses AllPay. This allows us to support a __bunch__ of different econo
 To set the price to enter a world, simply go to that world and type `/mvm set price X` where x is the amount to enter.
 
 ## <a href="#wiki-item" name="item">But I want to use items!</a>
-Cool, we want you to too! Dimply type: `/mvm set currency ITEMID` where ITEMID is a Minecraft item ID. You can find a list of them [here](http://www.minecraftwiki.net/wiki/Item_id).
+Cool, we want you to too! Simply type: `/mvm set currency ITEMID` where ITEMID is a Minecraft item ID. You can find a list of them [here](http://www.minecraftwiki.net/wiki/Item_id).
 
 Don't forget to set the price!
 
