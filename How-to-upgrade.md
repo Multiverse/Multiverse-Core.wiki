@@ -2,7 +2,7 @@
 Before reading any further, __PLEASE__ backup all of your files. We will not be responsible for ANYTHING Multiverse-Core or its plugins do to your server.
 
 ## Welcome to Multiverse 2
-Hello there. Looks like you've gotten to this page because you want to upgrade to Multiverse 2! Thanks for being a tester and Multiverse user!
+Hello there. Looks like you've gotten to this page because you want to upgrade to Multiverse 2! Thanks for being a super cool Multiverse user!
 
 ## Step 1
 
