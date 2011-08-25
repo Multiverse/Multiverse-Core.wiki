@@ -11,10 +11,11 @@
 
 Multiverse 2 needs Bukkit build 1060 to run.
 
-## Multiverse Addons
+## Intermediate
 
- * The [[Plugins of Multiverse 2]]
- * Find some really cool [[Custom Generator Plugins]]
+ * Add some more functionality with the [[Plugins of Multiverse 2]]
+ * Generate some awesome new terrain with a [[Custom Generator Plugins]]
+ * Having trouble? Check out the [[Known Conflicts]] :(
 
 ## Advanced
  * A complete [[Command Reference]]
