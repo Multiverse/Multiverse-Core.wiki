@@ -8,6 +8,7 @@
  * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial]].
  * [[FAQ]]
  * Read how to use [[MV2 with Permissions|Permissions]]
+ * Found a bug? [[Read this first|Submitting a Bug]]!
 
 Multiverse 2 needs Bukkit build 1060 to run.
 
