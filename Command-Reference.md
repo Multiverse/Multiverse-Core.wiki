@@ -65,7 +65,7 @@ Displays a listing of all worlds that you can enter.
 `/mvl`   
 `/mvlist`
 #### Permission:
-`multiverse.core.list`
+`multiverse.core.list.worlds`
 #### Details:
 The list command will only show you the worlds that you have access to enter. For example, if you are blacklisted in `sky` but not in `world` and `world_nether`, when you type `/mvlist` you would see:
 
