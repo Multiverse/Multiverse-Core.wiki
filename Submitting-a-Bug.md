@@ -1,5 +1,8 @@
-Fish
-## Sample Bug Report (feel free to edit this page, and copy the lines below this to start yours!)
+Well we're sorry you're here, we try to perform user tests bug occasionally things to squeak through. Please be sure that you've read through the rest of the wiki to ensure that your issue is actually a bug and not a usage confusion.
+
+Also note that bug reports that do not conform to the standard below will be linked to this page.
+## Sample Bug Report
+###(feel free to edit this page, and copy the lines below this to start yours!)
 ### Problem
 Hello,
 I'm having some trouble getting x, y and z to work with Multiverse-Core.
