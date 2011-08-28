@@ -2,8 +2,21 @@
 
 Welcome. We're glad you're here at our humble little wiki. This is a _very_ brief installation guide as there isn't much to do!
 
+## Prerequisites 
+
+### Required:
+Multiverse 2 requires that you have __at least CraftBukkit 1060__ installed. To find out your version, go to your console (or in game) and type `version` (or `/version` if in-game). You will see something similar to this:
+
+    08:37:23 [INFO] This server is running Craftbukkit version git-Bukkit-0.0.0-985-g2cc4221-b1064jnks (MC: 1.7.3)
+    08:37:23 [INFO] This server is also sporting some funky dev build of Bukkit!
+
+Look closely at the first line, near the end you can see __`b1064jnks`__ which can easily be translated to __1064__. There you have it, that's your CraftBukkit version. If that number is any less than __1060__ Multiverse 2 will basically explode. If you need to upgrade, you can find the [Latest Recommended Build Here](http://ci.bukkit.org/job/dev-CraftBukkit/Recommended/artifact/target/craftbukkit-0.0.1-SNAPSHOT.jar).
+
+### Optional:
+TODO: Write section about permissions.
+
 ## Step 1
-Download the Multiverse-Core JAR from [The Multiverse 2 Build Site](http://bukkit.onarandombox.com/multiverse-core/Multiverse-Core.jar). There is NO Zip package available. Multiverse-Core (and MV Plugins) will create default configs for you.
+Download the Multiverse-Core JAR from [The Multiverse 2 Build Site](http://bukkit.onarandombox.com/multiverse-core/Multiverse-Core.jar). There is NO Zip package available. Multiverse-Core (and MV Plugins) will create default configs for you __on the first run__.
 
 __*Optional:__ Install the [Multiverse-Portals](http://bukkit.onarandombox.com/multiverse-portals/Multiverse-Portals.jar) or [Multiverse-NetherPortals](http://bukkit.onarandombox.com/multiverse-netherportals/Multiverse-NetherPortals.jar) plugins!
 
