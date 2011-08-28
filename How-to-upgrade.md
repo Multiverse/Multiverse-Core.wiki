@@ -7,7 +7,7 @@ Hello there. Looks like you've gotten to this page because you want to upgrade t
 ## Prerequisites 
 
 ### Required:
-Multiverse 2 requres that you have __at least CraftBukkit 1060__ installed. To find out your version, go to your console (or in game) and type `version` (or `/version` if in-game). You will see something similar to this:
+Multiverse 2 requires that you have __at least CraftBukkit 1060__ installed. To find out your version, go to your console (or in game) and type `version` (or `/version` if in-game). You will see something similar to this:
 
     08:37:23 [INFO] This server is running Craftbukkit version git-Bukkit-0.0.0-985-g2cc4221-b1064jnks (MC: 1.7.3)
     08:37:23 [INFO] This server is also sporting some funky dev build of Bukkit!
