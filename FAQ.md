@@ -10,24 +10,5 @@ It has been divided into several plugins. See the [[Plugins of Multiverse 2]]
 ##Is there a way to have each world's inventories separate from each other?
 Yes. MultiInv is a plugin designed for this purpose. http://forums.bukkit.org/threads/4742/
 
-## How do I fix this error:
-    20xx-xx-xx xx:xx:xx [SEVERE] Error occurred while enabling Multiverse-Core v2.0-bxxx (Is it up to date?): org.bukkit.plugin.PluginManager.recalculatePermissionDefaults(Lorg/bukkit/permissions/Permission;)
-    java.lang.NoSuchMethodError: org.bukkit.plugin.PluginManager.recalculatePermissionDefaults(Lorg/bukkit/permissions/Permission;)
-        at com.pneumaticraft.commandhandler.Command.addToParentPerms(Command.java:144)
-        at com.pneumaticraft.commandhandler.Command.setPermission(Command.java:115)
-        at com.pneumaticraft.commandhandler.Command.setPermission(Command.java:109)
-        at com.onarandombox.MultiverseCore.commands.HelpCommand.<init>(HelpCommand.java:26)
-        at com.onarandombox.MultiverseCore.MultiverseCore.registerCommands(MultiverseCore.java:233)
-        at com.onarandombox.MultiverseCore.MultiverseCore.onEnable(MultiverseCore.java:149)
-        at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:126)
-        at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:878)
-        at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:272)
-        at org.bukkit.craftbukkit.CraftServer.loadPlugin(CraftServer.java:162)
-        at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:146)
-        at net.minecraft.server.MinecraftServer.e(MinecraftServer.java:284)
-        at net.minecraft.server.MinecraftServer.a(MinecraftServer.java:271)
-        at net.minecraft.server.MinecraftServer.init(MinecraftServer.java:148)
-        at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:335)
-        at net.minecraft.server.ThreadServerApplication.run(SourceFile:422)
-
-Upgrade your CraftBukkit to 1024+
+## Does Multiverse Import my Main world (and Main Nether)?
+No. We do this so you can have your main world use a generator, or be a skylands. Simply type `/mv import world normal` and optionally `/mv import world_nether` (or whatever the name of your primary world is).
