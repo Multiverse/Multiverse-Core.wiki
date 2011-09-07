@@ -254,7 +254,7 @@ __In Game Usage:__
 [Back to Top](#wiki-top)
 
 ## <a name="memory"></a>Keep Spawn in Memory
-If you disable this, bukkit will not keep this world's spawn chunks in memory, resulting in less memory for your server when people are not logged in.
+If you disable this, bukkit will not keep this world's spawn chunks in memory, resulting in less memory used by your server when people are not logged in.
 
 __Type:__   
 `boolean`
