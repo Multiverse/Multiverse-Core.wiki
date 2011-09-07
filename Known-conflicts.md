@@ -4,4 +4,4 @@ I would like to document that I found a conflict with mcMMO and Multiverse Set S
 I believe the command in mcMMO that is causing this problem is myspawn and clearmyspawn which have the option in the plugins config to be switched off.
 
 ## Client-side: Zombes
-See #98.
+See issue [#98](https://github.com/Herocraft/Multiverse-Core/issues/98).
