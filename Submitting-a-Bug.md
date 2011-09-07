@@ -1,16 +1,19 @@
-Well we're sorry you're here, we try to perform user tests bug occasionally things to squeak through. Please be sure that you've read through the rest of the wiki to ensure that your issue is actually a bug and not a usage confusion.
+First off, we're sorry you're here. We try to perform as many user tests as possible, but occasionally bugs do squeak through.
 
-Also note that bug reports that do not conform to the standard below will be linked to this page.
+**Please be sure that you've read through the rest of the wiki to ensure that your issue is actually a bug and not a usage confusion.** You can also ask us questions on IRC at #multiverse on irc.esper.net - if we determine your issue there is actually a bug, we can help you with filing it.
+
+Bug reports that do not conform to the standard below may be linked to this page, and we may not help you until you provide all the info below.
+
 ## Sample Bug Report
-###(feel free to edit this page, and copy the lines below this to start yours!)
+### (feel free to copy the lines below this to start your own bug report!)
 ### Problem
 Hello,
-I'm having some trouble getting x, y and z to work with Multiverse-Core.
+I'm having some trouble getting X, Y, and Z to work with Multiverse-Core. I'm doing A and I expect to see B, but instead I get C.
 
 ### Link generated from `/mv version -p`
 http://pastebin.com/M83mR21H
 
-### Startup log (Code formated with 4 spaces)
+### Startup log (Code formatted with 4 spaces)
     151 recipes
     16 achievements
     08:23:39 [INFO] Starting minecraft server version Beta 1.7.3
