@@ -444,7 +444,7 @@ If you specify the first parameter as `all` All worlds will be purged of the spe
 
 ## <a name="modify"></a>Modify Command
 #### Description:
-The modify command has been documented as 4 separate commands. Please see the links below.
+The modify command has been documented as 4 separate sections for easier documentation. Please see the links below.
 #### Usage:
 [`/mv modify set ...`](#wiki-modify_set)    
 [`/mv modify add ...`](#wiki-modify_addremove)    
@@ -485,6 +485,8 @@ The modify command lets you set the variables for your Multiverse worlds in game
 * currency/curr - What it costs to enter the world in the form of an Item ID (-1 to use the econ plugin you have installed)
 * respawn - String
   - This value can either be the Name of a world or the Alias of that world. Space CAN be used.
+* mode/gamemode - String
+  - Sets the mode for all players in a world. Must be `creative` or `survival`
 
 See the [[World Properties]] page for more detail on these variables.
 
