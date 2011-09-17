@@ -283,10 +283,24 @@ Allows you to teleport to a different world.
 `/mv tp ...`   
 `/mvtp ...`
 #### Permission:
-`multiverse.core.tp.self`   
-`multiverse.core.tp.other`
+`multiverse.teleport.self.NAME`   
+`multiverse.teleport.other.NAME`
 #### Details:
-The teleport command allows you to teleport yourself or others to a specified world. There are 2 different permissions associated with this command, `self` and `other` allowing you to teleport yourself and others, respectively. Even if you have the `tp.other` permission, you can only teleport people to worlds where **YOU** can go yourself. This will allow you to teleport a player to a world that they themselves cannot go to, as long as you have the permission to do so.
+The teleport command allows you to teleport yourself or others to a specified world. There are many different permissions associated with this command, with the categories being `self` and `other`; allowing you to teleport yourself and others respectively.
+
+Each Type of [[Destination|Destinations]] will have each of the permissions (`self` and `other`) assoicated with it. The most basic example is for worlds:
+
+    multiverse.teleport.self.w
+    multiverse.teleport.other.w
+
+The letter(s) at the end are the identifier for the destination. This is the same thing you would put before the destination if you teleport to it: `/mv tp w:MyWorld`. So Portals would be:
+
+    multiverse.teleport.self.p
+    multiverse.teleport.other.p
+
+Even if you have the `multiverse.teleport.other.w` permission, you can only teleport people to worlds where **YOU** can go yourself. This will allow you to teleport a player to a world that they themselves cannot go to, as long as you have the permission to do so.
+
+Please see the [[FAQ|FAQ#wiki-tp-perms]] for why this change was made (Old permissions were simply `multiverse.core.tp.[self|other]`!
 
 [Back to Top](#wiki-top)
 
