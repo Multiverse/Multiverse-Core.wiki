@@ -79,7 +79,7 @@ Here is an example of a world listing. __NOTE:__ To get colored worlds, you will
 
 [Back to Top](#wiki-top)
 
-## <a name="help"></a>Help Command
+## <a name="help" href="#wiki-help">•</a>Help Command
 #### Description:
 Displays the Multiverse help pages.
 #### Usage:
