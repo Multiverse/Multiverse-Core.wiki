@@ -2,7 +2,7 @@
 
 If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
-## <a name="top"></a>Index
+## <a name="top" href="#wiki-top">•</a>Index
 1. [Introduction](#wiki-intro)
 1. [Help Command](#wiki-help)
 1. [List Command](#wiki-list)
@@ -28,7 +28,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Mult
 1. [Environment Command](#wiki-env)
 1. [Sleep Command\(DISABLED\)](#wiki-sleep)
 
-## <a name="intro"></a>Introduction
+## <a name="intro" href="#wiki-intro">•</a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
 [`/mv`](#help)
@@ -53,7 +53,7 @@ _NOTE: This is the most complex command in MV2 and in order to use it correctly,
 
 At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [[seed|World-Properties#wiki-seed]] you must add `-s gargamel` to the command string. If you want a [[generator|World-Properties#wiki-generator]] the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [Create Command reference](#wiki-create)
 
-## <a name="list"></a>List Command
+## <a name="list" href="#wiki-list">•</a>List Command
 #### Description:
 Displays a listing of all worlds that you can enter.
 #### Usage:
@@ -110,7 +110,7 @@ Here is an example use of the Help command while given OP status. This example a
 
 [Back to Top](#wiki-top)
 
-## <a name="info"></a>Information Command
+## <a name="info" href="#wiki-info">•</a>Information Command
 #### Description:
 Displays information about the world you're in or the world you pass in.
 #### Usage:
@@ -133,7 +133,7 @@ The info command is currently __UNFINISHED__ it is primarily used so that you ca
 
 [Back to Top](#wiki-top)
 
-## <a name="create"></a>Create Command
+## <a name="create" href="#wiki-create">•</a>Create Command
 #### Description:
 Creates a new world and loads it.
 #### Usage:
@@ -196,7 +196,7 @@ You should know that if you decide to use spaces in your world name that wheneve
 
 [Back to Top](#wiki-top)
 
-## <a name="import"></a>Import Command
+## <a name="import" href="#wiki-import">•</a>Import Command
 #### Description:
 Imports an existing world folder.
 #### Usage:
@@ -218,7 +218,7 @@ The import command is almost identical to the create command apart from the fact
 
 [Back to Top](#wiki-top)
 
-## <a name="reload"></a>Reload Command
+## <a name="reload" href="#wiki-reload">•</a>Reload Command
 #### Description:
 Reloads worlds.yml and config.yml.
 #### Usage:
@@ -236,7 +236,7 @@ The reload command will reload any Multiverse-Core as well as __any Official Mul
 
 [Back to Top](#wiki-top)
 
-## <a name="setspawn"></a>Set Spawn Command
+## <a name="setspawn" href="#wiki-setspawn">•</a>Set Spawn Command
 #### Description:
 Sets the respawn point for the current world.
 #### Usage:
@@ -254,7 +254,7 @@ The set spawn command does exactly what it sounds like. You can walk to where yo
 
 [Back to Top](#wiki-top)
 
-## <a name="coord"></a>Coordinate Command
+## <a name="coord" href="#wiki-coord">•</a>Coordinate Command
 #### Description:
 Displays your current coordinates.
 #### Usage:
@@ -271,7 +271,7 @@ This command simply displays where you are and where you're looking/standing. Us
 
 [Back to Top](#wiki-top)
 
-## <a name="teleport"></a>Teleport Command
+## <a name="teleport" href="#wiki-teleport">•</a>Teleport Command
 #### Description:
 Allows you to teleport to a different world.
 #### Usage:
@@ -304,7 +304,7 @@ Please see the [[FAQ|FAQ#wiki-tp-perms]] for why this change was made (Old permi
 
 [Back to Top](#wiki-top)
 
-## <a name="who"></a>Who Command
+## <a name="who" href="#wiki-who">•</a>Who Command
 #### Description:
 Displays who is in which world(s).
 #### Usage:
@@ -328,7 +328,7 @@ Here is an example of the `mv who` command in use combined with both [[world ali
 
 [Back to Top](#wiki-top)
 
-## <a name="spawn"></a>Spawn Command
+## <a name="spawn" href="#wiki-spawn">•</a>Spawn Command
 #### Description:
 Teleports you to the spawn.
 #### Usage:
@@ -348,7 +348,7 @@ Allows you to teleport yourself (or another player) to the current world's spawn
 
 [Back to Top](#wiki-top)
 
-## <a name="unload"></a>Unload Command
+## <a name="unload" href="#wiki-unload">•</a>Unload Command
 #### Description:
 Unloads a world from the Bukkit server.
 #### Usage:
@@ -368,7 +368,7 @@ See also: [/`mv remove`](#wiki-remove) and [`/mv delete`](#wiki-delete)
 
 [Back to Top](#wiki-top)
 
-## <a name="remove"></a>Remove Command
+## <a name="remove" href="#wiki-remove">•</a>Remove Command
 #### Description:
 Unloads a world from the Bukkit server and removes it from the MV configs.
 #### Usage:
@@ -388,7 +388,7 @@ See also: [`/mv unload`](#wiki-unload) and [`/mv delete`](#delete)
 
 [Back to Top](#wiki-top)
 
-## <a name="delete"></a>Delete Command
+## <a name="delete" href="#wiki-delete">•</a>Delete Command
 #### Description:
 Unloads a world from the Bukkit server, removes it from the MV configs **AND** _DELETES_ the world folder.
 #### Usage:
@@ -412,7 +412,7 @@ See also: [`/mv confirm`](#wiki-confirm), [`/mv unload`](#wiki-unload) and [`/mv
 
 [Back to Top](#wiki-top)
 
-## <a name="confirm"></a>Confirm Command
+## <a name="confirm" href="#wiki-confirm">•</a>Confirm Command
 #### Description:
 Confirms an action that could destroy the life, the universe and everything.
 #### Usage:
@@ -431,7 +431,7 @@ See also: [`/mv delete`](#wiki-delete) and [`/mv tp`](#wiki-teleport)
 
 [Back to Top](#wiki-top)
 
-## <a name="purge"></a>Purge Command
+## <a name="purge" href="#wiki-purge">•</a>Purge Command
 #### Description:
 Removes the specified entities from the specified worlds
 #### Usage:
@@ -456,7 +456,7 @@ If you specify the first parameter as `all` All worlds will be purged of the spe
 
 [Back to Top](#wiki-top)
 
-## <a name="modify"></a>Modify Command
+## <a name="modify" href="#wiki-modify">•</a>Modify Command
 #### Description:
 The modify command has been documented as 4 separate sections for easier documentation. Please see the links below.
 #### Usage:
@@ -580,7 +580,7 @@ See also: [`/mv modify set`](#wiki-modify_set) and [/mv modify {add&#166;remove}
 
 [Back to Top](#wiki-top)
 
-## <a name="env"></a>Environment Command
+## <a name="env" href="#wiki-env">•</a>Environment Command
 #### Description:
 Displays the valid environments.
 #### Usage:
@@ -597,7 +597,7 @@ Displays all valid environments that this Bukkit server knows about.
 
 [Back to Top](#wiki-top)
 
-## <a name="sleep"></a>Sleep Command \*\*WARNING: THIS COMMAND IS CURRENTLY BROKEN!!!\*\*
+## <a name="sleep" href="#wiki-sleep">•</a>Sleep Command \*\*WARNING: THIS COMMAND IS CURRENTLY BROKEN!!!\*\*
 #### Description:
 Takes you to the last bed you slept in.
 #### Usage:
