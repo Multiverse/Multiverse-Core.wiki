@@ -13,8 +13,9 @@
 `/mvtp world`   
 `/mvtp world:n`   
 `/mvtp w:world`   
-`/mvtp w:world:se`   
-### Permissions
+`/mvtp w:world:se`
+ 
+**Permissions**   
 `multiverse.teleport.self.w`   
 `multiverse.teleport.other.w`
 
@@ -23,7 +24,8 @@ World destinations can be prefixed with a `w:` but it is not required. If no pre
 ## <a name="exact"></a>Exact Destinations
 `/mvtp e:world:0,0,0`   
 `/mvtp e:world:0,0,0:0:0`
-### Permissions
+ 
+**Permissions**   
 `multiverse.teleport.self.e`   
 `multiverse.teleport.other.e`
 
@@ -31,7 +33,8 @@ Exact destinations are useful if you know exactly where someone should spawn, bu
 
 ## <a name="player"></a>Player Destinations
 `/mvtp pl:fernferret`
-### Permissions
+
+**Permissions**   
 `multiverse.teleport.self.pl` (Note: This will do nothing, but it's included for completeness)   
 `multiverse.teleport.other.pl`
 
@@ -40,7 +43,8 @@ Player destinations are exactly what they sound like, they will always teleport 
 ## <a name="cannon"></a>Cannon Destinations
 `/mvtp cannon-2`   
 `/mvtp ca:world:x,y,z:pitch:yaw:speed`
-### Permissions
+ 
+**Permissions**   
 `multiverse.teleport.self.ca`   
 `multiverse.teleport.other.ca`
 
@@ -50,7 +54,8 @@ The thing you have to remember with Cannon Destinations is that __you will never
 `/mvtp p:portal`   
 `/mvtp p:portal:n`   
 `/mvtp p:portal:sw`
-### Permissions
+ 
+**Permissions**   
 `multiverse.teleport.self.p`   
 `multiverse.teleport.other.p`
 
@@ -60,7 +65,8 @@ TODO: Document the `here` functionality when you're standing inside a portal.
 
 ## <a name="openwarp"></a>OpenWarp Destinations - _REQUIRES:_ [OpenWarp Dev Builds](https://github.com/Pneumaticraft/OpenWarp/wiki/)
 `/mvtp ow:WarpName`
-### Permissions
+ 
+**Permissions**   
 `multiverse.teleport.self.ow`   
 `multiverse.teleport.other.ow`
 
