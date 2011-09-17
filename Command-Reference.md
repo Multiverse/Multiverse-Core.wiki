@@ -467,7 +467,7 @@ The modify command has been documented as 4 separate sections for easier documen
 
 [Back to Top](#wiki-top)
 
-## <a name="modify_set"></a>Modify Command (Set)
+## <a name="modify_set" href="#wiki-modify_set">•</a>Modify Command (Set)
 #### Description:
 Modifies a world's variable
 #### Usage:
@@ -513,7 +513,7 @@ See also: [`/mv modify {add/remove}`](#wiki-modify_addremove) and [`/mv modify c
 
 [Back to Top](#wiki-top)
 
-## <a name="modify_addremove"></a>Modify Command (Add/Remove)
+## <a name="modify_addremove" href="#wiki-modify_addremove">•</a>Modify Command (Add/Remove)
 #### Description:
 Adds or Removes a value to a world's property
 #### Usage:
@@ -550,7 +550,7 @@ See also: [`/mvmodify set`](#modify_set) and [`/mvmodify clear`](#modify_clear)
 
 [Back to Top](#wiki-top)
 
-## <a name="modify_clear"></a>Modify Command (Clear)
+## <a name="modify_clear" href="#wiki-modify_clear">•</a>Modify Command (Clear)
 #### Description:
 Clears all values from a list property
 #### Usage:
