@@ -202,8 +202,8 @@ Imports an existing world folder.
 #### Usage:
 `/mv import {NAME} {ENV} [GENERATOR[:ID]]`
 #### Examples:
-`/mv import my_world NORMAL`
-`/mv import my_hell NETHER`
+`/mv import my_world NORMAL`   
+`/mv import my_hell NETHER`   
 `/mv import my_cloud_world SKYLANDS`   
 `/mv import "My World with spaces in the name" NORMAL`[\*\*\*](#wiki-spacesnote)   
 `/mv import moon NORMAL -g BukkitFullOfMoon`
