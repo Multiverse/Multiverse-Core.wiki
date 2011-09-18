@@ -188,6 +188,10 @@ The color must be one of these:
 
 ### Example: World named FernWorld colored Green
 
+__In Game Usage:__   
+`mvm set color green`   
+`mvm set alias FernWorld`
+
     alias:
         color: GREEN
         name: FernWorld
@@ -205,10 +209,6 @@ The world blacklist allows you to specify worlds that people __cannot go__ to fr
     worldblacklist:
     - world_fish
     - world_dog
-
-__In Game Usage:__   
-`mvm set color green`   
-`mvm set alias FernLand`
 
 [Back to Top](#wiki-top)
 
