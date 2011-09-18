@@ -20,6 +20,7 @@ Multiverse 2 needs Bukkit build 1060 to run.
 
 ## Advanced
  * A complete [[Command Reference]]
+ * A simple [[Big List O Permissions]]
  * A list of all [[World Properties that you can edit|World-Properties]]
  * Various [[Destinations]] you can teleport to
  * [[Charge users|Money]] money or items to enter a world
