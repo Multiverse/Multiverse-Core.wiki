@@ -49,8 +49,7 @@ Player destinations are exactly what they sound like, they will always teleport 
 
 The thing you have to remember with Cannon Destinations is that __you will never see a cannon__. This basically creates an exact destination with a velocity. The reason it's a different dest type entirely is due to the fact that we have provided a convince method: `cannon-X` where X is a velocity.
 
-## <a name="bed"></a>
-## <a name="world" href="#wiki-world">•</a>Bed Destinations
+## <a name="bed" href="#wiki-bed">•</a>Bed Destinations
 `/mvtp b:mybed`
  
 **Permissions**   
