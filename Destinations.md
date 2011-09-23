@@ -79,3 +79,5 @@ TODO: Document the `here` functionality when you're standing inside a portal.
 `multiverse.teleport.other.ow`
 
 Yep, we've done it. This does _not_ mean we will provide support for __every__ warp plugin in this manor. This is code that has nothing to do with MV, but is OpenWarp using our API. Ask your Warp plugin author to talk to us about supporting their destinations or switch to OpenWarp :P
+
+Disclaimer: OpenWarp is authored by a Multiverse Committer @lithium3141
