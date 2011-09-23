@@ -1,5 +1,3 @@
-**EDIT: Warning, giving users `multiverse.core.tp.self` is dangerous and should be given to mods at this time. We are working on per-warp-type permissions.**
-
 ## Destination Types:
 
  * [[World|Destinations#wiki-world]]
