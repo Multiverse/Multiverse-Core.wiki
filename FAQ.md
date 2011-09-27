@@ -1,4 +1,3 @@
-
 ## <a name="what" href="#wiki-what">•</a>What is Multiverse-Core?
 Multiverse-Core is a World management plugin. What this means is you can use it to create, delete and manage your different worlds in a Bukkit Server. See the [[Basic Multiverse Tutorial]] for a very brief overview!
 
@@ -11,7 +10,7 @@ It has been divided into several plugins. See the [[Plugins of Multiverse 2]]
 
 
 ## <a name="inv" href="#wiki-inv">•</a>Is there a way to have each world's inventories separate from each other?
-Yes. MultiInv is a plugin designed for this purpose. http://forums.bukkit.org/threads/4742/
+Yes. MultiInv is a plugin designed for this purpose. http://dev.bukkit.org/server-mods/multiinv/
 
 
 ## <a name="main" href="#wiki-main">•</a>Does Multiverse import my main world (and main Nether)?
