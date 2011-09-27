@@ -1,7 +1,7 @@
 Here are the various properties of worlds that can be set in `worlds.yml`. __Normally you should not have to edit this__, but if you are an advanced user, you may. This is a typical plugin configuration file and follows the same syntax. __All of these settings can be changed from in-game__ using [[Modify Command|Command-Reference#wiki-modify]]
 
 **NOTE**: Huge WIP.
-## <a name="top"></a> Index
+## <a name="top" href="#wiki-top">•</a> Index
 1. [World Permissions](#wiki-perms)
 1. [Animals](#wiki-animals)
 1. [Monsters](#wiki-monsters)
@@ -17,12 +17,12 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [Keep Spawn in Memory](#wiki-memory)
 1. [Weather](#wiki-weather)
 
-## <a name="perms"></a>World Permissions
+## <a name="perms" href="#wiki-perms">•</a>World Permissions
 You can easily control who can enter various worlds in Multiverse 2. To allow people access to a world, simply grant them access to `multiverse.access.WORLDNAME` where WORLDNAME is the name of the world. By default (with PermissionsBukkit) people _can_ enter newly created worlds. You can give users `multiverse.access.*` to let them access all worlds, or set the same to false to deny access to all worlds.
 
 *__NOTE:__ If you have `opfallback` set to `true` in the Multiverse-Core `config.yml` then _anyone_ can enter _any world_. This is done to support people who are using ops.txt. If you are using a permissions plugin, you will most likely want to set `opfallback=false`*
 
-## <a name="animals"></a>Animals
+## <a name="animals" href="#wiki-animals">•</a>Animals
 ### Spawning
 The overall control of the spawning of animals on a world. If true, animals (pigs, chickens, cows and squids) will spawn in this world.
 
@@ -62,7 +62,7 @@ You should read this as "Animals __can__ spawn __except__ for pigs."
 
 [Back to Top](#wiki-top)
 
-## <a name="monsters"></a>Monsters
+## <a name="monsters" href="#wiki-monsters">•</a>Monsters
 ### Spawning
 The overall control of the spawning of monsters on a world. If true, monsters (anything not in the animals list above) will spawn in this world. If the spawn variable is set to true, __regardless of the exemptions__, players health will not regenerate.
 
@@ -104,7 +104,7 @@ You should read this as "Monsters __can__ spawn __except__ for creepers."
 
 [Back to Top](#wiki-top)
 
-## <a name="env"></a>Environment
+## <a name="env" href="#wiki-env">•</a>Environment
 The type of environment this world is under. Can currently be `SKYLANDS`, `NETHER`, and `NORMAL`. You __should not__ change this value in the config.
 
 __Type:__   
@@ -119,7 +119,7 @@ __In Game Usage:__
 
 [Back to Top](#wiki-top)
 
-## <a name="generator"></a>Generators
+## <a name="generator" href="#wiki-generator">•</a>Generators
 Multiverse 2 allows you to use custom world generators via a [[Custom Generator Plugin|Custom-Generator-Plugins]]. This line contains the information multiverse needs to load your worlds properly. You __should not__ touch this value unless you know what you're doing.
 
 This value may or may not be present. That's ok.
@@ -135,7 +135,7 @@ __In Game Usage:__
 
 [Back to Top](#wiki-top)
 
-## <a name="fees"></a>World Fees
+## <a name="fees" href="#wiki-fees">•</a>World Fees
 You can charge users to enter various worlds. The coolest part is you don't have to use an econ plugin! You can simply use minecraft items!
 
 ### Amount vs. Currency
@@ -162,7 +162,7 @@ __In Game Usage:__
 
 [Back to Top](#wiki-top)
 
-## <a name="pvp"></a>PVP
+## <a name="pvp" href="#wiki-pvp">•</a>PVP
 Whether or not players may harm each other in this world. If set to true, they may.
 
 __Type:__   
@@ -176,7 +176,7 @@ __In Game Usage:__
 
 [Back to Top](#wiki-top)
 
-## <a name="alias"></a>Alias
+## <a name="alias" href="#wiki-alias">•</a>Alias
 World aliases allow you to name a world differently than what the folder name is. This lets you choose fancy names for your worlds while keeping the folders nice and neat. 
 
 The alias attribute can also include a color. Worlds will show up colored when your users chat and via `[[/mv list|Command-Reference#wiki-list]]` or `[[/mv who|Command-Reference#wiki-who]]`.
@@ -198,7 +198,7 @@ __In Game Usage:__
 
 [Back to Top](#wiki-top)
 
-## <a name="blacklist"></a>World Blacklist
+## <a name="blacklist" href="#wiki-blacklist">•</a>World Blacklist
 The world blacklist allows you to specify worlds that people __cannot go__ to from the specified world. For example, if you add `world_gold` to `world`'s `worldblacklist`, then players could teleport TO `world_gold` from `world` but not back.
 
 **Type:**   
@@ -212,7 +212,7 @@ The world blacklist allows you to specify worlds that people __cannot go__ to fr
 
 [Back to Top](#wiki-top)
 
-## <a name="seed"></a>Seed
+## <a name="seed" href="#wiki-seed">•</a>Seed
 The seed for this world. Do not change unless you are aware of the consequences of doing so (**WILL** cause chunk errors!).
 
 __Type:__   
@@ -226,7 +226,7 @@ __This command can not be used in-game. You cannot change the seed of a generate
 
 [Back to Top](#wiki-top)
 
-## <a name="scale"></a>Scale
+## <a name="scale" href="#wiki-scale">•</a>Scale
 Scaling of worlds when using Multiverse-NetherPortals. Setting this value will have no effect on anything but Multiverse-NetherPortals. See [the Multiverse-Netherportals documentation](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Simple-tutorial) for how this works.
 
 __Type:__   
@@ -238,7 +238,7 @@ __In Game Usage:__
 `mvm set scale 1.2`
 [Back to Top](#wiki-top)
 
-## <a name="respawn"></a>Respawn World
+## <a name="respawn" href="#wiki-respawn">•</a>Respawn World
 The world you will respawn to if you die in this world. This value can be the same as this world.
 
 __Type:__   
@@ -253,7 +253,7 @@ __In Game Usage:__
 `mvm set respawn MyWorld`
 [Back to Top](#wiki-top)
 
-## <a name="memory"></a>Keep Spawn in Memory
+## <a name="memory" href="#wiki-memory">•</a>Keep Spawn in Memory
 If you disable this, bukkit will not keep this world's spawn chunks in memory, resulting in less memory used by your server when people are not logged in.
 
 __Type:__   
@@ -267,7 +267,7 @@ __In Game Usage:__
 
 [Back to Top](#wiki-top)
 
-## <a name="weather"></a>Weather
+## <a name="weather" href="#wiki-weather">•</a>Weather
 If this value is true, a world will have weather events, if false, it will not. If you want to turn off the current storm, just type `/mvm set weather false`, wait for the weather to subside, and then `/mvm set weather true`.
 
 __Type:__   
