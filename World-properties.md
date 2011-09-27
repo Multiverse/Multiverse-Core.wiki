@@ -15,6 +15,7 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [Respawn World](#wiki-respawn)
 1. [Keep Spawn in Memory](#wiki-memory)
 1. [Weather](#wiki-weather)
+1. [Game Mode](#wiki-mode)
 
 ## <a name="perms" href="#wiki-perms">•</a>World Permissions
 You can easily control who can enter various worlds in Multiverse 2. To allow people access to a world, simply grant them access to `multiverse.access.WORLDNAME` where WORLDNAME is the name of the world. By default (with PermissionsBukkit) people _can_ enter newly created worlds. You can give users `multiverse.access.*` to let them access all worlds, or set the same to false to deny access to all worlds.
@@ -277,5 +278,20 @@ __Example:__
 
 __In Game Usage:__   
 `mvm set weather false`
+
+[Back to Top](#wiki-top)
+
+## <a name="mode" href="#wiki-mode">•</a>Game Mode
+Allows you to set the type of mode a specific world is set to. Creative mode gives players unlimited resources while Survival makes boys become men. For more information about inventories on servers that use this feature, see our [[FAQ on Inventories|FAQ#wiki-inv]]
+
+__Type:__   
+`String`
+
+__Example:__   
+`gamemode: SURVIVAL`
+
+__In Game Usage:__   
+`mvm set mode survival`   
+`mvm set mode creative`
 
 [Back to Top](#wiki-top)
