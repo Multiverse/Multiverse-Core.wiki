@@ -13,6 +13,8 @@ I'm having some trouble getting X, Y, and Z to work with Multiverse-Core. I'm do
 ### Link generated from `/mv version -p`
 http://pastebin.com/M83mR21H
 
+_**NOTE:** If you cannot use `/mv version -p` then you most likely have an outdated version of Craftbukkit or another plugin is erroring before Multiverse. Please get this resolved before posting a bug report._
+
 ### Startup log (Code formatted with 4 spaces)
     151 recipes
     16 achievements
