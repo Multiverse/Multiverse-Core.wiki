@@ -1,6 +1,6 @@
 # Multiverse Command Reference
 
-If you're looking for the [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
+If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 ### Looking for just the permissions? 
 [[Big List O Permissions]]?
 
@@ -108,7 +108,7 @@ The help command now supports searching! This means if you type `/mvh del` you w
 __NOTE:__ When searching, if you try: `/mv delete` you will see the help for the __Delete Command__. This is because you have hit the nail on the head with your search: you typed the exact name of a command! If you wish to __search__ for any commands that contain the word 'delete', use any of the other help aliases: `/mvh delete`, `/mvhelp delete`, `/mv help delete`...
 
 ![Example use of the Help command when an OP](http://i.minus.com/ieuxjiQ1y.png)
-Here is an example use of the Help command while given OP status. This example also has [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/) and [Mutliverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/) installed, which is why there are 5 pages.
+Here is an example use of the Help command while given OP status. This example also has [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/) and [Mutliverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/) installed, which is why there are 5 pages.
 
 [Back to Top](#wiki-top)
 
