@@ -16,7 +16,7 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [Keep Spawn in Memory](#wiki-memory)
 1. [Weather](#wiki-weather)
 1. [Game Mode](#wiki-mode)
-1. [Game Mode](#wiki-difficulty)
+1. [Difficulty](#wiki-difficulty)
 
 ## <a name="perms" href="#wiki-perms">•</a>World Permissions
 You can easily control who can enter various worlds in Multiverse 2. To allow people access to a world, simply grant them access to `multiverse.access.WORLDNAME` where WORLDNAME is the name of the world. By default (with PermissionsBukkit) people _can_ enter newly created worlds. You can give users `multiverse.access.*` to let them access all worlds, or set the same to false to deny access to all worlds.
