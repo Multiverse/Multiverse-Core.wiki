@@ -228,7 +228,7 @@ __This command can not be used in-game. You cannot change the seed of a generate
 [Back to Top](#wiki-top)
 
 ## <a name="scale" href="#wiki-scale">•</a>Scale
-Scaling of worlds when using Multiverse-NetherPortals. Setting this value will have no effect on anything but Multiverse-NetherPortals. See [the Multiverse-Netherportals documentation](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Simple-tutorial) for how this works.
+Scaling of worlds when using Multiverse-NetherPortals. Setting this value will have no effect on anything but Multiverse-NetherPortals. See [the Multiverse-Netherportals documentation](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Simple-tutorial) for how this works.
 
 __Type:__   
 `double`
