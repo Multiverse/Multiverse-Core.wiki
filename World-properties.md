@@ -308,8 +308,8 @@ __Example:__
 
 __In Game Usage:__   
 `mvm set diff 1`   
-`mvm set difficulty easy`
-`mvm set diff hard`
+`mvm set difficulty easy`   
+`mvm set diff hard`   
 `mvm set diff peaceful`
 
 [Back to Top](#wiki-top)
