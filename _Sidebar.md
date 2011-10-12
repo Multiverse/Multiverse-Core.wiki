@@ -1,4 +1,4 @@
-MV2 Menu
+**<center>MV2 Menu</center>**
 
  * Tutorial
  * Permissions
