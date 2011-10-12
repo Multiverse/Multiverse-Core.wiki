@@ -1,4 +1,4 @@
 ## **<center>MV2 Menu</center>**
 
- * Tutorial
- * Permissions
+ * [[Tutorial|Basic Multiverse Tutorial]]
+ * [[Permissions]]
