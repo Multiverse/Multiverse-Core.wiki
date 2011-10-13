@@ -17,6 +17,7 @@ Multiverse 2 needs Bukkit build 1240+ to run.
  * Add some more functionality with the [[Plugins of Multiverse 2]]
  * Generate some awesome new terrain with a [[Custom Generator Plugins]]
  * Having trouble? Check out the [[Known Conflicts]] :(
+ * See the default `[[config.yml]]` file.
 
 ## Advanced
  * A complete [[Command Reference]]
