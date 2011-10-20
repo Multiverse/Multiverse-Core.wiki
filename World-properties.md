@@ -31,7 +31,7 @@ The overall control of the spawning of animals on a world. If true, animals (pig
 `boolean`
 
 ### Exceptions
-exceptions allow you to say 'I want animals to spawn, but **NOT** sheep.' The coolest part about exceptions is the fact that they simply negate the `spawn` value. This concept may seem a bit complex at first, but you can use it to do some really cool things.
+Exceptions allow you to say 'I want animals to spawn, but **NOT** sheep.' The coolest part about exceptions is the fact that they simply negate the `spawn` value. This concept may seem a bit complex at first, but you can use it to do some really cool things.
 
 **Type:**   
 `List<String>`
