@@ -10,7 +10,7 @@
  * Read how to use [[MV2 with Permissions|Permissions]]
  * Found a bug? [[Read this first|Submitting a Bug]]!
 
-Multiverse 2 needs Bukkit build 1240+ to run.
+Multiverse 2.1 needs Bukkit build 1337+ to run.
 
 ## Intermediate
 
