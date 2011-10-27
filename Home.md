@@ -2,11 +2,14 @@
 
 <center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
 # <center><span style="font-size:30px;font-weight:bold">Core | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki)</font></center>
+
+<center><span style="font-weight:bold;">Do you have a question? See if it's answered in the [[FAQ]]!</span></center>
+
 ## Basics
 
  * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version) or how to [[Install Multiverse-Core]] from scratch!
  * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial]].
- * [[FAQ]]
+ * Read a list of [[frequently asked questions|FAQ]]
  * Read how to use [[MV2 with Permissions|Permissions]]
  * Found a bug? [[Read this first|Submitting a Bug]]!
 
