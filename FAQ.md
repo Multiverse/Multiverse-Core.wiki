@@ -63,3 +63,8 @@ With PermissionsBukkit (just an example, you should be able to do the same with 
     
     > perm group setperm moderator multiverse.teleport.self.pl false
     09:56:48 [INFO] Group moderator now has multiverse.teleport.self.pl = false.
+
+## <a name="firstspawn" href="#wiki-firstspawn">•</a>When a player logs on the first time, they spawn in the wrong place!
+Several users have reported a problem where they changed their server spawn using `/mv set spawn`, but when new users log on for the first time, they don't go to that spawn.
+
+This is a problem with CraftBukkit - for brand new players, custom spawns set by Multiverse don't override the default Minecraft/Bukkit spawn. Without a bugfix, Multiverse can't change this behavior - for now, we all just have to live with it.
