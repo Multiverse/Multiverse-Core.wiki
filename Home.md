@@ -11,6 +11,7 @@
  * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial]].
  * Read a list of [[frequently asked questions|FAQ]]
  * Read how to use [[MV2 with Permissions|Permissions]]
+ * __Want to help? [[Read about pull requests and documentation|How can I help]]!__
  * Found a bug? [[Read this first|Submitting a Bug]]!
 
 Multiverse 2.1 needs Bukkit build 1337+ to run.
