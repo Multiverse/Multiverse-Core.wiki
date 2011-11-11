@@ -78,4 +78,4 @@ A lot of people have trouble with the splitting of Multiverse out into several d
 This means that you need to **update your Multiverse-Core** to the latest Awesome Build. This is true even if Multiverse-Core is working fine right now - new versions of Portals and other MV plugins depend on the newest features in Core, so making sure they're all up to date is critical.
 
 ## <a name="lag" href="#wiki-lag">•</a>There's a TON of lag when switching worlds/logging on!
-If you're using PEX, this is the issue. You need to grab a dev build of PEX. Please talk to the PEX authors for more info.
+If you're using PEX or Group Manager, this is the issue. You need to grab a dev build of these plugins to solve this lag issue. Please talk to the respective authors for more info.
