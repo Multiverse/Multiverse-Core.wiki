@@ -29,4 +29,8 @@ Multiverse 2.1 needs Bukkit build 1337+ to run.
  * A list of all [[World Properties that you can edit|World-Properties]]
  * Various [[Destinations]] you can teleport to
  * [[Charge users|Money]] money or items to enter a world
+
+## Related
  * Want to update ALL the plugins at once! If you're on a Linux/Mac server, here's a [Shell Script to update MV2](https://gist.github.com/f43a6c1eeded0bf7f795)
+ * Looking for a decent multiworld chat solution? [ChatSuite](http://dev.bukkit.org/server-mods/chatsuite/) is probably a good choice
+   * ...and here's the [development server config file](https://gist.github.com/1381359)
