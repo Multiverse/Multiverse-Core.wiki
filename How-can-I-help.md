@@ -1,7 +1,7 @@
 ## <a name="top" href="#wiki-top">•</a>Introduction
 We're glad you're here and we're glad you want to help out with Multiverse! This project has grown from a small world manager to the premiere Bukkit Multiworld Management and Portaling system. All of this growth is great, but it's leaving some of us without lives, and that's never a good thing.
 
-## <a name="pullrequest" href="#wiki-pullrequest">•</a> Pull Requests
+## <a name="pullrequest" href="#wiki-pullrequest">•</a>Pull Requests
 Know Java? See a bug that's _buggin'_ **you**? Fix it! We're all really busy and take our reports very seriously. However, time is always an issue in an open source community and the core developers are all always very busy. We will get around to fixing them, but maybe not as fast as you want.
 
 Pull requests, however, are much easier to simply test and approve (or maybe make minor changes then approve).
