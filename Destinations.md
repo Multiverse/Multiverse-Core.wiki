@@ -1,6 +1,7 @@
 ## Destination Types:
 
  * [[World|Destinations#wiki-world]]
+ * [[Anchor|Destinations#wiki-anchor]]
  * [[Exact|Destinations#wiki-exact]]
  * [[Player|Destinations#wiki-player]]
  * [[Cannon|Destinations#wiki-cannon]]
@@ -19,6 +20,15 @@
 `multiverse.teleport.other.w`
 
 World destinations can be prefixed with a `w:` but it is not required. If no prefix is found for a destination, it is assumed to be a world. You can also add a direction to spawn a player in a world just like with portals.
+
+## <a name="exact" href="#wiki-exact">•</a>Anchor Destinations
+`/mvtp a:myplace`
+ 
+**Permissions**   
+`multiverse.teleport.self.a`   
+`multiverse.teleport.other.a`
+
+Anchors should be used if you have a place you want to go frequently. Using the `/mv anchor NAME` command to first create an anchor, you can then use it in any command that takes a destination.
 
 ## <a name="exact" href="#wiki-exact">•</a>Exact Destinations
 `/mvtp e:world:0,0,0`   
