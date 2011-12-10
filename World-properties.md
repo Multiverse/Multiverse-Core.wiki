@@ -299,7 +299,7 @@ __In Game Usage:__
 [Back to Top](#wiki-top)
 
 ## <a name="difficulty" href="#wiki-difficulty">•</a>Difficulty
-Allows you to set the difficulty of a given world. All possible values are: `0, 1, 2, 3, peaceful, easy, medium, hard`. Remember that there are only 4 difficulties, we just let you set it with either the int or the string. They are always stored as ints in the config.
+Allows you to set the difficulty of a given world. All possible values are: `0, 1, 2, 3, peaceful, easy, normal, hard`. Remember that there are only 4 difficulties, we just let you set it with either the int or the string. They are always stored as ints in the config.
 
 __Type:__   
 `String` OR `Integer`
