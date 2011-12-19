@@ -80,5 +80,35 @@ A lot of people have trouble with the splitting of Multiverse out into several d
 
 This means that you need to **update your Multiverse-Core** to the latest Awesome Build. This is true even if Multiverse-Core is working fine right now - new versions of Portals and other MV plugins depend on the newest features in Core, so making sure they're all up to date is critical.
 
+## <a name="badch" href="#wiki-badch">•</a>Why do any Multiverse commands error out?
+We recently updated the library handling commands for the Multiverse plugins. This library is coordinated across several other plugins, including OpenWarp, ChatSuite, TeleportSuite, and Privileges. If you use any of these plugins, you also need their latest versions - sometimes still in development - so that the library works properly across all plugins.
+
+You most likely have this issue if you see an error of the form:
+
+    2011-12-19 12:12:34 [SEVERE] null
+    org.bukkit.command.CommandException: Unhandled exception executing command 'mvtp' in plugin Multiverse-Core v2.2-b418
+        at org.bukkit.command.PluginCommand.execute(PluginCommand.java:42)
+        at org.bukkit.command.SimpleCommandMap.dispatch(SimpleCommandMap.java:165)
+        at org.bukkit.craftbukkit.CraftServer.dispatchCommand(CraftServer.java:378)
+        at net.minecraft.server.NetServerHandler.handleCommand(NetServerHandler.java:757)
+        at net.minecraft.server.NetServerHandler.chat(NetServerHandler.java:722)
+        at net.minecraft.server.NetServerHandler.a(NetServerHandler.java:715)
+        at org.getspout.spout.SpoutNetServerHandler.a(SpoutNetServerHandler.java:180)
+        at net.minecraft.server.Packet3Chat.a(Packet3Chat.java:33)
+        at net.minecraft.server.NetworkManager.b(NetworkManager.java:226)
+        at net.minecraft.server.NetServerHandler.a(NetServerHandler.java:93)
+        at org.getspout.spout.SpoutNetServerHandler.a(SpoutNetServerHandler.java:550)
+        at net.minecraft.server.NetworkListenThread.a(SourceFile:108)
+        at net.minecraft.server.MinecraftServer.w(MinecraftServer.java:527)
+        at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:425)
+        at net.minecraft.server.ThreadServerApplication.run(SourceFile:457)
+    Caused by: java.lang.NoSuchMethodError:
+    com.pneumaticraft.commandhandler.CommandHandler.locateAndRunCommand(Lorg/bukkit/command/CommandSender;Ljava/util/List;Z)Z
+        at com.onarandombox.MultiverseCore.MultiverseCore.onCommand(MultiverseCore.java:431)
+        at org.bukkit.command.PluginCommand.execute(PluginCommand.java:40)
+        ... 14 more
+
+The important error here is the `NoSuchMethodError` caused by `commandhandler` - if you see this, update all your other plugins!
+
 ## <a name="lag" href="#wiki-lag">•</a>There's a TON of lag when switching worlds/logging on!
 If you're using PEX or Group Manager, this is the issue. You need to grab a dev build of these plugins to solve this lag issue. Please talk to the respective authors for more info.
