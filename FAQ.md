@@ -112,3 +112,23 @@ The important error here is the `NoSuchMethodError` caused by `commandhandler` -
 
 ## <a name="lag" href="#wiki-lag">•</a>There's a TON of lag when switching worlds/logging on!
 If you're using PEX or Group Manager, this is the issue. You need to grab a dev build of these plugins to solve this lag issue. Please talk to the respective authors for more info.
+
+## <a name="adjustspawn" href="#wiki-adjustspawn">•</a>Multiverse crashes my server while adjusting my spawn! Stop it!
+The latest development builds include extra options to stop Multiverse from attempting to auto-adjust the spawn point, which is especially useful in Skylands or empty (NullTerrain) worlds. Generating a new world without spawn adjustment is a two-step process.
+
+First, create the world with the normal `mv create` command, but add `-n` to the end of it. For NullTerrain, this might look something like:
+
+    mv create empty_world normal -g NullTerrain -n
+
+The `-g` flag indicates that Multiverse should use the NullTerrain generator, and the `-n` flag tells Multiverse to *not* adjust the spawn for this world. Second, once the world is created, immediately run the following command to stop Multiverse from adjusting the spawn in the future:
+
+    mvm set adjustspawn false empty_world
+
+This will tell Multiverse to *never* adjust the spawn, even on world reload or server restart.
+
+## <a name="modeenforce" href="#wiki-modeenforce">•</a>Players keep having their game mode switched!
+New builds of Multiverse-Core include an extra permission to prevent automatic mode-switching, even when the global `enforcegamemodes` setting is `true`. This permission takes the form:
+
+    multiverse.gamemode.ignore.WORLD_NAME
+
+With this new permission, server owners can pick particular users to ignore some (or all) of the game mode settings on each world when teleporting between them. For example, a player with `multiverse.gamemode.ignore.*` could be an admin, keeping their creative mode setting even in survival worlds. Just set the right permissions in your preferred plugin and you're good to go.
