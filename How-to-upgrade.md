@@ -29,7 +29,7 @@ Make sure you leave your `MultiVerse.jar` and `MultiVerse/` folder in place for 
 
 Download the Multiverse-Core JAR from [The Multiverse 2 Jenkins](http://bukkit.onarandombox.com/index.php?dir=multiverse-core)
 
-*__NOTE:__ We are working on getting a stable download for MV2 and CB 1.0.1-R1!_
+*__NOTE:__ We are working on getting a stable download for MV2 and CB 1.0.1-R1!*
 
 Place it in your plugins folder like so:
 [[images/upgrade/step2_fixed.png]]
