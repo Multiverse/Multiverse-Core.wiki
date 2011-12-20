@@ -27,7 +27,7 @@ Make sure you leave your `MultiVerse.jar` and `MultiVerse/` folder in place for 
 
 ## Step 2
 
-Download the Multiverse-Core JAR from [The Multiverse 2 Jenkins](http://bukkit.onarandombox.com/index.php?dir=multiverse-core)
+Download the Multiverse-Core JAR from [The Multiverse 2 Jenkins](http://ci.onarandombox.com/job/Multiverse-Core/)
 
 *__NOTE:__ We are working on getting a stable download for MV2 and CB 1.0.1-R1!*
 
