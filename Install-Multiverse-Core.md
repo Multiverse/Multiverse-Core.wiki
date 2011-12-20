@@ -16,7 +16,11 @@ Look closely at the first line, near the end you can see __`b1064jnks`__ which c
 TODO: Write section about permissions.
 
 ## Step 1
-Download the Multiverse-Core JAR from [The Multiverse 2 Build Site](http://bukkit.onarandombox.com/multiverse-core/Multiverse-Core.jar). There is NO Zip package available. Multiverse-Core (and MV Plugins) will create default configs for you __on the first run__.
+Download the Multiverse-Core JAR from [The Multiverse 2 Jenkins](http://ci.onarandombox.com/job/Multiverse-Core/)
+
+*__NOTE:__ We are working on getting a stable download for MV2 and CB 1.0.1-R1! Feel free to use the dev builds for now. They're quite stable.*
+
+There is NO Zip package available. Multiverse-Core (and MV Plugins) will create default configs for you __on the first run__.
 
 __*Optional:__ Install the [Multiverse-Portals](http://bukkit.onarandombox.com/multiverse-portals/Multiverse-Portals.jar) or [Multiverse-NetherPortals](http://bukkit.onarandombox.com/multiverse-netherportals/Multiverse-NetherPortals.jar) plugins!
 
