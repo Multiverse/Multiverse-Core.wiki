@@ -19,7 +19,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 `[[multiverse.core.coord|Command-Reference#wiki-coord]]`  
 `[[multiverse.core.info|Command-Reference#wiki-info]]`  
 `[[multiverse.core.list.environments|Command-Reference#wiki-env]]`  
-`[[multiverse.core.list.who|Command-Reference#wiki-teleport]]`  
+`[[multiverse.core.list.who|Command-Reference#wiki-who]]`  
 `[[multiverse.core.list.worlds|Command-Reference#wiki-list]]`
 
 **Create Permissions**  
