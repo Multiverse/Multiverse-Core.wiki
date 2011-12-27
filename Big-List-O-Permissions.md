@@ -8,7 +8,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 **Access Permissions**  
 `[[multiverse.access.NAME|Permissions#wiki-perm]]`  
 `[[multiverse.exempt.NAME|Permissions#wiki-perm]]`  
-`multiverse.gamemode.ignore.NAME`
+`[[multiverse.gamemode.ignore.NAME|FAQ#wiki-modeenforce]]`
 
 **Teleport Permissions**  
 `[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]]`  
