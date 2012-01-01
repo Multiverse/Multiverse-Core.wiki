@@ -25,7 +25,7 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 ## <a name="perms" href="#wiki-perms">•</a>World Permissions
 You can easily control who can enter various worlds in Multiverse 2. To allow people access to a world, simply grant them access to `multiverse.access.WORLDNAME` where WORLDNAME is the name of the world. By default (with PermissionsBukkit) people _can_ enter newly created worlds. You can give users `multiverse.access.*` to let them access all worlds, or set the same to false to deny access to all worlds.
 
-*__NOTE:__ If you have `enforceaccess` set to `false` in the Multiverse-Core `config.yml` then _anyone_ can enter _any world_. This is done to support people who are using ops.txt. If you are using a permissions plugin, you will most likely want to set `enforceaccess: true`*
+*__NOTE:__ If you have `enforceaccess` set to `false` in the Multiverse-Core `[[config.yml]]` then _anyone_ can enter _any world_. This is done to support people who are using ops.txt. If you are using a permissions plugin, you will most likely want to set `enforceaccess: true`*
 
 ## <a name="animals" href="#wiki-animals">•</a>Animals
 ### Spawning

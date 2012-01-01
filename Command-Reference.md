@@ -222,7 +222,7 @@ The import command is almost identical to the create command apart from the fact
 
 ## <a name="reload" href="#wiki-reload">•</a>Reload Command
 #### Description:
-Reloads worlds.yml and config.yml.
+Reloads worlds.yml and `[[config.yml]]`.
 #### Usage:
 `/mv reload`
 #### Examples:

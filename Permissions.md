@@ -3,7 +3,7 @@ _NOTE: Are you looking for [[the List of all MV Permissions|Big List O Permissio
 ## <a name="perm" href="#wiki-perm">•</a>Multiverse World Permissions
 Multiverse allows you to control who can enter worlds via permissions! When you create a world or import a world into Multiverse-Core, it automatically creates a permission: `multiverse.access.WORLDNAME`. If a player _has_ `multiverse.access.WORLDNAME`, then they can enter that world.
 
-**NOTE:** Ensure you have opfallback **disabled** in your Multiverse `config.yml`. If `opfallback` is set to `true` (and it is by default currently) _anyone_ can go to _any_ world.
+**NOTE:** Ensure you have `enforceacccess` **enabled** in your Multiverse `[[config.yml]]`. If `enforceaccess` is set to `false` _anyone_ can go to _any_ world and **all world-access permissions are ignored**.
 
 If you give a user `multiverse.access.*` they can go to all worlds.
 
