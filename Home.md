@@ -7,7 +7,7 @@
 
 ## Basics
 
- * [[How to Upgrade]] from Multiverse 1.7.2 (or any 1.X version) or how to [[Install Multiverse-Core]] from scratch!
+ * [[Install Multiverse-Core]] from scratch or [[how to Upgrade]] from Multiverse 1.7.2 (or any 1.X version)!
  * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial]].
  * Read a list of [[frequently asked questions|FAQ]]
  * Read how to use [[MV2 with Permissions|Permissions]]
@@ -15,6 +15,7 @@
  * Found a bug? [[Read this first|Submitting a Bug]]!
 
 Multiverse 2.1 needs Bukkit build 1337+ to run.
+Multiverse 2.2 needs Bukkit R1+ to run.
 
 ## Intermediate
 
