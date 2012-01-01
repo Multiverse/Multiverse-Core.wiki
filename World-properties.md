@@ -18,11 +18,14 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [Game Mode](#wiki-mode)
 1. [Difficulty](#wiki-difficulty)
 1. [Hunger](#wiki-hunger)
+1. [World Visibility](#wiki-hidden)
+1. [Auto-Heal](#wiki-autoheal)
+1. [Adjust Spawn](#wiki-adjustspawn)
 
 ## <a name="perms" href="#wiki-perms">•</a>World Permissions
 You can easily control who can enter various worlds in Multiverse 2. To allow people access to a world, simply grant them access to `multiverse.access.WORLDNAME` where WORLDNAME is the name of the world. By default (with PermissionsBukkit) people _can_ enter newly created worlds. You can give users `multiverse.access.*` to let them access all worlds, or set the same to false to deny access to all worlds.
 
-*__NOTE:__ If you have `opfallback` set to `true` in the Multiverse-Core `config.yml` then _anyone_ can enter _any world_. This is done to support people who are using ops.txt. If you are using a permissions plugin, you will most likely want to set `opfallback=false`*
+*__NOTE:__ If you have `enforceaccess` set to `false` in the Multiverse-Core `config.yml` then _anyone_ can enter _any world_. This is done to support people who are using ops.txt. If you are using a permissions plugin, you will most likely want to set `enforceaccess: true`*
 
 ## <a name="animals" href="#wiki-animals">•</a>Animals
 ### Spawning
@@ -66,9 +69,7 @@ You should read this as "Animals __can__ spawn __except__ for pigs."
 
 ## <a name="monsters" href="#wiki-monsters">•</a>Monsters
 ### Spawning
-The overall control of the spawning of monsters on a world. If true, monsters (anything not in the animals list above) will spawn in this world. If the spawn variable is set to true, __regardless of the exceptions__, players health will not regenerate.
-
-TODO: Write note about the `config.yml` value `disableautoheal`.
+The overall control of the spawning of monsters on a world. If true, monsters (anything not in the animals list above) will spawn in this world. Monsters _will not_ spawn in a world where the [difficulty](#wiki-difficulty) is set to `peaceful`, even if this variable is set to true.
 
 **Type:**   
 `boolean`
@@ -286,6 +287,12 @@ __In Game Usage:__
 ## <a name="mode" href="#wiki-mode">•</a>Game Mode
 Allows you to set the type of mode a specific world is set to. Creative mode gives players unlimited resources while Survival makes boys become men. For more information about inventories on servers that use this feature, see our [[FAQ on Inventories|FAQ#wiki-inv]]
 
+If you want to allow certain players to ignore the game mode set in a world, there's a special permission: 
+```
+mv.bypass.gamemode.[*|WORLDNAME]
+```
+This permission is under a different root namespace because it will be off by default.
+
 __Type:__   
 `String`
 
@@ -313,6 +320,8 @@ __In Game Usage:__
 `mvm set diff hard`   
 `mvm set diff peaceful`
 
+[Back to Top](#wiki-top)
+
 ## <a name="hunger" href="#wiki-hunger">•</a>Hunger
 Allows you to enable or disable hunger depletion in each world.
 
@@ -325,5 +334,57 @@ __Example:__
 __In Game Usage:__
 `mvm set hunger true`
 `mvm set hunger false`
+
+[Back to Top](#wiki-top)
+
+## <a name="hidden" href="#wiki-hidden">•</a>World Visibility
+This property allows you to have a world that exists, but does not show up in lists. When users chat from this world, if `worldnameprefix` is set to `true` and it is hidden, their chat will appear with no world prefix.
+
+__Type:__   
+`Boolean`
+
+__Example:__   
+`hidden: false`
+
+__In Game Usage:__   
+`mvm set hidden true`
+
+[Back to Top](#wiki-top)
+
+## <a name="autoheal" href="#wiki-autoheal">•</a>Auto-Heal
+If your [difficulty](#wiki-difficulty) is set to `peaceful`, by default, players will regain health. If you do not want them to, simply set this variable to false. This setting has no effect on worlds with a [difficulty](#wiki-difficulty) greater than `peaceful` or `0`.
+
+__Type__:
+`Boolean`
+
+__Example:__
+`autoheal: true`
+
+__In Game Usage:__
+`mvm set autoheal true`
+`mvm set autoheal false`
+
+[Back to Top](#wiki-top)
+
+## <a name="adjustspawn" href="#wiki-adjustspawn">•</a>Adjust Spawn
+By default, Multiverse will fix spawns that are recorded in poor locations. By default the Minecraft server uses something like a `getTopBlock()` method and sets the spawn's `Y` coordinate somewhere in the middle of the earth. This is usually not safe to teleport a player directly too, so Multiverse will search for the nearest safe location.
+
+Sometimes this is non ideal. If you do not want multiverse to do this, simply turn this variable on. If you set a spawn in an unsafe location (over a pit of lava), Multiverse will automatically disable this variable for you.
+
+If you want to set this variable when importing a world, simply add a `-n` to your `/mv create` or `/mv import` command:
+
+```
+/mv create spaceworld normal -g NullTerrainGenerator -n
+```
+
+__Type__:
+`Boolean`
+
+__Example:__
+`adjustspawn: true`
+
+__In Game Usage:__
+`mvm set adjustspawn true`
+`mvm set adjustspawn false`
 
 [Back to Top](#wiki-top)
