@@ -21,7 +21,7 @@ worldnameprefix: true
 enforceaccess: false
 
 # If value is set to false, Multiverse will NOT enforce
-# world access permissions
+# world-gamemodes
 enforcegamemodes: true
 
 # If you have a world(s) that has monsters = false, and you want to disable the built
