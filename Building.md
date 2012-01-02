@@ -17,14 +17,14 @@ Windows users will likely have to download installers for each from the respecti
 
 Once you have all the prerequisites installed, go ahead and fetch the source from GitHub:
 
-    git clone git://github.com/Multiverse/Multiverse-Core.git
+    $ git clone git://github.com/Multiverse/Multiverse-Core.git
 
 (Note that in this command, and from this point on, you can replace `Core` with the name of any other Multiverse plugin - `Portals`, `NetherPortals`, etc. - to build that plugin.)
 
 Once you have the source cloned, you'll need to fetch some of the Git submodules that the Multiverse project uses. Move into the cloned directory, then update your submodules:
 
-    cd Multiverse-Core
-    git submodule update --init --recursive
+    $ cd Multiverse-Core
+    $ git submodule update --init --recursive
 
 After that operation completes, you should have the complete source tree checked out for your preferred Multiverse plugin.
 
@@ -32,6 +32,6 @@ After that operation completes, you should have the complete source tree checked
 
 Once the source is cloned, building is easy. Simply run Maven to fetch all the other dependencies for Multiverse, run the tests, and generate a JAR file with your plugin:
 
-    mvn install
+    $ mvn install
 
 The final plugin will be in the `target` folder. Enjoy!
