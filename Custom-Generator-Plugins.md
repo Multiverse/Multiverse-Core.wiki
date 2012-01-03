@@ -70,6 +70,18 @@ __Source__: https://github.com/Elizacat/NullTerrain
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/27362/
 
+##[PermaWorldGenerator](http://dev.bukkit.org/server-mods/permaworldgenerator/)
+
+__Description__: Permanent world generator plugin for Bukkit.
+
+__Author__: [DjDCH](https://github.com/DjDCH)
+
+__Github Wiki__: Someone should bug [DjDCH](https://github.com/DjDCH) to create a wiki. :)
+
+__Source__: https://github.com/DjDCH/PermaWorldGenerator
+
+__Bukkit Dev__: http://dev.bukkit.org/server-mods/permaworldgenerator/
+
 ##[Phoenix Terrain Mod](http://forums.bukkit.org/threads/28520/)
 
 __Description__: Phoenix Terrain Mod is a mod based off of Bucyruss's BiomeTerrainMod. It basically allows you to customize Minecraft's terrain generation to control ore spawns, terrain types, biome size, basically everything.
@@ -81,3 +93,15 @@ __Github Wiki__: Someone should bug [Wicth](https://github.com/Wickth) to create
 __Source__: https://github.com/Wickth/PTMBukkit/
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/28520/
+
+##[OneHundredGenerator](http://dev.bukkit.org/server-mods/onehundredgenerator/)
+
+__Description__: Minecraft 1.0.0 world generator plugin for Bukkit.
+
+__Author__: [DjDCH](https://github.com/DjDCH)
+
+__Github Wiki__: Someone should bug [DjDCH](https://github.com/DjDCH) to create a wiki. :)
+
+__Source__: https://github.com/DjDCH/OneHundredGenerator
+
+__Bukkit Dev__: http://dev.bukkit.org/server-mods/onehundredgenerator/
