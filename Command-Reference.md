@@ -28,7 +28,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
   * [Remove](#wiki-modify_addremove)
   * [Clear](#wiki-modify_clear)
 1. [Environment Command](#wiki-env)
-1. [Sleep Command\(DISABLED\)](#wiki-sleep)
+1. [Sleep Command**DISABLED**)](#wiki-sleep)
 
 ## <a name="intro" href="#wiki-intro">•</a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
