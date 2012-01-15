@@ -1,8 +1,9 @@
 # Multiverse Command Reference
 
 If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
-### Looking for just the permissions? 
-[[Big List O Permissions]]?
+
+**Looking for just the permissions?**   
+[[Big List O Permissions]]
 
 ## <a name="top" href="#wiki-top">•</a>Index
 1. [Introduction](#wiki-intro)
