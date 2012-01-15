@@ -461,7 +461,7 @@ The modify command has been documented as 4 separate sections for easier documen
 [`/mv modify set ...`](#wiki-modify_set)    
 [`/mv modify add ...`](#wiki-modify_addremove)    
 [`/mv modify remove ...`](#wiki-modify_addremove)    
-[`/mv modify clear ...`](#wiki-modify_clear)
+[`/mv modify clear ...`](#wiki-modify_clear)    
 
 [Back to Top](#wiki-top)
 
