@@ -1,5 +1,7 @@
 Are you [[interested in developing|How can I help#wiki-pullrequest]]? Do you just want your own local copy of Multiverse? Look no further - this page aims to describe how to build any Multiverse plugin from scratch, regardless of your reason.
 
+---
+
 ## Requirements
 
 In order to get the Multiverse source and build a plugin, your system must already have the following software:
@@ -12,6 +14,8 @@ In order to get the Multiverse source and build a plugin, your system must alrea
 </table>
 
 Windows users will likely have to download installers for each from the respective sites; Linux users can likely find these packages in their distribution's package manager. For Mac users, source-based installers (or alternative package managers like [Homebrew](http://mxcl.github.com/homebrew/)) are the preferred method.
+
+---
 
 ## Git the source
 
@@ -27,6 +31,8 @@ Once you have the source cloned, you'll need to fetch some of the Git submodules
     $ git submodule update --init --recursive
 
 After that operation completes, you should have the complete source tree checked out for your preferred Multiverse plugin.
+
+---
 
 ## Build the plugin
 
