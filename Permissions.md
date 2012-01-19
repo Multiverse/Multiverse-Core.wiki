@@ -1,4 +1,6 @@
 _NOTE: Are you looking for [[the List of all MV Permissions|Big List O Permissions]]?_
+## <a name="superperms" href="#wiki-superperms">•</a>Multiverse Permissions Plugin Support
+Multiverse supports any plugin that adheres to the SuperPerms Bukkit Permissions API. As of now (1/19/2012) these are: PermissionsBukkit, bPerms, PEX and GroupManager.
 
 ## <a name="perm" href="#wiki-perm">•</a>Multiverse World Permissions
 Multiverse allows you to control who can enter worlds via permissions! When you create a world or import a world into Multiverse-Core, it automatically creates a permission: `multiverse.access.WORLDNAME`. If a player _has_ `multiverse.access.WORLDNAME`, then they can enter that world.
