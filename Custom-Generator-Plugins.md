@@ -1,4 +1,4 @@
-## About this page
+## <a name="about" href="#wiki-about">•</a>About this page
 Here you will find a list of __open source__ generator plugins. If there is no source, the plugin will not be listed. Github is preferred for code hosting. Do not put JAR downloads here.
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
@@ -7,7 +7,7 @@ These are listed in _alphabetical_ order.
 
 ---
 
-## How to use generator plugins with Multiverse
+## <a name="howto" href="#wiki-howto">•</a>How to use generator plugins with Multiverse
 
 1. Place the generator's jar in your plugins folder.
 1. Start your server
