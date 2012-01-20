@@ -1,8 +1,30 @@
+## About this page
 Here you will find a list of __open source__ generator plugins. If there is no source, the plugin will not be listed. Github is preferred for code hosting. Do not put JAR downloads here.
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
 
 These are listed in _alphabetical_ order.
+
+---
+
+## How to use generator plugins with Multiverse
+
+1. Place the generator's jar in your plugins folder.
+1. Start your server
+1. Use the generator command. This will verify that the generator loaded properly. You should see its name appear:
+```
+/mv gens
+--- Loaded Generator Plugins ---
+CleanroomGenerator SkylandsPlus 
+```
+4. Then simply use the create command to create the world with a generator.
+```
+/mv create skyworld2 normal -g CleanroomGenerator
+Starting creation of world 'skyworld2'...
+Complete!
+```
+
+---
 
 ##[Banana Image To Map](http://forums.bukkit.org/threads/22623/)
 __Description__: Turn any image into a world! (With custom generator features like stone mushrooms and random torches!)
@@ -14,6 +36,8 @@ __Github Wiki__: Someone should bug [codename-B](https://github.com/codename-B) 
 __Source__: [https://github.com/codename-B/BananaImageToMap](https://github.com/codename-B/BananaImageToMap)
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/22623/
+
+---
 
 ##[BananaGen](http://forums.bukkit.org/threads/30579/)
 
@@ -27,6 +51,8 @@ __Source__: https://github.com/BananaCode/BananaGen
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/30579/
 
+---
+
 ##[BananaSpace](http://forums.bukkit.org/threads/32546/)
 
 __Description__: Space worlds.
@@ -39,6 +65,8 @@ __Source__: https://github.com/iffa/BananaSpace
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/32546/
 
+---
+
 ##BukkitFullOfMoon
 __Description__: Generates a moon made of sponge with cool little US flags.
 
@@ -47,6 +75,8 @@ __Author__: [Dinnerbone](https://github.com/Dinnerbone)
 __Source__: [https://github.com/Dinnerbone/BukkitFullOfMoon](https://github.com/Dinnerbone/BukkitFullOfMoon)
 
 __bukkit.org Thread__: N/A
+
+---
 
 ##[Cleanroom Generator](http://forums.bukkit.org/threads/24791/)
 __Description__: Generates a nice flat landscape for building anything you could want!
@@ -59,6 +89,8 @@ __Source__: https://github.com/nvx/CleanroomGenerator
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/24791/
 
+---
+
 ##[Null Terrain](http://forums.bukkit.org/threads/27362/)
 __Description__: Generates an empty landscape! Look mum, no terrain! Useful for space areas and voids.
 
@@ -69,6 +101,8 @@ __Github Wiki__: What wiki? **whistles innocently**
 __Source__: https://github.com/Elizacat/NullTerrain
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/27362/
+
+---
 
 ##[PermaWorldGenerator](http://dev.bukkit.org/server-mods/permaworldgenerator/)
 
@@ -82,6 +116,8 @@ __Source__: https://github.com/DjDCH/PermaWorldGenerator
 
 __Bukkit Dev__: http://dev.bukkit.org/server-mods/permaworldgenerator/
 
+---
+
 ##[Phoenix Terrain Mod](http://forums.bukkit.org/threads/28520/)
 
 __Description__: Phoenix Terrain Mod is a mod based off of Bucyruss's BiomeTerrainMod. It basically allows you to customize Minecraft's terrain generation to control ore spawns, terrain types, biome size, basically everything.
@@ -93,6 +129,8 @@ __Github Wiki__: Someone should bug [Wicth](https://github.com/Wickth) to create
 __Source__: https://github.com/Wickth/PTMBukkit/
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/28520/
+
+---
 
 ##[OneHundredGenerator](http://dev.bukkit.org/server-mods/onehundredgenerator/)
 
