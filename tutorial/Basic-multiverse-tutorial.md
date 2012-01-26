@@ -1,4 +1,4 @@
-#<a name="top" href="#wiki-top">•</a>Tutorial
+#Basic Tutorial
 Multiverse-Core is relatively easy to use, although the command set may seem daunting. Here is a short outline of how to use Multiverse-Core to create and manage your worlds with **ease**!
 
 ---
