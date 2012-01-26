@@ -1,13 +1,19 @@
-#Introduction
+#<a name="top" href="#wiki-top">•</a>Tutorial
 Multiverse-Core is relatively easy to use, although the command set may seem daunting. Here is a short outline of how to use Multiverse-Core to create and manage your worlds with **ease**!
 
-##Introduction
+---
+
+##<a name="intro" href="#wiki-intro">•</a>Introduction
 World creation is provided by **Multiverse-Core**. It can control mob spawning, environment type, enable custom terrain generators, and __much more!__ Despite being able to do all this, do note that **Multiverse-Core does not create worlds itself**, it simply makes calls to the Bukkit to create the worlds. If other plugins exist that create worlds, then you may have messy conflicts. Inception is a well-known example and many horror stories have been told when conflicts do happen (seemingly working fine with Multiverse-Core for some but not others). Another caveat is that Bukkit still has control over the world; MultiVerse just does its best to control behavior, but ultimately, __other plugins or quirks with Bukkit may possibly override desired behavior. The developers and testers have done a great job of including the tools with Multiverse-Core to help you quickly and easily resolve these issues!
 
-##Configuring Bukkit
+---
+
+##<a name="configure" href="#wiki-configure">•</a>Configuring Bukkit
 You must have `spawn-monsters=true` set in your server.properties to ensure Multiverse-Core has complete control over monster spawning. This is due to a quirk (arguably bug) in Bukkit. You may still disable monsters in your worlds using MultiVerse even with this setting turned on, so it won't affect anything. Note you do **not** need `spawn-animals=true` or `false`, it makes no difference. You will receive __SEVERE__ messages in your console if you do NOT set `spawn-monsters=true`
 
-## Importing Your existing worlds
+---
+
+##<a name="import" href="#wiki-import">•</a>Importing Your existing worlds
 Presuming you have op on your server, when you log in the _first time_ after installing Multiverse-Core, you will see the following notification:
 
 ![New server](images/tutorial/newserver.png)
@@ -28,7 +34,9 @@ You should then see the following result:
 
 Sweet! Now just repeat the process for all of your worlds! Don't like the folder name you have? __Don't rename the folder__ simply set a [Multiverse World Alias](World-properties#wiki-alias) instead!
 
-##Creating your first world
+---
+
+##<a name="create" href="#wiki-create">•</a>Creating your first world
 So, you've imported your `world` and `world_nether`, but you want a `creative` world now! World creation is a relatively simple process. The magic invocation is as follows:
 
     /mv create {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]
@@ -40,11 +48,13 @@ For our example, let's simply do
     
 This will take a bit longer than the import did and you can see progress in your server console.
 
-This creates a world named creative with a `NORMAL` (overworld) type environment. If you are particularly clever, you could set the seed here or change the environment to `NETHER` or `SKYLANDS`, or if you're really clever, you can figure out how to set the [generator](Link to world generators here!) to create all sorts of cool terrain (e.g., `-g BukkitFullOfMoon`). Let's not concern ourselves with that just yet.
+This creates a world named creative with a `NORMAL` (overworld) type environment. If you are particularly clever, you could set the seed here or change the environment to `NETHER` or `SKYLANDS`, or if you're really clever, you can figure out how to set the [generator](Custom-Generator-Plugins#wiki-howto) to create all sorts of cool terrain (e.g., `-g BukkitFullOfMoon`). Let's not concern ourselves with that just yet.
 
 With that invocation, your world should now be created. Horray!
 
-##Teleporting to your new world
+---
+
+##<a name="teleport" href="#wiki-teleport">•</a>Teleporting to your new world
 Well now you have your world, fantastic! But... you need to get to it now, don't you? Well, that's simple too, just do:
 
     /mv tp testworld
@@ -53,35 +63,45 @@ And tada, you should now be in your new world! If you want to bring along a mate
 
     /mv tp YOURMATE testworld
 
-##Setting the new world's spawn
+---
+
+##<a name="setspawn" href="#wiki-setspawn">•</a>Setting the new world's spawn
 Well let's say your new world's 0, 0 isn't exactly the most... ideal of places. You'd rather players not be dumped there when they teleport to or spawn in it! Simply walk/climb/mine to where you want your new spawn to be, and then type:
 
     /mv set spawn
 
 It's like magic!
 
-##Getting back to spawn
+---
+
+##<a name="spawn" href="#wiki-spawn">•</a>Getting back to spawn
 Oh no! You got lost in your world! You need to go back to spawn! Well that's pretty simple:
 
     /mv spawn
 
 Tada! Welcome home!
 
-##Modifying some parameters
+---
+
+##<a name="params" href="#wiki-params">•</a>Modifying some parameters
 Ok, so you're sick of creepers blowing your stuff up, and you want to turn off the hostiles? No problem!
 
     /mv modify set monsters false
 
 You can change a load of other settings very easily (such as turn off animal spawning and PvP).
 
-##Purging monsters and other fun things
+---
+
+##<a name="purge" href="#wiki-purge">•</a>Purging monsters and other fun things
 So you're sick of a bunch of animals getting in the way of your building. Perhaps some jackass op spawned a bunch of cows where you were building. No matter! Just clean them up with:
 
     /mv purge testworld animals
 
 You can also use `ALL` instead of testworld to do it to all worlds. Instead of animals, you can specify a comma-separated list of mobs to purge, monsters, or "all" for all mobs. Beautiful.
 
-##Removing the world
+---
+
+##<a name="remove" href="#wiki-remove">•</a>Removing the world
 You're so sick of this world! You quit! It's enough! Well, then you can nuke the world! To nuke it, just do:
 
     /mv delete testworld
@@ -94,7 +114,9 @@ _Remember:_ Once you __confirm__ your world will be completely destroyed. Gone. 
 
     /mv confirm
 
-## Conclusion
+---
+
+##<a name="end" href="#wiki-end">•</a>Conclusion
 
 Well that's about it. Once you get curious about more advanced usage, checkout both the `/mv` command ingame and the [[Command Reference]].
 
