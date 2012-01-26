@@ -9,7 +9,8 @@ You must have `spawn-monsters=true` set in your server.properties to ensure Mult
 
 ## Importing Your existing worlds
 Presuming you have op on your server, when you log in the _first time_ after installing Multiverse-Core, you will see the following notification:
-[[images/tutorial/newserver.png]]
+
+![New server](images/tutorial/newserver.png)
 
 This tells you that even though you may have a bunch of world folders already created, you'll have to tell Multiverse-Core about them. The reason for this is that we don't know if your main world is a normal world or a floating skyland! Doing this is very simple in Multiverse-Core. Type:
 
@@ -19,13 +20,13 @@ Now, you'll have to replace WORLD with your __folder name__ and ENV with the __e
 
 So, most servers will have a world named `world`. I do for this example. Here is what I typed:
 
-[[images/tutorial/importworld.png]]
+![Importing a world](images/tutorial/importworld.png)
 
 You should then see the following result:
 
-[[images/tutorial/importcomplete.png]]
+![Import Complete!](images/tutorial/importcomplete.png)
 
-Sweet! Now just repeat the process for all of your worlds! Don't like the folder name you have? __Don't rename the folder__ simply set a [[Multiverse World Alias]] instead!
+Sweet! Now just repeat the process for all of your worlds! Don't like the folder name you have? __Don't rename the folder__ simply set a [Multiverse World Alias](World-properties#wiki-alias) instead!
 
 ##Creating your first world
 So, you've imported your `world` and `world_nether`, but you want a `creative` world now! World creation is a relatively simple process. The magic invocation is as follows:
@@ -85,7 +86,7 @@ You're so sick of this world! You quit! It's enough! Well, then you can nuke the
 
     /mv delete testworld
     
-[[images/tutorial/dangercommand.png]]
+![Danger Will Robinson!](images/tutorial/dangercommand.png)
 
 You will then have 10 seconds to type: 
 
