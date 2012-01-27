@@ -8,11 +8,6 @@ World creation is provided by **Multiverse-Core**. It can control mob spawning, 
 
 ---
 
-##<a name="configure" href="#wiki-configure">•</a>Configuring Bukkit
-You must have `spawn-monsters=true` set in your server.properties to ensure Multiverse-Core has complete control over monster spawning. This is due to a quirk (arguably bug) in Bukkit. You may still disable monsters in your worlds using MultiVerse even with this setting turned on, so it won't affect anything. Note you do **not** need `spawn-animals=true` or `false`, it makes no difference. You will receive __SEVERE__ messages in your console if you do NOT set `spawn-monsters=true`
-
----
-
 ##<a name="import" href="#wiki-import">•</a>Importing Your existing worlds
 Presuming you have op on your server, when you log in the _first time_ after installing Multiverse-Core, you will see the following notification:
 
