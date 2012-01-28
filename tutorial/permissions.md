@@ -1,3 +1,9 @@
+<table width="100%"><tr><td><h2><center>
+[[Installation]|install] -> [[Basics]] -> Permissions -> [[Others?]]
+</center></h2></td></tr></table>
+
+---
+
 _NOTE: Are you looking for [[the List of all MV Permissions|Big List O Permissions]]?_
 ## <a name="superperms" href="#wiki-superperms">•</a>Multiverse Permissions Plugin Support
 Multiverse supports any plugin that adheres to the SuperPerms Bukkit Permissions API. As of now (1/19/2012) these are: PermissionsBukkit, bPerms, PEX and GroupManager.
@@ -113,3 +119,7 @@ A lot of people seem to have trouble understanding how the access permissions wo
 11:27:00 [INFO] Player fernferret now has multiverse.teleport.self.ca = true.
 11:27:15 [INFO] [world]<fernferret> weeeeeeeeeeeee (shot out of cannon)
 ```
+
+<table width="100%"><tr><td><h2><center>
+[[Installation]|install] -> [[Basics]] -> Permissions -> [[Others?]]
+</center></h2></td></tr></table>
