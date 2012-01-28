@@ -1,5 +1,5 @@
 <table width="100%"><tr><td><h2><center>
-[[Installation|install] -> [[Basics]] -> Permissions -> [[Others?]]
+[[Installation|install]] -> [[Basics]] -> Permissions -> [[Others?]]
 </center></h2></td></tr></table>
 
 ---
@@ -121,5 +121,5 @@ A lot of people seem to have trouble understanding how the access permissions wo
 ```
 
 <table width="100%"><tr><td><h2><center>
-[[Installation|install] -> [[Basics]] -> Permissions -> [[Others?]]
+[[Installation|install]] -> [[Basics]] -> Permissions -> [[Others?]]
 </center></h2></td></tr></table>
