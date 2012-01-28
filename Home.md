@@ -3,6 +3,13 @@
 <center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
 # <center><span style="font-size:30px;font-weight:bold">Core | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki) | [Inventories(β)](https://github.com/Multiverse/Multiverse-Inventories/wiki)</font></center>
 <center><span style="font-weight:bold;">Do you have a question? See if it's answered in the [[FAQ]]!</span></center>
+
+---
+
+## <center>Start Here >> [[Tutorial|install]] << Start Here</center>
+
+---
+
 ## Basics
 
  * [[Install Multiverse-Core|install]] from scratch or [[how to Upgrade]] from Multiverse 1.7.2 (or any 1.X version)!
