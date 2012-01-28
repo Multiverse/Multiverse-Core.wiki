@@ -16,6 +16,8 @@ If you give a user `multiverse.access.*` they can go to all worlds.
 ## <a name="permbukkit" href="#wiki-permbukkit">•</a>About PermissionsBukkit
 [PermissionsBukkit](http://forums.bukkit.org/threads/26785) is the Official Bukkit plugin to manage permissions using the new [Permissions API](http://forums.bukkit.org/threads/25080/). Other permission plugins will probably begin incorporating the API to manage your servers permissions, but for now the official plugin([PermissionsBukkit](http://forums.bukkit.org/threads/26785)) is what we have. Luckily, there is a bridge included with [PermissionsBukkit](http://forums.bukkit.org/threads/26785) to satisfy plugins still requesting Permissions 2.7/3.1 and will bridge those requests through and handle them. The bridge is **not** required to use permissions with Multiverse 2.
 
+---
+
 ## <a name="config" href="#wiki-config">•</a>PermissionsBukkit config.yml
 ### NOTE: This is the config.yml that resides within the PermissionsBukkit folder!
 Setting up the permissions in the config is pretty straight forward. You may find it similar to pre-1000 permission plugins. Here is an example config file which includes some permissions for Multiverse 2:
