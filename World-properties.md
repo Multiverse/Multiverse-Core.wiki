@@ -443,7 +443,7 @@ __Example:__
 `adjustspawn: true`
 
 __In Game Usage:__
-`mvm set adjustspawn true`
+`mvm set adjustspawn true`  
 `mvm set adjustspawn false`
 
 [Back to Top](#wiki-top)
@@ -460,7 +460,7 @@ __Example:__
 **This value is not present in the `config.yml`**
 
 __In Game Usage:__
-`mvm set autoheal true`
+`mvm set time true`  
 `mvm set autoheal false`
 
 [Back to Top](#wiki-top)
