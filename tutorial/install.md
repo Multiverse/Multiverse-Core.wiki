@@ -12,7 +12,7 @@ There are a few things to verify before installing Multiverse.
 
 ---
 
-###Required
+###<a name="required" href="#wiki-required">•</a>Required
 Depending on what build of CraftBukkit you're running, you'll need the matching version of Multiverse. See the table below for  details:
 
 <center><table>
@@ -34,7 +34,7 @@ Look closely at the first line, near the end you can see `Implementing API versi
 
 ---
 
-###Optional:
+###<a name="optional" href="#wiki-optional">•</a>Optional:
 We highly recommend a permissions plugin. All testing occurs with [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/), however you can use any plugin that implements the SuperPerms API. Here are a few others:
 
  - [bPerms](http://dev.bukkit.org/server-mods/bpermissions/)
