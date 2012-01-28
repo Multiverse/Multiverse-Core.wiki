@@ -1,3 +1,4 @@
+#Permissions
 <table width="100%"><tr><td><h2><center>
 [[Installation|install]] -> [[Basics]] -> Permissions -> [[Others?]]
 </center></h2></td></tr></table>
