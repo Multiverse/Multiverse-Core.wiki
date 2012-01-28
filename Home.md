@@ -6,7 +6,7 @@
 ## Basics
 
  * [[Install Multiverse-Core|install]] from scratch or [[how to Upgrade]] from Multiverse 1.7.2 (or any 1.X version)!
- * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial]].
+ * If you've never used Multiverse before you should check out the [[Basic Multiverse Tutorial|basics]].
  * Read a list of [[frequently asked questions|FAQ]]
  * Read how to use [[MV2 with Permissions|Permissions]]
  * __Want to help? [[Read about pull requests and documentation|How can I help]]!__
