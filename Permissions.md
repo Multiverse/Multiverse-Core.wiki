@@ -69,7 +69,7 @@ OP's by default have all the Multiverse permissions set to true. So the easiest 
 ## <a name="sample" href="#wiki-sample">•</a>Sample Access Permissions Transcript
 A lot of people seem to have trouble understanding how the access permissions work. This is an actual transcript of me (@FernFerret) playing on a test server, and typing exactly what happened. Whenever you see a `>` that means that I typed a command in the console.
 
-```
+```none
 11:18:38 [INFO] [world2]<fernferret> I do not have multiverse.core.list.worlds, I can't see any worlds
 >perm player setperm fernferret multiverse.core.list.worlds true
 11:18:59 [INFO] Player fernferret now has multiverse.core.list.worlds = true.
