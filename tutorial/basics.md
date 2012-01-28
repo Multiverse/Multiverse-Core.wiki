@@ -1,4 +1,10 @@
 #Basic Tutorial
+<table width="100%"><tr><td><h2><center>
+Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
+</center></h2></td></tr></table>
+
+---
+
 Multiverse-Core is relatively easy to use, although the [command set](Command-Reference) may seem daunting. Here is a short outline of how to use Multiverse-Core to create and manage your worlds with **ease**!
 
 ---
@@ -116,3 +122,7 @@ _Remember:_ Once you __confirm__ your world will be completely destroyed. Gone. 
 Well that's about it. Once you get curious about more advanced usage, checkout both the `/mv` command ingame and the [[Command Reference]].
 
 For clarity, we have used the most verbose command names in this tutorial. To check out help for a specific command simply type: `/COMMAND ?` and the in-game help will be shown. It should also be noted that around 90% of the Multiverse commands __CAN__ be used from the console. Only commands that do not make sense are not supported (for example, `/mv set spawn`)
+
+<table width="100%"><tr><td><h2><center>
+Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
+</center></h2></td></tr></table>
