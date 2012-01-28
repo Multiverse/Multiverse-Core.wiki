@@ -15,12 +15,12 @@ There are a few things to verify before installing Multiverse.
 ###Required
 Depending on what build of CraftBukkit you're running, you'll need the matching version of Multiverse. See the table below for  details:
 
-<table>
+<center><table>
 <tr><th>CraftBukkit Version</th><th>Multiverse Version</th></tr>
 <tr><td>1.8.1-1337</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/20-2-1-b326/">2.1</a></td></tr>
 <tr><td>1.0.1-R1</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/21-2-2-ab/">2.2</a></td></tr>
 <tr><td>1.1-R1</td><td><a href="http://ci.onarandombox.com/job/Multiverse-Core/">2.3-DEV</a></td></tr>
-</table>
+</table></center>
 
 To find out your version, go to your console (or in game) and type `version` (or `/version` if in-game). You will see something similar to this:
 
