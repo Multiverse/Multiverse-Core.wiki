@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 Welcome. We're glad you're here at our humble little wiki. This is a _very_ brief installation guide as there isn't much to do!
 
