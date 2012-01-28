@@ -1,17 +1,35 @@
-# Introduction
+#Introduction
 
 Welcome. We're glad you're here at our humble little wiki. This is a _very_ brief installation guide as there isn't much to do!
 
-## Prerequisites 
-### Required:
+##<a name="prereqs" href="#wiki-prereqs">•</a>Prerequisites
+There are a few things to verify before installing multiverse.
+
+---
+
+###Required
+---
+
+Depending on what build of CraftBukkit you're running, you'll need the matching version of Multiverse. See the table below for  details:
+
+<table>
+<tr><th>CraftBukkit Version</th><th>Multiverse Version</th></tr>
+<tr><td>1.8.1-1337</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/20-2-1-b326/">2.1</a></td></tr>
+<tr><td>1.0.1-R1</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/21-2-2-ab/">2.2</a></td></tr>
+<tr><td>1.1-R1</td><td><a href="http://ci.onarandombox.com/job/Multiverse-Core/">2.3-DEV</a></td></tr>
+</table>
+
 Multiverse 2.3 requires that you have __at least CraftBukkit 1.1-R1__ installed. To find out your version, go to your console (or in game) and type `version` (or `/version` if in-game). You will see something similar to this:
 
-    08:37:23 [INFO] This server is running Craftbukkit version git-Bukkit-0.0.0-985-g2cc4221-b1064jnks (MC: 1.7.3)
-    08:37:23 [INFO] This server is also sporting some funky dev build of Bukkit!
+```none
+...
+XX:XX:XX [INFO] This server is running Craftbukkit version git-Bukkit-1.1-R1-b1818jnks (MC: 1.1) (Implementing API version 1.1-R1)
+...
+```
 
 Look closely at the first line, near the end you can see __`b1064jnks`__ which can easily be translated to __1064__. There you have it, that's your CraftBukkit version. If that number is any less than __1060__ Multiverse 2 will basically explode. If you need to upgrade, you can find the [Latest Recommended Build Here](http://ci.bukkit.org/job/dev-CraftBukkit/Recommended/artifact/target/craftbukkit-0.0.1-SNAPSHOT.jar).
 
-### Optional:
+###Optional:
 We highly recommend a permissions plugin. All testing occurs with [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/), however you can use any plugin that implements the SuperPerms API. Here are a few others:
 
  - [bPerms](http://dev.bukkit.org/server-mods/bpermissions/)
