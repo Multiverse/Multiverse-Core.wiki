@@ -35,7 +35,7 @@ We highly recommend a permissions plugin. All testing occurs with [PermissionsBu
  - [bPerms](http://dev.bukkit.org/server-mods/bpermissions/)
  - [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/)
  - [PEX](http://dev.bukkit.org/server-mods/permissionsex/)
- - [Privilages](http://dev.bukkit.org/server-mods/privileges/)
+ - [Privileges](http://dev.bukkit.org/server-mods/privileges/)
 
 This guide (on the right) will take you through setting up permissions, but if you want to go there now, [click here](permissions).
 
