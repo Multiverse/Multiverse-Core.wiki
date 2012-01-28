@@ -1,4 +1,5 @@
 ## Multiverse 2 Core Config
+Go to youtube.com/menootherminecraft for more info
 Here is the default config that ships with MV2. Note the version number at the bottom. We will (try to) update this page with newer configs when they ship.
 
 ### Make sure you're up to date
