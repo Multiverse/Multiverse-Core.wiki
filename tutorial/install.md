@@ -1,5 +1,4 @@
-#Introduction
-
+#Installation
 <table width="100%"><tr><td><h2><center>
 Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
 </center></h2></td></tr></table>
