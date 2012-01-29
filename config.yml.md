@@ -12,6 +12,8 @@ XX:XX:XX [INFO] [Multiverse-Core] [Multiverse-Core] Dumping Config Values: (vers
 
 This is the current version of your config. If it does not match the version in the example, please [grab an updated version of Multiverse-Core](http://ci.onarandombox.com/job/Multiverse-Core).
 
+---
+
 ## Multiverse 2 Core Sample Config
 ```
 # If this is set to true, we will prefix the chat with
