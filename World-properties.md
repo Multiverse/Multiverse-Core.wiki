@@ -22,6 +22,7 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [World Visibility](#wiki-hidden)
 1. [Auto-Heal](#wiki-autoheal)
 1. [Adjust Spawn](#wiki-adjustspawn)
+1. [Time](#wiki-time)
 
 ---
 
