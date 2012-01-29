@@ -2,7 +2,7 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 
 ## <a name="top" href="#wiki-top">•</a> Index
 1. [World Permissions](#wiki-perms)
-1. [Setting the Spawn World](#wiki-perms)
+1. [Setting the Spawn World](#wiki-defaultspawn)
 1. [Animals](#wiki-animals)
 1. [Monsters](#wiki-monsters)
 1. [Environment](#wiki-env)
