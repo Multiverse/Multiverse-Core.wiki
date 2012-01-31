@@ -31,7 +31,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
 1. [Environment Command](#wiki-env)
 1. [Sleep Command - **DISABLED**](#wiki-sleep)
 
----
+[↑ Back to Top ↑](#wiki-top)
 
 ## <a name="intro" href="#wiki-intro">•</a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -58,7 +58,7 @@ _NOTE: This is the most complex command in MV2 and in order to use it correctly,
 
 At first you will notice that there are 2 required params, __NAME__ and __ENV__. Then you will see the flags afterwards. If you want to use a [[seed|World-Properties#wiki-seed]] you must add `-s gargamel` to the command string. If you want a [[generator|World-Properties#wiki-generator]] the same principle applies: `-g BukkitFullOfMoon`. Full examples of this command are located at the [Create Command reference](#wiki-create)
 
----
+[Back to Top](#wiki-top)
 
 ## <a name="list" href="#wiki-list">•</a>List Command
 #### Description:
@@ -85,8 +85,6 @@ This allows you to have worlds that are completely unknown to people. Keep in mi
 Here is an example of a world listing. __NOTE:__ To get colored worlds, you will need to use the [[world alias feature|World-properties#wiki-alias]].
 
 [Back to Top](#wiki-top)
-
----
 
 ## <a name="help" href="#wiki-help">•</a>Help Command
 #### Description:
