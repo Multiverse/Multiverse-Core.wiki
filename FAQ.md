@@ -1,5 +1,5 @@
 ## <a name="what" href="#wiki-what">•</a>What is Multiverse-Core?
-Multiverse-Core is a World management plugin. What this means is you can use it to create, delete and manage your different worlds in a Bukkit Server. See the [[Basic Multiverse Tutorial]] for a very brief overview!
+Multiverse-Core is a World management plugin. What this means is you can use it to create, delete and manage your different worlds in a Bukkit Server. See the [[Basic Multiverse Tutorial|basics]] for a very brief overview!
 
 
 ## <a name="core" href="#wiki-core">•</a>Why does it have the '-Core' at the end?
