@@ -1,12 +1,10 @@
 # Welcome to the Multiverse 2 wiki!
 
 <center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
-# <center><span style="font-size:30px;font-weight:bold">Core | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki) | [Inventories(β)](https://github.com/Multiverse/Multiverse-Inventories/wiki)</font></center>
-<center><span style="font-weight:bold;">Do you have a question? See if it's answered in the [[FAQ]]!</span></center>
+## <center>Core | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki) | [Inventories(β)](https://github.com/Multiverse/Multiverse-Inventories/wiki)</center>
+<center>Do you have a question? See if it's answered in the [[FAQ]]!</center>  
 
----
-
-## <center>Start Here >> [[Tutorial|install]] << Start Here</center>
+### <center>Start Here >> [[Tutorial|install]] << Start Here</center>
 
 ## Basics
 
