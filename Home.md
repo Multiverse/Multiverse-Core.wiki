@@ -17,9 +17,6 @@
  * __Want to help? [[Read about pull requests and documentation|How can I help]]!__
  * Found a bug? [[Read this first|Submitting a Bug]]!
 
-Multiverse 2.1 needs Bukkit build 1337+ to run.
-Multiverse 2.2 needs Bukkit R1+ to run.
-
 ## Intermediate
 
  * Add some more functionality with the [[Plugins of Multiverse 2]]
