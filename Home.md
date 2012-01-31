@@ -8,8 +8,6 @@
 
 ## <center>Start Here >> [[Tutorial|install]] << Start Here</center>
 
----
-
 ## Basics
 
  * [[Install Multiverse-Core|install]] from scratch or [[how to Upgrade]] from Multiverse 1.7.2 (or any 1.X version)!
@@ -22,16 +20,12 @@
 Multiverse 2.1 needs Bukkit build 1337+ to run.
 Multiverse 2.2 needs Bukkit R1+ to run.
 
----
-
 ## Intermediate
 
  * Add some more functionality with the [[Plugins of Multiverse 2]]
  * Generate some awesome new terrain with a [[Custom Generator Plugins]]
  * Having trouble? Check out the [[Known Conflicts]] :(
  * See the default `[[config.yml]]` file.
-
----
 
 ## Advanced
  * A complete [[Command Reference]]
@@ -40,8 +34,6 @@ Multiverse 2.2 needs Bukkit R1+ to run.
  * Various [[Destinations]] you can teleport to
  * [[Charge users|Money]] money or items to enter a world
  * Developer? Just motivated? [[Build|Building]] Multiverse yourself!
-
----
 
 ## Related
  * Want to update ALL the plugins at once! If you're on a Linux/Mac server, here's a [Shell Script to update MV2](https://gist.github.com/f43a6c1eeded0bf7f795)
