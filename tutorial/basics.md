@@ -1,7 +1,7 @@
 #Basic Tutorial
-<table width="100%"><tr><td><h2><center>
+<table width="100%"><tr><td><h3><center>
 [[Installation|install]] -> Basics -> [[Permissions]] -> [[Others?]]
-</center></h2></td></tr></table>
+</center></h3></td></tr></table>
 
 ---
 
@@ -119,6 +119,6 @@ Well that's about it. Once you get curious about more advanced usage, checkout b
 
 For clarity, we have used the most verbose command names in this tutorial. To check out help for a specific command simply type: `/COMMAND ?` and the in-game help will be shown. It should also be noted that around 90% of the Multiverse commands __CAN__ be used from the console. Only commands that do not make sense are not supported (for example, `/mv set spawn`)
 
-<table width="100%"><tr><td><h2><center>
+<table width="100%"><tr><td><h3><center>
 [[Installation|install]] -> Basics -> [[Permissions]] -> [[Others?]]
-</center></h2></td></tr></table>
+</center></h3></td></tr></table>
