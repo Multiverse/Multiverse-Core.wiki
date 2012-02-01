@@ -1,16 +1,12 @@
 #Installation
-<table width="100%"><tr><td><h2><center>
+<table width="100%"><tr><td><h3><center>
 Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
-</center></h2></td></tr></table>
-
----
+</center></h3></td></tr></table>
 
 Welcome. We're glad you're here at our humble little wiki. This is a _very_ brief installation guide as there isn't much to do!
 
 ##<a name="prereqs" href="#wiki-prereqs">•</a>Prerequisites
 There are a few things to verify before installing Multiverse.
-
----
 
 ###<a name="required" href="#wiki-required">•</a>Required
 Depending on what build of CraftBukkit you're running, you'll need the matching version of Multiverse. See the table below for  details:
@@ -43,9 +39,6 @@ We highly recommend a permissions plugin. All testing occurs with [PermissionsBu
  - [Privileges](http://dev.bukkit.org/server-mods/privileges/)
 
 This guide (on the right) will take you through setting up permissions, but if you want to go there now, [click here](permissions).
-
----
-
 ## Step 1
 Grab the jar.
 Download the Multiverse-Core JAR from [The Multiverse 2 Jenkins](http://ci.onarandombox.com/job/Multiverse-Core/)
@@ -64,6 +57,6 @@ Place it in your plugins folder like so:
 
 ## Step 2
 Start your server. That's it. Seriously.
-<table width="100%"><tr><td><h2><center>
+<table width="100%"><tr><td><h3><center>
 Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
-</center></h2></td></tr></table>
+</center></h3></td></tr></table>
