@@ -15,7 +15,7 @@ This tells you that even though you may have a bunch of world folders already cr
 
     /mv import WORLD ENV
 
-Now, you'll have to replace WORLD with your __folder name__ and ENV with the __environment type__. There are 3 currently available: `normal`, `nether` and `skylands`. If you forget these you can alway use `/mv env`. It will always list all of these choices.
+Now, you'll have to replace WORLD with your __folder name__ and ENV with the __environment type__. There are 3 currently available: `normal`, `nether` and `end`. If you forget these you can alway use `/mv env`. It will always list all of these choices.
 
 So, most servers will have a world named `world`. I do for this example. Here is what I typed:
 
@@ -39,7 +39,7 @@ For our example, let's simply do
     
 This will take a bit longer than the import did and you can see progress in your server console.
 
-This creates a world named creative with a `NORMAL` (overworld) type environment. If you are particularly clever, you could set the seed here or change the environment to `NETHER` or `SKYLANDS`, or if you're really clever, you can figure out how to set the [generator](Custom-Generator-Plugins#wiki-howto) to create all sorts of cool terrain (e.g., `-g BukkitFullOfMoon`). Let's not concern ourselves with that just yet.
+This creates a world named creative with a `NORMAL` (overworld) type environment. If you are particularly clever, you could set the seed here or change the environment to `NETHER` or `END`, or if you're really clever, you can figure out how to set the [generator](Custom-Generator-Plugins#wiki-howto) to create all sorts of cool terrain (e.g., `-g BukkitFullOfMoon`). Let's not concern ourselves with that just yet.
 
 With that invocation, your world should now be created. Horray!
 
