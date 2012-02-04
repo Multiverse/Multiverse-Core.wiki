@@ -13,9 +13,9 @@ Presuming you have op on your server, when you log in the _first time_ after ins
 
 This tells you that even though you may have a bunch of world folders already created, you'll have to tell Multiverse-Core about them. The reason for this is that we don't know if your main world is a normal world or a floating skyland! Doing this is very simple in Multiverse-Core. Type:
 
-    /mv import WORLD ENV
+<center>[```/mv import WORLD ENV```](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-import)</center>
 
-Now, you'll have to replace WORLD with your __folder name__ and ENV with the __environment type__. There are 3 currently available: `normal`, `nether` and `end`. If you forget these you can alway use `/mv env`. It will always list all of these choices.
+Now, you'll have to replace WORLD with your __folder name__ and ENV with the __environment type__. There are 3 currently available: `normal`, `nether` and `end`. If you forget these you can alway use [`/mv env`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-env). It will always list all of these choices.
 
 So, most servers will have a world named `world`. I do for this example. Here is what I typed:
 
@@ -30,12 +30,12 @@ Sweet! Now just repeat the process for all of your worlds! Don't like the folder
 ##<a name="create" href="#wiki-create">•</a>Creating your first world
 So, you've imported your `world` and `world_nether`, but you want a `creative` world now! World creation is a relatively simple process. The magic invocation is as follows:
 
-    /mv create {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]
+<center>[`/mv create {NAME} {ENV} -s [SEED] -g [GENERATOR[:ID]]`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-create)</center>
 
 Don't worry about all the parameters for now, all you need to know is that any text enclosed inside __{}__ is __REQUIRED__ and anything enclosed inside __[]__ is __OPTIONAL__.
 For our example, let's simply do
 
-    /mv create creative NORMAL
+<center>[`/mv create creative NORMAL`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-create)</center>
     
 This will take a bit longer than the import did and you can see progress in your server console.
 
