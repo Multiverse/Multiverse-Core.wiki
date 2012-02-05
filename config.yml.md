@@ -36,35 +36,35 @@ multiverse-configuration:
   # for all plugins, not just Multiverse.
   teleportintercept: 'true'
 
-  # If true, this will ensure players, on first spawn, go to the spawn
-  # that you've set with Multiverse. Set to false if you use another
-  # spawn plugin.
-  firstspawnoverride: 'true'
-
   # If this is set to true, users will be notified of what permission(s)
   # they lack to perform an action in Multiverse. If this is false,
   # they are denied silently.
   displaypermerrors: 'true'
 
-  # This is our debug flag. It's value can be 0-3. Only touch this
-  # if instructed to by a wiki page or developer.
-  globaldebug: '0'
-
-  # How long to leave in between sending a message to the player.
-  # In Milliseconds - Default is '5000' which is 5 Seconds. 
-  messagecooldown: '5000'
-
-  # This just signifies the version number so we can see what version of config you have.
-  # NEVER TOUCH THIS VALUE
-  version: '2.9'
+  # If true, this will ensure players, on first spawn, go to the spawn
+  # that you've set with Multiverse. Set to false if you use another
+  # spawn plugin.
+  firstspawnoverride: 'true'
 
   # This is the world you want players to spawn in. It does *NOT*
   # have to be the world in server.properties!
   firstspawnworld: world
+
+  # How long to leave in between sending a message to the player.
+  # In Milliseconds - Default is '5000' which is 5 Seconds. 
+  messagecooldown: '5000'
 
   # How fast are people allowed to use /MVTP (NOT YET IMPLEMENTED)
   # In Milliseconds - Default is '1000' which is 1 Second.
   # If you have 'teleportintercept' set to 'true', this will limit
   # ANY plugin that uses the onTeleport method.
   teleportcooldown: '1000'
+
+  # This is our debug flag. It's value can be 0-3. Only touch this
+  # if instructed to by a wiki page or developer.
+  globaldebug: '0'
+
+  # This just signifies the version number so we can see what version of config you have.
+  # NEVER TOUCH THIS VALUE
+  version: '2.9'
 ```
