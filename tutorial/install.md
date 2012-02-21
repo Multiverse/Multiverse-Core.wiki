@@ -15,8 +15,8 @@ Depending on what build of CraftBukkit you're running, you'll need the matching 
 <tr><th>CraftBukkit Version</th><th>Multiverse Version</th></tr>
 <tr><td>1.8.1-1337</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/20-2-1-b326/">2.1</a></td></tr>
 <tr><td>1.0.1-R1</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/21-2-2-ab/">2.2</a></td></tr>
-<tr><td>1.1-R3</td><td><a href="http://ci.onarandombox.com/job/Multiverse-Core/">2.3</a></td></tr>
-<tr><td>1.1-R4</td><td><a href="http://ci.onarandombox.com/job/Multiverse-Core/">2.3</a></td></tr>
+<tr><td>1.1-R3</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/22-2-3-ab/">2.3</a></td></tr>
+<tr><td>1.1-R4</td><td><a href="http://dev.bukkit.org/server-mods/multiverse-core/files/22-2-3-ab/">2.3</a></td></tr>
 <tr><td>1.1-R5-SNAPSHOT</td><td><a href="http://ci.onarandombox.com/job/Multiverse-Core/">2.4-DEV</a></td></tr>
 </table></center>
 
