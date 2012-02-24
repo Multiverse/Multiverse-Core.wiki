@@ -143,3 +143,15 @@ __Github Wiki__: Someone should bug [DjDCH](https://github.com/DjDCH) to create 
 __Source__: https://github.com/DjDCH/OneHundredGenerator
 
 __Bukkit Dev__: http://dev.bukkit.org/server-mods/onehundredgenerator/
+
+---
+
+##[Nordic](http://forums.bukkit.org/threads/wgen-nordic-v0-1-4-add-nordic-landscapes-to-your-server-1-1-r4.33060/)
+
+__Description__: Nordic is a Worldgenerator which creates a world that will have a nordic looking
+
+__Author__: [s1mpl3x](https://github.com/s1mpl3x)
+
+__Source__: https://github.com/s1mpl3x/Nordic
+
+__bukkit.org Thread__: http://forums.bukkit.org/threads/wgen-nordic-v0-1-4-add-nordic-landscapes-to-your-server-1-1-r4.33060/
