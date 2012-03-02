@@ -110,9 +110,6 @@ You most likely have this issue if you see an error of the form:
 
 The important error here is the `NoSuchMethodError` caused by `commandhandler` - if you see this, update all your other plugins!
 
-## <a name="lag" href="#wiki-lag">•</a>There's a TON of lag when switching worlds/logging on!
-If you're using PEX or Group Manager, this is the issue. You need to grab a dev build of these plugins to solve this lag issue. Please talk to the respective authors for more info.
-
 ## <a name="adjustspawn" href="#wiki-adjustspawn">•</a>Multiverse crashes my server while adjusting my spawn! Stop it!
 The latest development builds include extra options to stop Multiverse from attempting to auto-adjust the spawn point, which is especially useful in Skylands or empty (NullTerrain) worlds. Generating a new world without spawn adjustment is a two-step process.
 
