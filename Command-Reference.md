@@ -152,7 +152,7 @@ Creates a new world and loads it.
 ### Examples:
 `/mv create my_world NORMAL`  
 `/mv create my_hell NETHER`  
-`/mv create my_cloud_world SKYLANDS`  
+`/mv create my_cloud_world -g SkyLandsPlus NORMAL`  
 `/mv create flat_world NORMAL -t FLAT`  
 `/mv create "My World with spaces in the name" NORMAL` [***](#wiki-spacesnote)    
 `/mv create "My Seed World" NORMAL -s gargamel` [***](#wiki-spacesnote)    
