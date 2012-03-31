@@ -457,7 +457,11 @@ Multiverse allows you to control whether or not users are allowed to create port
 Allow portal forming must be `NONE`, `ALL`, `NETHER` or `END`.
 
 __Example__: 
-`portalform: ALL` 
+`portalform: ALL`
+
+__In Game Usage__:
+`mvm set portalform none`
+`mv modify portalform nether` 
 
 Results are fairly self explanatory.
 
