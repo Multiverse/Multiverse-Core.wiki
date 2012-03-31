@@ -453,7 +453,12 @@ __In Game Usage:__
 ---
 ## <a name="portalform" href="#wiki-portalform">•</a>Portal Form
 Multiverse allows you to control whether or not users are allowed to create portals.
+
 Allow portal forming must be NONE, ALL, NETHER or END.
+
+__Example__: 
+'portalform: ALL' 
+
 Results are fairly self explanatory.
 
 ## <a name="time" href="#wiki-time">•</a>Time
