@@ -460,8 +460,10 @@ __Example__:
 `portalform: ALL` 
 
 Results are fairly self explanatory.
+
 [Back to Top](#wiki-top)
 
+---
 ## <a name="time" href="#wiki-time">•</a>Time
 Multiverse inclues _very basic_ support for setting world times. It does not scale time, or lock it or rewind it. It is provided mainly as an api for higher level things like server managers to set the time to something.
 
