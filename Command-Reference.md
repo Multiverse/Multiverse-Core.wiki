@@ -201,6 +201,7 @@ As of minecraft 1.1 if you want a flat world with no structures, all you have to
 `/mv create flat_world NORMAL -t FLAT`
 
 Currently, there are only `FLAT` and `NORMAL` for world types.
+
 ---
 
 #### <a name="generators" href="#wiki-generators">•</a>Generators
