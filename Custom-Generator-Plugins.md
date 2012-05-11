@@ -155,3 +155,12 @@ __Author__: [s1mpl3x](https://github.com/s1mpl3x)
 __Source__: https://github.com/s1mpl3x/Nordic
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/wgen-nordic-v0-1-4-add-nordic-landscapes-to-your-server-1-1-r4.33060/
+
+##[GlowWorld](http://dev.bukkit.org/server-mods/glowworld/)
+__Description__: Cool twisty Glowstone terrain with random chests containing random items!
+
+__Author__: [jtjj222](https://github.com/jtjj222)
+
+__Source__: [https://github.com/jtjj222/GlowWorld](https://github.com/jtjj222/GlowWorld)
+
+---
