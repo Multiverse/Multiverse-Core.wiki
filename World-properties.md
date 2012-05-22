@@ -135,7 +135,7 @@ You should read this as "Monsters __can__ spawn __except__ for creepers."
 ---
 
 ## <a name="env" href="#wiki-env">•</a>Environment
-The type of environment this world is under. Can currently be `SKYLANDS`, `NETHER`, and `NORMAL`. You __should not__ change this value in the config.
+The type of environment this world is under. Can currently be `NETHER`, `END`, and `NORMAL`. You __should not__ change this value in the config.
 
 __Type:__   
 `String`
