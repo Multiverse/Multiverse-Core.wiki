@@ -126,6 +126,7 @@ This will tell Multiverse to *never* adjust the spawn, even on world reload or s
 ## <a name="modeenforce" href="#wiki-modeenforce">•</a>Mods/OPs/Players keep having their game mode switched!
 New builds of Multiverse-Core include an extra permission to prevent automatic mode-switching. This permission takes the form:
 
+I CANT DOWNLOAD THE STABLE BUKKIT PLEASE ADD ANOTHER LINK!!!!!!
     mv.bypass.gamemode.WORLD_NAME
 
 With this new permission, server owners can pick particular users to ignore some (or all) of the game mode settings on each world when teleporting between them. For example, a player with `mv.bypass.gamemode.*` could be an admin, keeping their creative mode setting even in survival worlds. Just set the right permissions in your preferred plugin and you're good to go.
