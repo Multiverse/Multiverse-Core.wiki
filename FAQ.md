@@ -41,7 +41,7 @@ Multiverse has added a new property, `mode`, to the list of properties on a worl
 
 The world will become a creative world, and any players will be set to creative mode when they enter the world. To set it back, simply type:
 
-    /mvm set mode survival
+    /mvm set mode survival (MUST BE BOSS TO DO THIS YEW).
 
 Keep in mind that **ops can enter creative mode in a survival world** with the `/gamemode` command. Be careful to only op players that you trust!
 
