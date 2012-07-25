@@ -25,7 +25,7 @@ World destinations can be prefixed with a `w:` but it is not required. If no pre
 
 ---
 
-## <a name="exact" href="#wiki-exact">•</a>Anchor Destinations
+## <a name="anchor" href="#wiki-anchor">•</a>Anchor Destinations
 `/mvtp a:myplace`
  
 **Permissions**   
