@@ -78,6 +78,20 @@ __bukkit.org Thread__: N/A
 
 ---
 
+##[CityWorld](http://dev.bukkit.org/server-mods/cityworld/)
+
+__Description__: A world of cities.
+
+__Author__: [echurchill](https://github.com/echurchill) aka daddychurchill
+
+__Github Wiki__: [Wiki](https://github.com/echurchill/CityWorld/wiki) is very empty
+
+__Source__: https://github.com/echurchill/CityWorld
+
+__bukkit.org Thread__: http://dev.bukkit.org/server-mods/cityworld/
+
+---
+
 ##[Cleanroom Generator](http://forums.bukkit.org/threads/24791/)
 __Description__: Generates a nice flat landscape for building anything you could want!
 
