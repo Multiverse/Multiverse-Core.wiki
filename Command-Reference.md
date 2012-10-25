@@ -29,6 +29,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
   * [Remove](#wiki-modify_addremove)
   * [Clear](#wiki-modify_clear)
 1. [Environment Command](#wiki-env)
+1. [Silent Command](#wiki-silent)
 1. [Sleep Command - **DISABLED**](#wiki-sleep)
 
 [↑ Back to Top ↑](#wiki-top)
@@ -661,6 +662,24 @@ Displays the valid environments.
 `multiverse.core.list.environments`
 #### Details:
 Displays all valid environments that this Bukkit server knows about.
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="silent" href="#wiki-silent">•</a>Silent Command
+#### Description:
+Causes several of the startup messages to be hidden when silent mode is enabled.
+#### Usage:
+`/mv silent [true|false]`
+#### Examples:
+`/mv silent`
+#### Aliases:
+`/mv silent true`
+#### Permission:
+`multiverse.core.silent`
+#### Details:
+Causes several of the startup messages to be hidden when silent mode is enabled.  May also apply to other messages later.
 
 [Back to Top](#wiki-top)
 
