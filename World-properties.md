@@ -508,7 +508,7 @@ __Example:__
 `playerLimit: -1`
 
 __In Game Usage:__
-`mvm set playerlimit 10`
+`mvm set playerlimit 10`  
 `mvm set limit -1`
 
 [Back to Top](#wiki-top)
