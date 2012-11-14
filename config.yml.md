@@ -69,4 +69,16 @@ multiverse-configuration:
   # This just signifies the version number so we can see what version of config you have.
   # NEVER TOUCH THIS VALUE
   version: '2.9'
+
+  # This config option defines whether or not Multiverse should 
+  # interfere with's Bukkit's default portal search radius.
+  # Setting it to true 'true' would mean you want to simply let
+  # Bukkit decide the search radius itself.
+  defaultportalsearch: 'false'
+
+  # This config option limits the area in which Bukkit will attempt
+  # to find portals to connect to when using Vanilla style portals.
+  # This only has an effect on Vanilla portals, including the ones
+  # offered by Multiverse-NetherPortals.
+  portalsearchradius: '16'
 ```
