@@ -44,7 +44,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 **<a name="spawn" href="#wiki-spawn">•</a>Spawn Permissions**  
 `[[multiverse.core.spawn.other|Command-Reference#wiki-spawn]]`  
 `[[multiverse.core.spawn.self|Command-Reference#wiki-spawn]]`  
-`[[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]`
+`[[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]`  
 
 ---
 
@@ -66,4 +66,5 @@ People have requested this page get made. It may be outdated. See the [[Complete
 `multiverse.core.spout`  
 `multiverse.core.tp.*`  
 `multiverse.core.tp.self`  
-`multiverse.core.version`
+`multiverse.core.version`  
+`multiverse.core.silent`
