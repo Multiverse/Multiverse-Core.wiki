@@ -648,6 +648,43 @@ See also: [`/mv modify set`](#wiki-modify_set) and [/mv modify {add&#166;remove}
 
 ---
 
+## <a name="env" href="#wiki-env">•</a>Gamerule Command
+#### Description:
+Sets a Minecraft game rule for a world.
+#### Usage:
+`/mv gamerule {RULE} {VALUE} [WORLD]`
+#### Examples:
+`/mv gamerule mobGriefing false`
+`/mv gamerule doFireTick false world1`
+#### Aliases:
+`/mvgamerule`   
+`/mv rule`
+`/mvrule`
+#### Permission:
+`multiverse.core.gamerule.set`
+#### Details:
+Allows setting vanilla Minecraft game rules.
+##### Game rules you can set:
+All the game rules are case sensitive.
+* commandBlockOutput - Boolean
+  - Whether command blocks should notify admins when they perform commands.
+* doFireTick - Boolean
+  - Whether fire should spread.
+* doMobLoot - Boolean
+  - Whether mobs should drop items.
+* doMobSpawning - Boolean
+  - Whether mobs should naturally spawn.
+* doTileDrops - Boolean
+  - Whether blocks should have drops.
+* keepInventory - Boolean
+  - Whether the player should keep items in their inventory if they die.
+* mobGriefing - Boolean
+  - Whether creepers, endermen, ghasts, and withers should be able to change blocks, or zombies, skeletons, and zombie pigmen can pick up items.
+
+[Back to Top](#wiki-top)
+
+---
+
 ## <a name="env" href="#wiki-env">•</a>Environment Command
 #### Description:
 Displays the valid environments.
