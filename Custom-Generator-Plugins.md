@@ -78,7 +78,7 @@ __bukkit.org Thread__: N/A
 
 ---
 
-##[CityWorld](http://dev.bukkit.org/server-mods/cityworld/)
+##[CityWorld](http://dev.bukkit.org/bukkit-plugins/cityworld/)
 
 __Description__: A world of cities.
 
@@ -88,7 +88,7 @@ __Github Wiki__: [Wiki](https://github.com/echurchill/CityWorld/wiki) is very em
 
 __Source__: https://github.com/echurchill/CityWorld
 
-__bukkit.org Thread__: http://dev.bukkit.org/server-mods/cityworld/
+__bukkit.org Thread__: http://dev.bukkit.org/bukkit-plugins/cityworld/
 
 ---
 
@@ -118,7 +118,7 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/27362/
 
 ---
 
-##[PermaWorldGenerator](http://dev.bukkit.org/server-mods/permaworldgenerator/)
+##[PermaWorldGenerator](http://dev.bukkit.org/bukkit-plugins/permaworldgenerator/)
 
 __Description__: Permanent world generator plugin for Bukkit.
 
@@ -128,7 +128,7 @@ __Github Wiki__: Someone should bug [DjDCH](https://github.com/DjDCH) to create 
 
 __Source__: https://github.com/DjDCH/PermaWorldGenerator
 
-__Bukkit Dev__: http://dev.bukkit.org/server-mods/permaworldgenerator/
+__Bukkit Dev__: http://dev.bukkit.org/bukkit-plugins/permaworldgenerator/
 
 ---
 
@@ -146,7 +146,7 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/28520/
 
 ---
 
-##[OneHundredGenerator](http://dev.bukkit.org/server-mods/onehundredgenerator/)
+##[OneHundredGenerator](http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/)
 
 __Description__: Minecraft 1.0.0 world generator plugin for Bukkit.
 
@@ -156,7 +156,7 @@ __Github Wiki__: Someone should bug [DjDCH](https://github.com/DjDCH) to create 
 
 __Source__: https://github.com/DjDCH/OneHundredGenerator
 
-__Bukkit Dev__: http://dev.bukkit.org/server-mods/onehundredgenerator/
+__Bukkit Dev__: http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/
 
 ---
 
@@ -170,11 +170,24 @@ __Source__: https://github.com/s1mpl3x/Nordic
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/wgen-nordic-v0-1-4-add-nordic-landscapes-to-your-server-1-1-r4.33060/
 
-##[GlowWorld](http://dev.bukkit.org/server-mods/glowworld/)
+##[GlowWorld](http://dev.bukkit.org/bukkit-plugins/glowworld/)
 __Description__: Cool twisty Glowstone terrain with random chests containing random items!
 
 __Author__: [jtjj222](https://github.com/jtjj222)
 
 __Source__: [https://github.com/jtjj222/GlowWorld](https://github.com/jtjj222/GlowWorld)
+
+---
+
+##[Underdark](http://dev.bukkit.org/bukkit-plugins/underdark/)
+__Description__: Generates an ominous underground world full of tunnels, bridges, and stalactites, loosely based on D&D's underdark.
+
+__Author__: [Lucariatias](https://github.com/Lucariatias)
+
+__Github Wiki__: ...Yeah. About that.
+
+__Source__: [https://github.com/Gildorym/Underdark](https://github.com/Gildorym/Underdark)
+
+__Bukkit Dev__: [http://dev.bukkit.org/bukkit-plugins/underdark/](http://dev.bukkit.org/bukkit-plugins/underdark/)
 
 ---
