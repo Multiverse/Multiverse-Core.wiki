@@ -317,7 +317,7 @@ __Example:__
 __NOTE:__ If you see a `temprespawn` value, you can delete it. It got carried over in early versions of the migrator.
 
 __In Game Usage:__   
-`mvm set respawn MyWorld`
+`mvm set respawnWorld MyWorld`
 
 [Back to Top](#wiki-top)
 
