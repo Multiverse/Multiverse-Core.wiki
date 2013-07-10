@@ -72,13 +72,13 @@ The thing you have to remember with Cannon Destinations is that __you will never
 ---
 
 ## <a name="bed" href="#wiki-bed">•</a>Bed Destinations
-`/mvtp b:mybed`
+`/mvtp b:playername`
  
 **Permissions**   
 `multiverse.teleport.self.b`   
 `multiverse.teleport.other.b`
 
-Takes a player to the bed they will spawn at if they die. This can only take players to their own beds at this time, not others' beds.
+Takes a player to the bed that [playername] will spawn at if they die.
 
 ---
 
