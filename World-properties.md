@@ -26,6 +26,8 @@ Here are the various properties of worlds that can be set in `worlds.yml`. __Nor
 1. [Time](#wiki-time)
 1. [Player Limit](#wiki-playerlimit)
 1. [Allow Flight](#wiki-allowflight)
+1. [Auto Load](#wiki-autoload)
+1. [Bed Respawn](#wiki-bedrespawn)
 
 ---
 
@@ -542,5 +544,15 @@ __Example:__
 __In Game Usage:__
 `mvm set flight false`  
 `mvm set allowflight true`
+
+[Back to Top](#wiki-top)
+
+---
+## <a name="autoload" href="#wiki-autoload">•</a>Auto Load
+
+[Back to Top](#wiki-top)
+
+---
+## <a name="bedrespawn" href="#wiki-bedrespawn">•</a>Bed Respawn
 
 [Back to Top](#wiki-top)
