@@ -2,6 +2,7 @@ So, people are having trouble with when you do /spawn, it goes to the hub. Well,
 
 
 Heres what you do:
+
 1. Get Rid of EssentialsSpawn (You'll see later)
 2. Get [SimpleSpawn](http://dev.bukkit.org/bukkit-plugins/simplespawn/) for the new spawn
 3. Install it and run your server
