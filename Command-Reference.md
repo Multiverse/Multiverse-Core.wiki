@@ -564,7 +564,7 @@ The modify command lets you set the variables for your Multiverse worlds in game
   - Sets the mode for all players in a world. Must be `creative` or `survival`
 * diff/difficulty - String/Integer
   - Sets the difficulty of a world. You can use string or integers:
-  - Possible values are PEACEFUL - 0, EASY - 1, MEDIUM - 2, HARD - 3 
+  - Possible values are PEACEFUL - 0, EASY - 1, NORMAL - 2, HARD - 3 
 * weather - Boolean
   - Turn weather on/off.
 
