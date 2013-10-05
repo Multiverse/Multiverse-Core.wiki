@@ -12,16 +12,15 @@
 ---
 
 ## <a name="world" href="#wiki-world">•</a>World Destinations
-`/mvtp world`   
-`/mvtp world:n`   
-`/mvtp w:world`   
+`/mvtp world`
+`/mvtp w:world` 
 `/mvtp w:world:se`
  
 **Permissions**   
 `multiverse.teleport.self.w`   
 `multiverse.teleport.other.w`
 
-World destinations can be prefixed with a `w:` but it is not required. If no prefix is found for a destination, it is assumed to be a world. You can also add a direction to spawn a player in a world just like with portals.
+World destinations can be prefixed with a `w:` but it is not required unless you are including a direction. If no prefix is found for a destination, it is assumed to be a world. You can also add a direction to spawn a player in a world just like with portals.
 
 ---
 
