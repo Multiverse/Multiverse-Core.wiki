@@ -94,7 +94,7 @@ You should read this as "Animals __can__ spawn __except__ for pigs."
 **In Game Usage:**   
 `[[/mv modify set animals true|Command-Reference#wiki-modify_set]]`- Enables animal spawning in the current world.   
 `[[/mv modify set animals false|Command-Reference#wiki-modify_set]]`- Disables animal spawning in the current world.   
-`[[/mv modify add pig animal|Command-Reference#wiki-modify_set]]` - Adds the animal type `pig` to the exemption list.   
+`[[/mv modify add pig animals|Command-Reference#wiki-modify_set]]` - Adds the animal type `pig` to the exemption list.   
 `[[/mv modify remove pig animals|Command-Reference#wiki-modify_set]]` - Removes the animal type `pig` to the exemption list.   
 `[[/mv modify clear animals|Command-Reference#wiki-modify_set]]` - Clears the animal exemption list.
 
