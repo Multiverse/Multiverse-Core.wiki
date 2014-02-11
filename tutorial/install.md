@@ -5,6 +5,8 @@ Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
 
 Welcome. We're glad you're here at our humble little wiki. This is a _very_ brief installation guide as there isn't much to do!
 
+For a spanish language video tutorial [check here](http://www.youtube.com/watch?v=VJYISGaFuCw) - thanks to LastWishSpain
+
 ##<a name="prereqs" href="#wiki-prereqs">•</a>Prerequisites
 There are a few things to verify before installing Multiverse.
 
