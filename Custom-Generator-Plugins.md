@@ -132,17 +132,17 @@ __Bukkit Dev__: http://dev.bukkit.org/bukkit-plugins/permaworldgenerator/
 
 ---
 
-##[Phoenix Terrain Mod](http://forums.bukkit.org/threads/28520/)
+##[Terrain Control](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/)
 
-__Description__: Phoenix Terrain Mod is a mod based off of Bucyruss's BiomeTerrainMod. It basically allows you to customize Minecraft's terrain generation to control ore spawns, terrain types, biome size, basically everything.
+__Description__:  is a mod based off of Phoenix Terrain Mod which was based on Bucyruss's BiomeTerrainMod. It basically allows you to customize Minecraft's terrain generation to control ore spawns, terrain types, biome size, basically everything.
 
-__Author__: [Wicth](https://github.com/Wickth)
+__Author__: [Wickth](https://github.com/Wickth)
 
-__Github Wiki__: Someone should bug [Wicth](https://github.com/Wickth) to create a wiki :)
+__Github Wiki__: https://github.com/Wickth/TerrainControl/wiki
 
-__Source__: https://github.com/Wickth/PTMBukkit/
+__Source__: https://github.com/Wickth/TerrainControl/
 
-__bukkit.org Thread__: http://forums.bukkit.org/threads/28520/
+__bukkit.org Thread__: http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/
 
 ---
 
