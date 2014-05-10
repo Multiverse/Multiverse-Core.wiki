@@ -3,56 +3,56 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ## ALL Multiverse-Core Permissions
 
 **<a name="list" href="#wiki-list">•</a>Help Permissions**  
-`[[multiverse.help|Command-Reference#wiki-help]]`
+[[multiverse.help|Command-Reference#wiki-help]]
 
 **<a name="access" href="#wiki-access">•</a> Access Permissions**  
-`[[multiverse.access.NAME|Permissions#wiki-perm]]`  
-`[[multiverse.exempt.NAME|Permissions#wiki-perm]]`  
-`[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]]`
+[[multiverse.access.NAME|Permissions#wiki-perm]]  
+[[multiverse.exempt.NAME|Permissions#wiki-perm]]  
+[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]]
 
 ---
 
 **<a name="teleport" href="#wiki-teleport">•</a>Teleport Permissions**  
-`[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]]`  
-`[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]`
+[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]]  
+[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]
 
 ---
 
 **<a name="info" href="#wiki-info">•</a>Info Permissions**  
-`[[multiverse.core.confirm|Command-Reference#wiki-confirm]]`  
-`[[multiverse.core.coord|Command-Reference#wiki-coord]]`  
-`[[multiverse.core.info|Command-Reference#wiki-info]]`  
-`[[multiverse.core.list.environments|Command-Reference#wiki-env]]`  
-`[[multiverse.core.list.who|Command-Reference#wiki-who]]`  
-`[[multiverse.core.list.worlds|Command-Reference#wiki-list]]`
+[[multiverse.core.confirm|Command-Reference#wiki-confirm]]  
+[[multiverse.core.coord|Command-Reference#wiki-coord]]  
+[[multiverse.core.info|Command-Reference#wiki-info]]  
+[[multiverse.core.list.environments|Command-Reference#wiki-env]]  
+[[multiverse.core.list.who|Command-Reference#wiki-who]]  
+[[multiverse.core.list.worlds|Command-Reference#wiki-list]]
 
 ---
 
 **<a name="create" href="#wiki-create">•</a>Create Permissions**  
-`[[multiverse.core.create|Command-Reference#wiki-create]]`  
-`[[multiverse.core.import|Command-Reference#wiki-import]]`  
-`[[multiverse.core.modify|Command-Reference#wiki-modify]]`  
-`[[multiverse.core.modify.add|Command-Reference#wiki-modify]]`  
-`[[multiverse.core.modify.clear|Command-Reference#wiki-modify]]`  
-`[[multiverse.core.modify.modify|Command-Reference#wiki-modify]]`  
-`[[multiverse.core.modify.remove|Command-Reference#wiki-modify]]`  
-`[[multiverse.core.modify.set|Command-Reference#wiki-modify]]`  
-`[[multiverse.core.reload|Command-Reference#wiki-reload]]`
+[[multiverse.core.create|Command-Reference#wiki-create]]  
+[[multiverse.core.import|Command-Reference#wiki-import]]  
+[[multiverse.core.modify|Command-Reference#wiki-modify]]  
+[[multiverse.core.modify.add|Command-Reference#wiki-modify]]  
+[[multiverse.core.modify.clear|Command-Reference#wiki-modify]]  
+[[multiverse.core.modify.modify|Command-Reference#wiki-modify]]  
+[[multiverse.core.modify.remove|Command-Reference#wiki-modify]]  
+[[multiverse.core.modify.set|Command-Reference#wiki-modify]]  
+[[multiverse.core.reload|Command-Reference#wiki-reload]]
 
 ---
 
 **<a name="spawn" href="#wiki-spawn">•</a>Spawn Permissions**  
-`[[multiverse.core.spawn.other|Command-Reference#wiki-spawn]]`  
-`[[multiverse.core.spawn.self|Command-Reference#wiki-spawn]]`  
-`[[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]`  
+[[multiverse.core.spawn.other|Command-Reference#wiki-spawn]]  
+[[multiverse.core.spawn.self|Command-Reference#wiki-spawn]]  
+[[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]  
 
 ---
 
 **<a name="delete" href="#wiki-delete">•</a>Delete Permissions**  
-`[[multiverse.core.delete|Command-Reference#wiki-delete]]`  
-`[[multiverse.core.purge|Command-Reference#wiki-purge]]`  
-`[[multiverse.core.remove|Command-Reference#wiki-remove]]`  
-`[[multiverse.core.unload|Command-Reference#wiki-unload]]`
+[[multiverse.core.delete|Command-Reference#wiki-delete]]  
+[[multiverse.core.purge|Command-Reference#wiki-purge]]  
+[[multiverse.core.remove|Command-Reference#wiki-remove]]  
+[[multiverse.core.unload|Command-Reference#wiki-unload]]
 
 ---
 
