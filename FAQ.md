@@ -133,4 +133,4 @@ With this new permission, server owners can pick particular users to ignore some
 ## <a name="plugindisable" href="#wiki-plugindisable">•</a>Can you make plugins disable-able/configurable per world?
 Unless something has changed with Bukkit, this still isn't possible.
 
-Plugins are still [scoped](http://en.wikipedia.org/wiki/Scope_(computer_science\)) at the Server level, meaning **once it's loaded it's active for all worlds**. Each plugin is responsible for supporting multi-world functions, but there are some permissions plugins that support multiworld command disabling.
+Plugins are still [scoped](http://en.wikipedia.org/wiki/Scope_(computer_science)) at the Server level, meaning **once it's loaded it's active for all worlds**. Each plugin is responsible for supporting multi-world functions, but there are some permissions plugins that support multiworld command disabling.
