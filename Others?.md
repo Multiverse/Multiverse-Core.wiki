@@ -1,1 +1,0 @@
-Whats the permission for /mv spawn?
