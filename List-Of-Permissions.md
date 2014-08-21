@@ -1,4 +1,5 @@
-People have requested this page get made. It may be outdated. See the [[Complete Command Reference|Command Reference]] for up-to-date permissions for commands.
+This Page may be outdated. 
+See the [[Complete Command Reference|Command Reference]] for up-to-date permissions for commands.
 
 ## ALL Multiverse-Core Permissions
 
