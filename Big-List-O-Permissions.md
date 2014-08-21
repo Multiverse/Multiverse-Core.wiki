@@ -8,13 +8,13 @@ People have requested this page get made. It may be outdated. See the [[Complete
 **<a name="access" href="#wiki-access">•</a> Access Permissions**  
 [[multiverse.access.NAME|Permissions#wiki-perm]] - Allows Users to Use the specified Portal  
 [[multiverse.exempt.NAME|Permissions#wiki-perm]] - Allows Users to be Exempted from Paying for the Portal  
-[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - null
+[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - Unknown
 
 ---
 
 **<a name="teleport" href="#wiki-teleport">•</a>Teleport Permissions**  
-[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]]  
-[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]
+[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]] - Allows Users To Teleport Themselves To another World 
+[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]- Allows Users To Teleport Themselves and Others To another World 
 
 ---
 
