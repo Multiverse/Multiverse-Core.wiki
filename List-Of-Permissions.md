@@ -32,12 +32,12 @@ See the [[Complete Command Reference|Command Reference]] for up-to-date permissi
 **<a name="create" href="#wiki-create">•</a>Create Permissions**  
 [[multiverse.core.create|Command-Reference#wiki-create]] - Allows Users To Create Worlds
 [[multiverse.core.import|Command-Reference#wiki-import]] - Allows Users To Import Worlds
-[[multiverse.core.modify|Command-Reference#wiki-modify]] - Allows Users To Modify Worlds
-[[multiverse.core.modify.add|Command-Reference#wiki-modify]] - Allows Users To Use the ADD portion of the Modify
-[[multiverse.core.modify.clear|Command-Reference#wiki-modify]] - Allows Users To Use the clear portion of the Modify
-[[multiverse.core.modify.modify|Command-Reference#wiki-modify]] - Unknown
-[[multiverse.core.modify.remove|Command-Reference#wiki-modify]] - Unknown
-[[multiverse.core.modify.set|Command-Reference#wiki-modify]] - Allows Users To Use the SET portion of the Modify
+[[multiverse.core.modify|Command-Reference#wiki-modify]] - Allows Users To Modify Worlds 
+[[multiverse.core.modify.add|Command-Reference#wiki-modify]] - Allows Users To Use the ADD portion of the Modify 
+[[multiverse.core.modify.clear|Command-Reference#wiki-modify]] - Allows Users To Use the clear portion of the Modify 
+[[multiverse.core.modify.modify|Command-Reference#wiki-modify]] - Unknown 
+[[multiverse.core.modify.remove|Command-Reference#wiki-modify]] - Unknown 
+[[multiverse.core.modify.set|Command-Reference#wiki-modify]] - Allows Users To Use the SET portion of the Modify 
 [[multiverse.core.reload|Command-Reference#wiki-reload]] - Allows Users To Reload the config files
 
 ---
