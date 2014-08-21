@@ -1,70 +1,25 @@
 People have requested this page get made. It may be outdated. See the [[Complete Command Reference|Command Reference]] for up-to-date permissions for commands.
 
-## ALL Multiverse-Core Permissions
-
-**<a name="list" href="#wiki-list">•</a>Help Permissions**  
-[[multiverse.help|Command-Reference#wiki-help]]  - Allow Users To Use /mv help
-
-**<a name="access" href="#wiki-access">•</a> Access Permissions**  
-[[multiverse.access.NAME|Permissions#wiki-perm]] - Allows Users to Use the specified Portal  
-[[multiverse.exempt.NAME|Permissions#wiki-perm]] - Allows Users to be Exempted from Paying for the Portal  
-[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - Unknown
-
----
-
-**<a name="teleport" href="#wiki-teleport">•</a>Teleport Permissions**  
-[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]] - Allows Users To Teleport Themselves To another World 
-[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]- Allows Users To Teleport Themselves and Others To another World 
-
----
-
-**<a name="info" href="#wiki-info">•</a>Info Permissions**  
-[[multiverse.core.confirm|Command-Reference#wiki-confirm]]  
-[[multiverse.core.coord|Command-Reference#wiki-coord]]  
-[[multiverse.core.info|Command-Reference#wiki-info]]  
-[[multiverse.core.list.environments|Command-Reference#wiki-env]]  
-[[multiverse.core.list.who|Command-Reference#wiki-who]]  
-[[multiverse.core.list.worlds|Command-Reference#wiki-list]]
-
----
-
-**<a name="create" href="#wiki-create">•</a>Create Permissions**  
-[[multiverse.core.create|Command-Reference#wiki-create]]  
-[[multiverse.core.import|Command-Reference#wiki-import]]  
-[[multiverse.core.modify|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.add|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.clear|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.modify|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.remove|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.set|Command-Reference#wiki-modify]]  
-[[multiverse.core.reload|Command-Reference#wiki-reload]]
-
----
-
-**<a name="spawn" href="#wiki-spawn">•</a>Spawn Permissions**  
-[[multiverse.core.spawn.other|Command-Reference#wiki-spawn]]  
-[[multiverse.core.spawn.self|Command-Reference#wiki-spawn]]  
-[[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]  
-
----
-
-**<a name="delete" href="#wiki-delete">•</a>Delete Permissions**  
-[[multiverse.core.delete|Command-Reference#wiki-delete]]  
-[[multiverse.core.purge|Command-Reference#wiki-purge]]  
-[[multiverse.core.remove|Command-Reference#wiki-remove]]  
-[[multiverse.core.unload|Command-Reference#wiki-unload]]
-
----
-
-**<a name="other" href="#wiki-other">•</a>Other Permissions**  
-`multiverse.core.anchor`  
-`multiverse.core.config`  
-`multiverse.core.debug`  
-`multiverse.core.generator`  
-`multiverse.core.load`  
-`multiverse.core.sleep`  
-`multiverse.core.spout`  
-`multiverse.core.tp.*`  
-`multiverse.core.tp.self`  
-`multiverse.core.version`  
-`multiverse.core.silent`
+## ALL Multiverse-Core Permissions:
+`[[multiverse.help|Command-Reference#wiki-help]]`   
+`[[multiverse.core.list.worlds|Command-Reference#wiki-list]]`   
+`[[multiverse.core.info|Command-Reference#wiki-info]]`   
+`[[multiverse.core.create|Command-Reference#wiki-create]]`   
+`[[multiverse.core.import|Command-Reference#wiki-import]]`   
+`[[multiverse.core.reload|Command-Reference#wiki-reload]]`   
+`[[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]`   
+`[[multiverse.core.coord|Command-Reference#wiki-coord]]`   
+`[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]]`   
+`[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]`   
+`[[multiverse.core.list.who|Command-Reference#wiki-teleport]]`   
+`[[multiverse.core.spawn.self|Command-Reference#wiki-spawn]]`   
+`[[multiverse.core.spawn.other|Command-Reference#wiki-spawn]]`   
+`[[multiverse.core.unload|Command-Reference#wiki-unload]]`   
+`[[multiverse.core.remove|Command-Reference#wiki-remove]]`   
+`[[multiverse.core.delete|Command-Reference#wiki-delete]]`   
+`[[multiverse.core.confirm|Command-Reference#wiki-confirm]]`   
+`[[multiverse.core.purge|Command-Reference#wiki-purge]]`   
+`[[multiverse.core.modify|Command-Reference#wiki-modify]]`   
+`[[multiverse.core.list.environments|Command-Reference#wiki-env]]`   
+`[[multiverse.access.NAME|Permissions#wiki-perm]]`   
+`[[multiverse.exempt.NAME|Permissions#wiki-perm]]`   
