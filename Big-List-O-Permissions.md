@@ -3,12 +3,12 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ## ALL Multiverse-Core Permissions
 
 **<a name="list" href="#wiki-list">•</a>Help Permissions**  
-[[multiverse.help|Command-Reference#wiki-help]]
+[[multiverse.help|Command-Reference#wiki-help]]  - Allow Users To Use /mv help
 
 **<a name="access" href="#wiki-access">•</a> Access Permissions**  
-[[multiverse.access.NAME|Permissions#wiki-perm]]  
-[[multiverse.exempt.NAME|Permissions#wiki-perm]]  
-[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]]
+[[multiverse.access.NAME|Permissions#wiki-perm]] - Allows Users to Use the specified Portal  
+[[multiverse.exempt.NAME|Permissions#wiki-perm]] - Allows Users to be Exempted from Paying for the Portal  
+[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - null
 
 ---
 
