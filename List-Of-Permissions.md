@@ -9,7 +9,7 @@ See the [[Complete Command Reference|Command Reference]] for up-to-date permissi
 **<a name="access" href="#wiki-access">•</a> Access Permissions**  
 [[multiverse.access.NAME|Permissions#wiki-perm]] - Allows Users to Use the specified Portal  
 [[multiverse.exempt.NAME|Permissions#wiki-perm]] - Allows Users to be Exempted from Paying for the Portal  
-[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - Unknown
+[[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - Allows Users to bypass the configured gamemode when accessing the world
 
 ---
 
