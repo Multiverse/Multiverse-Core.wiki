@@ -2,7 +2,7 @@
 
 
 ## <center>Core | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki) | [Inventories(β)](https://github.com/Multiverse/Multiverse-Inventories/wiki)</center>
-<center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
+<center>![Multiverse 2 Logo](http://i.imgur.com/YOA2Oq3.png)</center>
 ---
 <center>Do you have a question? See if it's answered in the [[FAQ]]!</center>  
 
@@ -22,7 +22,7 @@
  * Add some more functionality with the [[Plugins of Multiverse 2]]
  * Generate some awesome new terrain with a [[Custom Generator Plugins]]
  * Having trouble? Check out the [[Known Conflicts]] :(
- * See the default `[[config.yml]]` file.
+ * See the default `config.yml` file.
 
 ## Advanced
  * A complete [[Command Reference]]
