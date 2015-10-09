@@ -504,7 +504,7 @@ __Example:__
 
 __In Game Usage:__
 `mvm set time true`  
-`mvm set autoheal false`
+`mvm set time false`
 
 [Back to Top](#wiki-top)
 
