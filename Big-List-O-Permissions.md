@@ -3,18 +3,18 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ## ALL Multiverse-Core Permissions
 
 **<a name="list" href="#wiki-list">•</a>Help Permissions**  
-[[multiverse.help|Command-Reference#wiki-help]]  - Allow Users To Use /mv help
+[[multiverse.help|Command-Reference#wiki-help]]  - Allow users to use /mv help
 
 **<a name="access" href="#wiki-access">•</a> Access Permissions**  
-[[multiverse.access.NAME|Permissions#wiki-perm]] - Allows Users to Use the specified Portal  
-[[multiverse.exempt.NAME|Permissions#wiki-perm]] - Allows Users to be Exempted from Paying for the Portal  
+[[multiverse.access.NAME|Permissions#wiki-perm]] - Allows users to use the specified portal
+[[multiverse.exempt.NAME|Permissions#wiki-perm]] - Allows users to be exempted from paying for the portal  
 [[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - Unknown
 
 ---
 
 **<a name="teleport" href="#wiki-teleport">•</a>Teleport Permissions**  
-[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]] - Allows Users To Teleport Themselves To another World 
-[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]- Allows Users To Teleport Themselves and Others To another World 
+[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]] - Allows users to teleport themselves to another world 
+[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]- Allows users to teleport themselves and others to another world 
 
 ---
 
