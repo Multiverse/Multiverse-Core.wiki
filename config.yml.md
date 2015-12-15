@@ -50,7 +50,7 @@ multiverse-configuration:
 
   # This is the world you want players to spawn in. It does *NOT*
   # have to be the world in server.properties!
-  firstspawnworld: world
+  firstspawnworld: Lobby_World
 
   # How long to leave in between sending a message to the player.
   # In Milliseconds - Default is '5000' which is 5 Seconds. 
