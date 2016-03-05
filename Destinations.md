@@ -11,7 +11,7 @@
 
 ---
 
-## <a name="world" href="#wiki-world">•</a>World Destinations
+## World Destinations
 `/mvtp world`
 `/mvtp w:world` 
 `/mvtp w:world:se`
@@ -24,7 +24,7 @@ World destinations can be prefixed with a `w:` but it is not required unless you
 
 ---
 
-## <a name="anchor" href="#wiki-anchor">•</a>Anchor Destinations
+## Anchor Destinations
 `/mvtp a:myplace`
  
 **Permissions**   
@@ -35,7 +35,7 @@ Anchors should be used if you have a place you want to go frequently. Using the 
 
 ---
 
-## <a name="exact" href="#wiki-exact">•</a>Exact Destinations
+## Exact Destinations
 `/mvtp e:world:0,0,0`   
 `/mvtp e:world:0,0,0:0:0`
  
@@ -47,7 +47,7 @@ Exact destinations are useful if you know exactly where someone should spawn, bu
 
 ---
 
-## <a name="player" href="#wiki-player">•</a>Player Destinations
+## Player Destinations
 `/mvtp pl:fernferret`
 
 **Permissions**   
@@ -58,7 +58,7 @@ Player destinations are exactly what they sound like, they will always teleport 
 
 ---
 
-## <a name="cannon" href="#wiki-cannon">•</a>Cannon Destinations
+## Cannon Destinations
 `/mvtp cannon-2`   
 `/mvtp ca:world:x,y,z:pitch:yaw:speed`
  
@@ -70,7 +70,7 @@ The thing you have to remember with Cannon Destinations is that __you will never
 
 ---
 
-## <a name="bed" href="#wiki-bed">•</a>Bed Destinations
+## Bed Destinations
 `/mvtp b:playername`
  
 **Permissions**   
@@ -81,7 +81,7 @@ Takes a player to the bed that [playername] will spawn at if they die.
 
 ---
 
-## <a name="portal" href="#wiki-portal">•</a>Portal Destinations - _REQUIRES:_ [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/)
+## Portal Destinations - _REQUIRES:_ [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/)
 `/mvtp p:portal`   
 `/mvtp p:portal:n`   
 `/mvtp p:portal:sw`
@@ -97,7 +97,7 @@ When you're *standing* inside a portal (let's say `PortalB`, if you want to set 
 
 ---
 
-## <a name="openwarp" href="#wiki-openwarp">•</a>OpenWarp Destinations - _REQUIRES:_ [OpenWarp Dev Builds](https://github.com/Pneumaticraft/OpenWarp/wiki/)
+## OpenWarp Destinations - _REQUIRES:_ [OpenWarp Dev Builds](https://github.com/Pneumaticraft/OpenWarp/wiki/)
 `/mvtp ow:WarpName`
  
 **Permissions**   
