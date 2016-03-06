@@ -10,7 +10,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ##### Access Permissions
 <code>[multiverse.access.NAME](Permissions#wiki-perm)</code> - Allows users to use the specified portal  
 <code>[multiverse.exempt.NAME](Permissions#wiki-perm)</code> - Allows users to be exempted from paying for the portal  
-<code>[mv.bypass.gamemode.NAME](FAQ#wiki-modeenforce)</code> - Unknown
+<code>[mv.bypass.gamemode.NAME](FAQ#wiki-modeenforce)</code> - Allows a user to have their `gamemode` NOT be set when entering a world that forces a `gamemode`.
 
 ---
 
