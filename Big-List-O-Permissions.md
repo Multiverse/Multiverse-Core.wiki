@@ -15,46 +15,46 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ---
 
 ##### Teleport Permissions
-[[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]] - Allows users to teleport themselves to another world 
-[[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]- Allows users to teleport themselves and others to another world 
+<code>[multiverse.teleport.self.NAME](Command-Reference#wiki-teleport)</code> - Allows users to teleport themselves to another world  
+<code>[multiverse.teleport.other.NAME](Command-Reference#wiki-teleport)</code>- Allows users to teleport themselves and others to another world 
 
 ---
 
 ##### Info Permissions
-[[multiverse.core.confirm|Command-Reference#wiki-confirm]]  
-[[multiverse.core.coord|Command-Reference#wiki-coord]]  
-[[multiverse.core.info|Command-Reference#wiki-info]]  
-[[multiverse.core.list.environments|Command-Reference#wiki-env]]  
-[[multiverse.core.list.who|Command-Reference#wiki-who]]  
-[[multiverse.core.list.worlds|Command-Reference#wiki-list]]
+<code>[multiverse.core.confirm](Command-Reference#wiki-confirm)</code>  
+<code>[multiverse.core.coord](Command-Reference#wiki-coord)</code>  
+<code>[multiverse.core.info](Command-Reference#wiki-info)</code>  
+<code>[multiverse.core.list.environments](Command-Reference#wiki-env)</code>  
+<code>[multiverse.core.list.who](Command-Reference#wiki-who)</code>  
+<code>[multiverse.core.list.worlds](Command-Reference#wiki-list)</code>
 
 ---
 
 ##### Create Permissions
-[[multiverse.core.create|Command-Reference#wiki-create]]  
-[[multiverse.core.import|Command-Reference#wiki-import]]  
-[[multiverse.core.modify|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.add|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.clear|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.modify|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.remove|Command-Reference#wiki-modify]]  
-[[multiverse.core.modify.set|Command-Reference#wiki-modify]]  
-[[multiverse.core.reload|Command-Reference#wiki-reload]]
+<code>[multiverse.core.create](Command-Reference#wiki-create)</code>  
+<code>[multiverse.core.import](Command-Reference#wiki-import)</code>  
+<code>[multiverse.core.modify](Command-Reference#wiki-modify)</code>  
+<code>[multiverse.core.modify.add](Command-Reference#wiki-modify)</code>  
+<code>[multiverse.core.modify.clear](Command-Reference#wiki-modify)</code>  
+<code>[multiverse.core.modify.modify](Command-Reference#wiki-modify)</code>  
+<code>[multiverse.core.modify.remove](Command-Reference#wiki-modify)</code>  
+<code>[multiverse.core.modify.set](Command-Reference#wiki-modify)</code>  
+<code>[multiverse.core.reload](Command-Reference#wiki-reload)</code>
 
 ---
 
 ##### Spawn Permissions
-[[multiverse.core.spawn.other|Command-Reference#wiki-spawn]]  
-[[multiverse.core.spawn.self|Command-Reference#wiki-spawn]]  
-[[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]  
+<code>[multiverse.core.spawn.other](Command-Reference#wiki-spawn)</code>  
+<code>[multiverse.core.spawn.self](Command-Reference#wiki-spawn)</code>  
+<code>[multiverse.core.spawn.set](Command-Reference#wiki-setspawn)</code>  
 
 ---
 
 ##### Delete Permissions
-[[multiverse.core.delete|Command-Reference#wiki-delete]]  
-[[multiverse.core.purge|Command-Reference#wiki-purge]]  
-[[multiverse.core.remove|Command-Reference#wiki-remove]]  
-[[multiverse.core.unload|Command-Reference#wiki-unload]]
+<code>[multiverse.core.delete](Command-Reference#wiki-delete)</code>  
+<code>[multiverse.core.purge](Command-Reference#wiki-purge)</code>  
+<code>[multiverse.core.remove](Command-Reference#wiki-remove)</code>  
+<code>[multiverse.core.unload](Command-Reference#wiki-unload)</code>
 
 ---
 
