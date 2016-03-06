@@ -10,7 +10,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ##### Access Permissions
 <code>[multiverse.access.NAME](Permissions#wiki-perm)</code> - Allows users to use the specified portal  
 <code>[multiverse.exempt.NAME](Permissions#wiki-perm)</code> - Allows users to be exempted from paying for the portal  
-<code>[mv.bypass.gamemode.NAME](FAQ#wiki-modeenforce)</code> - Allows Users to bypass the configured `gamemode` when accessing the world
+<code>[mv.bypass.gamemode.NAME](FAQ#wiki-modeenforce)</code> - Allows users to bypass the configured `gamemode` when accessing the world
 
 ---
 
@@ -31,15 +31,15 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ---
 
 ##### Create Permissions
-<code>[multiverse.core.create](Command-Reference#create-command)</code> - Allows Users To Create Worlds  
-<code>[multiverse.core.import](Command-Reference#import-command)</code> - Allows Users To Import Worlds  
-<code>[multiverse.core.modify](Command-Reference#modify-command)</code> - Allows Users To Modify Worlds  
-<code>[multiverse.core.modify.add](Command-Reference#modify-command-addremove)</code> - Allows Users To Use the ADD portion of the Modify  
-<code>[multiverse.core.modify.clear](Command-Reference#modify-command-clear)</code> - Allows Users To Use the clear portion of the Modify  
+<code>[multiverse.core.create](Command-Reference#create-command)</code> - Allows users to create worlds  
+<code>[multiverse.core.import](Command-Reference#import-command)</code> - Allows users to import worlds  
+<code>[multiverse.core.modify](Command-Reference#modify-command)</code> - Allows users to modify worlds  
+<code>[multiverse.core.modify.add](Command-Reference#modify-command-addremove)</code> - Allows users to use the add portion of the modify command  
+<code>[multiverse.core.modify.clear](Command-Reference#modify-command-clear)</code> - Allows users to use the clear portion of the modify command  
 <code>[multiverse.core.modify.modify](Command-Reference#modify-command-addremove)</code> **FERN: Look at this.**  
 <code>[multiverse.core.modify.remove](Command-Reference#modify-command-addremove)</code>  
-<code>[multiverse.core.modify.set](Command-Reference#modify-command-set)</code> - Allows Users To Use the `SET` portion of the modify command 
-<code>[multiverse.core.reload](Command-Reference#reload-command)</code> - Allows Users To Reload the config files
+<code>[multiverse.core.modify.set](Command-Reference#modify-command-set)</code> - Allows users to use the `set` portion of the modify command 
+<code>[multiverse.core.reload](Command-Reference#reload-command)</code> - Allows users to reload the config files
 
 ---
 
