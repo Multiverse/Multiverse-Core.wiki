@@ -1,13 +1,13 @@
 ## Destination Types:
 
- * [[World|Destinations#wiki-world]]
- * [[Anchor|Destinations#wiki-anchor]]
- * [[Exact|Destinations#wiki-exact]]
- * [[Player|Destinations#wiki-player]]
- * [[Cannon|Destinations#wiki-cannon]]
- * [[Bed|Destinations#wiki-bed]]
- * [[Portal - Requires MV-Portals|Destinations#wiki-portal]]
- * [[OpenWarp - Requires OpenWarp|Destinations#wiki-openwarp]]
+ * [[World|Destinations#world-destinations]]
+ * [[Anchor|Destinations#anchor-destinations]]
+ * [[Exact|Destinations#exact-destinations]]
+ * [[Player|Destinations#player-destinations]]
+ * [[Cannon|Destinations#cannon-destinations]]
+ * [[Bed|Destinations#bed-destinations]]
+ * [[Portal - Requires MV-Portals|Destinations#portal-destinations---requires-multiverse-portals]]
+ * [[OpenWarp - Requires OpenWarp|Destinations#openwarp-destinations---requires-openwarp-dev-builds]]
 
 ---
 
