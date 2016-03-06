@@ -44,17 +44,17 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ---
 
 ##### Spawn Permissions
-<code>[multiverse.core.spawn.other](Command-Reference#wiki-spawn)</code>  
-<code>[multiverse.core.spawn.self](Command-Reference#wiki-spawn)</code>  
-<code>[multiverse.core.spawn.set](Command-Reference#wiki-setspawn)</code>  
+<code>[multiverse.core.spawn.other](Command-Reference#spawn-command)</code>  
+<code>[multiverse.core.spawn.self](Command-Reference#spawn-command)</code>  
+<code>[multiverse.core.spawn.set](Command-Reference#set-spawn-command)</code>  
 
 ---
 
 ##### Delete Permissions
-<code>[multiverse.core.delete](Command-Reference#wiki-delete)</code>  
-<code>[multiverse.core.purge](Command-Reference#wiki-purge)</code>  
-<code>[multiverse.core.remove](Command-Reference#wiki-remove)</code>  
-<code>[multiverse.core.unload](Command-Reference#wiki-unload)</code>
+<code>[multiverse.core.delete](Command-Reference#delete-command)</code>  
+<code>[multiverse.core.purge](Command-Reference#purge-command)</code>  
+<code>[multiverse.core.remove](Command-Reference#remove-command)</code>  
+<code>[multiverse.core.unload](Command-Reference#unload-command)</code>
 
 ---
 
