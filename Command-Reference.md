@@ -5,7 +5,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
 **Looking for just the permissions?**   
 [[List-Of-Permissions]]
 
-## <a name="top"href="#wiki-top">•</a>Index
+## Index
 1. [Introduction](#wiki-intro)
 1. [Help Command](#wiki-help)
 1. [List Command](#wiki-list)
@@ -35,7 +35,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
 
 [↑ Back to Top ↑](#wiki-top)
 
-## <a name="intro" href="#wiki-intro">•</a>Introduction
+## Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
 [`/mv`](#help)
@@ -62,7 +62,7 @@ At first you will notice that there are 2 required params, __NAME__ and __ENV__.
 
 [Back to Top](#wiki-top)
 
-## <a name="list" href="#wiki-list">•</a>List Command
+## List Command
 #### Description:
 Displays a listing of all worlds that you can enter.
 #### Usage:
@@ -88,7 +88,7 @@ Here is an example of a world listing. __NOTE:__ To get colored worlds, you will
 
 [Back to Top](#wiki-top)
 
-## <a name="help" href="#wiki-help">•</a>Help Command
+## Help Command
 #### Description:
 Displays the Multiverse help pages.
 #### Usage:
@@ -121,7 +121,7 @@ Here is an example use of the Help command while given OP status. This example a
 
 ---
 
-## <a name="info" href="#wiki-info">•</a>Information Command
+## Information Command
 #### Description:
 Displays information about the world you're in or the world you pass in.
 #### Usage:
@@ -146,7 +146,7 @@ The info command is currently __UNFINISHED__ it is primarily used so that you ca
 
 ---
 
-## <a name="create" href="#wiki-create">•</a>Create Command
+## Create Command
 ### Description:
 Creates a new world and loads it.
 ### Usage:
@@ -174,12 +174,12 @@ The create command allows you to add new worlds to your server thus allowing man
 
 ---
 
-####<a name="nameenv" href="#wiki-nameenv">•</a>World Name and Environment
+#### World Name and Environment
 When you are going to create a new world you MUST specify a name and environment. Valid environments can be seen by using [`/mv env`](#wiki-env). Your world names **CAN** have spaces[***](#wiki-spacesnote), but we recommend you keep your folder names sensible and use the [[Alias Feature|World-Properties#wiki-alias]]
 
 ---
 
-####<a name="seeds" href="#wiki-seeds">•</a>Seeds
+#### Seeds
 You can create a world with a custom seed by adding `-s SEEDNAME` after the 2 required params. Here is an example that creates the famed gargamel world and names it mountain\_world:
 
 `/mv create mountain_world NORMAL -s gargamel`
@@ -188,14 +188,14 @@ You can use spaces in your seeds as long as you surround them with quotes. You c
 
 ---
 
-#### <a name="worldtypes" href="#wiki-worldtypes">•</a>World Types
+#### World Types
 As of minecraft 1.1, the concept of world types has been introduced. These seem to be like generators, but baked into minecraft itself. Currently, there are only `FLAT`, `LARGEBIOMES` and `NORMAL` for world types. To use a world type, simply use the `-t` parameter, for type. Here is a flat normal world:
 
 `/mv create flat_world NORMAL -t FLAT`
 
 ---
 
-#### <a name="mapfeatures" href="#wiki-mapfeatures">•</a>Map Features (Generate Structures)
+#### Map Features (Generate Structures)
 As of minecraft 1.1 if you want a flat world with no structures, all you have to do is add the `-a false` flag. We used `-a` for **Allow Structures** and because `-g` was already taken.
 
 *__NOTE:__ This will **only** work with `NORMAL` worlds. @FernFerret has some [neat code here to allow flat Nether worlds with structures](https://github.com/Bukkit/CraftBukkit-Bleeding/commit/68897b284e42f8fc0bba85e736a36b5cbbf89fe3#commitcomment-912997) but it has not been added to CraftBukkit. You'll have to build it yourself.
@@ -206,7 +206,7 @@ Currently, there are only `FLAT` and `NORMAL` for world types.
 
 ---
 
-#### <a name="generators" href="#wiki-generators">•</a>Generators
+#### Generators
 Multiverse 2 supports Custom Generators. What does this mean? We support any plugin that makes use of the Bukkit custom generator feature. If an author has implemented their own style that does NOT use the custom generator method [described here](http://forums.bukkit.org/threads/22795/), it may not work with MV. We will try and keep an updated page of [[Custom Generator Plugins]].
 
 Once you've found a plugin you want to use, copy the jar of that plugin to your plugins folder. Then all that's left to do is type a single command:   
@@ -235,7 +235,7 @@ You should know that if you decide to use spaces in your world name that wheneve
 
 ---
 
-## <a name="import" href="#wiki-import">•</a>Import Command
+## Import Command
 #### Description:
 Imports an existing world folder.
 #### Usage:
@@ -259,7 +259,7 @@ The import command is almost identical to the create command apart from the fact
 
 ---
 
-## <a name="reload" href="#wiki-reload">•</a>Reload Command
+## Reload Command
 #### Description:
 Reloads worlds.yml and `[[config.yml]]`.
 #### Usage:
@@ -279,7 +279,7 @@ The reload command will reload any Multiverse-Core as well as __any Official Mul
 
 ---
 
-## <a name="setspawn" href="#wiki-setspawn">•</a>Set Spawn Command
+## Set Spawn Command
 #### Description:
 Sets the respawn point for the current world.
 #### Usage:
@@ -299,7 +299,7 @@ The set spawn command does exactly what it sounds like. You can walk to where yo
 
 ---
 
-## <a name="coord" href="#wiki-coord">•</a>Coordinate Command
+## Coordinate Command
 #### Description:
 Displays your current coordinates.
 #### Usage:
@@ -318,7 +318,7 @@ This command simply displays where you are and where you're looking/standing. Us
 
 ---
 
-## <a name="teleport" href="#wiki-teleport">•</a>Teleport Command
+## Teleport Command
 #### Description:
 Allows you to teleport to a different world.
 #### Usage:
@@ -353,7 +353,7 @@ Please see the [[FAQ|FAQ#wiki-tp-perms]] for why this change was made (Old permi
 
 ---
 
-## <a name="who" href="#wiki-who">•</a>Who Command
+## Who Command
 #### Description:
 Displays who is in which world(s).
 #### Usage:
@@ -379,7 +379,7 @@ Here is an example of the `mv who` command in use combined with both [[world ali
 
 ---
 
-## <a name="spawn" href="#wiki-spawn">•</a>Spawn Command
+## Spawn Command
 #### Description:
 Teleports you to the spawn.
 #### Usage:
@@ -401,7 +401,7 @@ Allows you to teleport yourself (or another player) to the current world's spawn
 
 ---
 
-## <a name="unload" href="#wiki-unload">•</a>Unload Command
+## Unload Command
 #### Description:
 Unloads a world from the Bukkit server.
 #### Usage:
@@ -420,7 +420,7 @@ See also: [/`mv remove`](#wiki-remove) and [`/mv delete`](#wiki-delete)
 
 [Back to Top](#wiki-top)
 
-## <a name="remove" href="#wiki-remove">•</a>Remove Command
+## Remove Command
 #### Description:
 Unloads a world from the Bukkit server and removes it from the MV configs.
 #### Usage:
@@ -441,7 +441,7 @@ See also: [`/mv unload`](#wiki-unload) and [`/mv delete`](#delete)
 
 ---
 
-## <a name="delete" href="#wiki-delete">•</a>Delete Command
+## Delete Command
 #### Description:
 Unloads a world from the Bukkit server, removes it from the MV configs **AND** _DELETES_ the world folder.
 #### Usage:
@@ -466,7 +466,7 @@ See also: [`/mv confirm`](#wiki-confirm), [`/mv unload`](#wiki-unload) and [`/mv
 
 ---
 
-## <a name="confirm" href="#wiki-confirm">•</a>Confirm Command
+## Confirm Command
 #### Description:
 Confirms an action that could destroy the life, the universe and everything.
 #### Usage:
@@ -487,7 +487,7 @@ See also: [`/mv delete`](#wiki-delete) and [`/mv tp`](#wiki-teleport)
 
 ---
 
-## <a name="purge" href="#wiki-purge">•</a>Purge Command
+## Purge Command
 #### Description:
 Removes the specified entities from the specified worlds
 #### Usage:
@@ -513,7 +513,7 @@ If you specify the first parameter as `all` All worlds will be purged of the spe
 
 ---
 
-## <a name="modify" href="#wiki-modify">•</a>Modify Command
+## Modify Command
 #### Description:
 The modify command has been documented as 4 separate sections for easier documentation. Please see the links below.
 #### Usage:
@@ -526,7 +526,7 @@ The modify command has been documented as 4 separate sections for easier documen
 
 ---
 
-## <a name="modify_set" href="#wiki-modify_set">•</a>Modify Command (Set)
+## Modify Command (Set)
 #### Description:
 Modifies a world's variable
 #### Usage:
@@ -581,7 +581,7 @@ See also: [`/mv modify {add/remove}`](#wiki-modify_addremove) and [`/mv modify c
 
 [Back to Top](#wiki-top)
 
-## <a name="modify_addremove" href="#wiki-modify_addremove">•</a>Modify Command (Add/Remove)
+## Modify Command (Add/Remove)
 #### Description:
 Adds or Removes a value to a world's property
 #### Usage:
@@ -619,7 +619,7 @@ See also: [`/mvmodify set`](#modify_set) and [`/mvmodify clear`](#modify_clear)
 
 ---
 
-## <a name="modify_clear" href="#wiki-modify_clear">•</a>Modify Command (Clear)
+## Modify Command (Clear)
 #### Description:
 Clears all values from a list property
 #### Usage:
@@ -651,7 +651,7 @@ See also: [`/mv modify set`](#wiki-modify_set) and [/mv modify {add&#166;remove}
 
 ---
 
-## <a name="gamerule" href="#wiki-gamerule">•</a>Gamerule Command
+## Gamerule Command
 #### Description:
 Sets a Minecraft game rule for a world.
 #### Usage:
@@ -688,7 +688,7 @@ All the game rules are case sensitive.
 
 ---
 
-## <a name="env" href="#wiki-env">•</a>Environment Command
+## Environment Command
 #### Description:
 Displays the valid environments.
 #### Usage:
@@ -707,7 +707,7 @@ Displays all valid environments that this Bukkit server knows about.
 
 ---
 
-## <a name="silent" href="#wiki-silent">•</a>Silent Command
+## Silent Command
 #### Description:
 Causes several of the startup messages to be hidden when silent mode is enabled.
 #### Usage:
@@ -725,7 +725,7 @@ Causes several of the startup messages to be hidden when silent mode is enabled.
 
 ---
 
-## <a name="sleep" href="#wiki-sleep">•</a>Sleep Command \*\*WARNING: THIS COMMAND IS CURRENTLY BROKEN!!!\*\*
+## Sleep Command \*\*WARNING: THIS COMMAND IS CURRENTLY BROKEN!!!\*\*
 #### Description:
 Takes you to the last bed you slept in.
 #### Usage:
