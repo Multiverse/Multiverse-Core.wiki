@@ -3,7 +3,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ## ALL Multiverse-Core Permissions
 
 ##### Help Permissions
-<code>[multiverse.help](Command-Reference#wiki-help)</code>  - Allow users to use /mv help
+<code>[multiverse.help](Command-Reference#help-command)</code>  - Allow users to use /mv help
 
 ---
 
@@ -15,18 +15,18 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ---
 
 ##### Teleport Permissions
-<code>[multiverse.teleport.self.NAME](Command-Reference#wiki-teleport)</code> - Allows users to teleport themselves to another world  
-<code>[multiverse.teleport.other.NAME](Command-Reference#wiki-teleport)</code>- Allows users to teleport themselves and others to another world 
+<code>[multiverse.teleport.self.NAME](Command-Reference#teleport-command)</code> - Allows users to teleport themselves to another world  
+<code>[multiverse.teleport.other.NAME](Command-Reference#teleport-command)</code>- Allows users to teleport themselves and others to another world 
 
 ---
 
 ##### Info Permissions
-<code>[multiverse.core.confirm](Command-Reference#wiki-confirm)</code>  
-<code>[multiverse.core.coord](Command-Reference#wiki-coord)</code>  
-<code>[multiverse.core.info](Command-Reference#wiki-info)</code>  
-<code>[multiverse.core.list.environments](Command-Reference#wiki-env)</code>  
-<code>[multiverse.core.list.who](Command-Reference#wiki-who)</code>  
-<code>[multiverse.core.list.worlds](Command-Reference#wiki-list)</code>
+<code>[multiverse.core.confirm](/Command-Reference#confirm-command)</code>  
+<code>[multiverse.core.coord](/Command-Reference#coordinate-command)</code>  
+<code>[multiverse.core.info](/Command-Reference#information-command)</code>  
+<code>[multiverse.core.list.environments](Command-Reference#environment-command)</code>  
+<code>[multiverse.core.list.who](Command-Reference#who-command)</code>  
+<code>[multiverse.core.list.worlds](Command-Reference#list-command)</code>
 
 ---
 
