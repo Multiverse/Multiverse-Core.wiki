@@ -3,7 +3,7 @@
 If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 **Looking for just the permissions?**   
-[[List-Of-Permissions]]
+[Click here to go the Big List O' Permissions!](Big-List-O-Permissions)
 
 ## Index
 1. [Introduction](#introduction)
