@@ -21,9 +21,9 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ---
 
 ##### Info Permissions
-<code>[multiverse.core.confirm](/Command-Reference#confirm-command)</code>  
-<code>[multiverse.core.coord](/Command-Reference#coordinate-command)</code>  
-<code>[multiverse.core.info](/Command-Reference#information-command)</code>  
+<code>[multiverse.core.confirm](Command-Reference#confirm-command)</code>  
+<code>[multiverse.core.coord](Command-Reference#coordinate-command)</code>  
+<code>[multiverse.core.info](Command-Reference#information-command)</code>  
 <code>[multiverse.core.list.environments](Command-Reference#environment-command)</code>  
 <code>[multiverse.core.list.who](Command-Reference#who-command)</code>  
 <code>[multiverse.core.list.worlds](Command-Reference#list-command)</code>
@@ -31,15 +31,15 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ---
 
 ##### Create Permissions
-<code>[multiverse.core.create](Command-Reference#wiki-create)</code>  
-<code>[multiverse.core.import](Command-Reference#wiki-import)</code>  
-<code>[multiverse.core.modify](Command-Reference#wiki-modify)</code>  
-<code>[multiverse.core.modify.add](Command-Reference#wiki-modify)</code>  
-<code>[multiverse.core.modify.clear](Command-Reference#wiki-modify)</code>  
-<code>[multiverse.core.modify.modify](Command-Reference#wiki-modify)</code>  
-<code>[multiverse.core.modify.remove](Command-Reference#wiki-modify)</code>  
-<code>[multiverse.core.modify.set](Command-Reference#wiki-modify)</code>  
-<code>[multiverse.core.reload](Command-Reference#wiki-reload)</code>
+<code>[multiverse.core.create](Command-Reference#create-command)</code>  
+<code>[multiverse.core.import](Command-Reference#import-command)</code>  
+<code>[multiverse.core.modify](Command-Reference#modify-commmand)</code>  
+<code>[multiverse.core.modify.add](Command-Reference#modify-command-addremove)</code>  
+<code>[multiverse.core.modify.clear](Command-Reference#modify-command-clear)</code>  
+<code>[multiverse.core.modify.modify](Command-Reference#modify-command-addremove)</code> ''FERN: Look at this.''  
+<code>[multiverse.core.modify.remove](Command-Reference#modify-command-addremove)</code>  
+<code>[multiverse.core.modify.set](Command-Reference#modify-command-set)</code>  
+<code>[multiverse.core.reload](Command-Reference#reload-command)</code>
 
 ---
 
