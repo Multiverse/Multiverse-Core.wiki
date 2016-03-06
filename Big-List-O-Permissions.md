@@ -2,23 +2,25 @@ People have requested this page get made. It may be outdated. See the [[Complete
 
 ## ALL Multiverse-Core Permissions
 
-**<a name="list" href="#wiki-list">•</a>Help Permissions**  
+##### Help Permissions
 [[multiverse.help|Command-Reference#wiki-help]]  - Allow users to use /mv help
 
-**<a name="access" href="#wiki-access">•</a> Access Permissions**  
+---
+
+##### Access Permissions
 [[multiverse.access.NAME|Permissions#wiki-perm]] - Allows users to use the specified portal
 [[multiverse.exempt.NAME|Permissions#wiki-perm]] - Allows users to be exempted from paying for the portal  
 [[mv.bypass.gamemode.NAME|FAQ#wiki-modeenforce]] - Unknown
 
 ---
 
-**<a name="teleport" href="#wiki-teleport">•</a>Teleport Permissions**  
+##### Teleport Permissions
 [[multiverse.teleport.self.NAME|Command-Reference#wiki-teleport]] - Allows users to teleport themselves to another world 
 [[multiverse.teleport.other.NAME|Command-Reference#wiki-teleport]]- Allows users to teleport themselves and others to another world 
 
 ---
 
-**<a name="info" href="#wiki-info">•</a>Info Permissions**  
+##### Info Permissions
 [[multiverse.core.confirm|Command-Reference#wiki-confirm]]  
 [[multiverse.core.coord|Command-Reference#wiki-coord]]  
 [[multiverse.core.info|Command-Reference#wiki-info]]  
@@ -28,7 +30,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 
 ---
 
-**<a name="create" href="#wiki-create">•</a>Create Permissions**  
+##### Create Permissions
 [[multiverse.core.create|Command-Reference#wiki-create]]  
 [[multiverse.core.import|Command-Reference#wiki-import]]  
 [[multiverse.core.modify|Command-Reference#wiki-modify]]  
@@ -41,14 +43,14 @@ People have requested this page get made. It may be outdated. See the [[Complete
 
 ---
 
-**<a name="spawn" href="#wiki-spawn">•</a>Spawn Permissions**  
+##### Spawn Permissions
 [[multiverse.core.spawn.other|Command-Reference#wiki-spawn]]  
 [[multiverse.core.spawn.self|Command-Reference#wiki-spawn]]  
 [[multiverse.core.spawn.set|Command-Reference#wiki-setspawn]]  
 
 ---
 
-**<a name="delete" href="#wiki-delete">•</a>Delete Permissions**  
+##### Delete Permissions
 [[multiverse.core.delete|Command-Reference#wiki-delete]]  
 [[multiverse.core.purge|Command-Reference#wiki-purge]]  
 [[multiverse.core.remove|Command-Reference#wiki-remove]]  
@@ -56,7 +58,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 
 ---
 
-**<a name="other" href="#wiki-other">•</a>Other Permissions**  
+##### Other Permissions
 `multiverse.core.anchor`  
 `multiverse.core.config`  
 `multiverse.core.debug`  
