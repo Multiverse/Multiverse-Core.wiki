@@ -12,6 +12,13 @@ Bug reports that do not conform to the standard below may be linked to this page
 Hello,
 I'm having some trouble getting X, Y, and Z to work with Multiverse-Core. I'm doing A and I expect to see B, but instead I get C.
 
+### Simple Steps to reproduce
+
+* First I type: `/mv create stuff`
+* Then, I create a nether portal using obsidian and lighting it with a flint and steel
+* I then walk through the portal
+* Now I'm dead, when I use `/mv spawn` I see a stack trace
+
 ### Link generated from `/mv version -p`
 http://pastebin.com/M83mR21H
 
