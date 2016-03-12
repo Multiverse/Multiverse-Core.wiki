@@ -1,5 +1,6 @@
-So, people are having trouble with when you do /spawn, it goes to the hub. Well, I have a fix for that.
+# WARNING: This page is super out of date. Sorry.
 
+So, people are having trouble with when you do /spawn, it goes to the hub. Well, I have a fix for that.
 
 Heres what you do:
 
