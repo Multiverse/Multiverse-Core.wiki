@@ -19,7 +19,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
 1. [Who Command](#who-command)
 1. [Spawn Command](#spawn-command)
 1. [Unload Command](#unload-command)
-1. [Remove Command](#remoive-command)
+1. [Remove Command](#remove-command)
 1. [Delete Command](#delete-command)
 1. [Confirm Command](#confirm-command)
 1. [Purge Command](#purge-command)
