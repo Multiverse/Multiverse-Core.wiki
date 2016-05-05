@@ -19,10 +19,10 @@ I'm having some trouble getting X, Y, and Z to work with Multiverse-Core. I'm do
 * I then walk through the portal
 * Now I'm dead, when I use `/mv spawn` I see a stack trace
 
-### Link generated from `/mv version -p`
-http://pastebin.com/M83mR21H
+### Link generated from `/mv version -g`
+https://gist.github.com/FernFerret/e5c6c7864b2c0c1060d4
 
-_**NOTE:** If you cannot use `/mv version -p` then you most likely have an outdated version of Craftbukkit or another plugin is erroring before Multiverse. Please get this resolved before posting a bug report._
+_**NOTE:** If you cannot use `/mv version -g` then you most likely have an outdated version of Craftbukkit or another plugin is erroring before Multiverse. Please get this resolved before posting a bug report._
 
 ### Startup log (Code formatted with 4 spaces)
     151 recipes
