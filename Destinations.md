@@ -72,6 +72,7 @@ The thing you have to remember with Cannon Destinations is that __you will never
 
 ## Bed Destinations
 `/mvtp b:playername`
+`/mvtp b:playerbed` - Legacy backwards compatibility, teleports the player to their own bed.
  
 **Permissions**   
 `multiverse.teleport.self.b`   
