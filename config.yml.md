@@ -1,7 +1,7 @@
-## <a name="intro" href="#wiki-intro">•</a>Multiverse 2 Core Config
+## Multiverse 2 Core Config
 Here is the default config that ships with MV2. Note the version number at the bottom. We will (try to) update this page with newer configs when they ship.
 
-### <a name="update" href="#wiki-update">•</a>Make sure you're up to date
+### Make sure you're up to date
 If you type `/mv version` a version string will be dumped to the console, in it you will see a line:
 
 ```
@@ -16,7 +16,7 @@ Multiverse will **always** migrate your configs for you if we change the format 
 
 ---
 
-## <a name="config" href="#wiki-config">•</a>Multiverse 2 Core Sample Config
+## Multiverse 2 Core Sample Config
 ```
 # This is the base tag. DON'T TOUCH IT.
 multiverse-configuration:
