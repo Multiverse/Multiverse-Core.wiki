@@ -25,7 +25,8 @@ multiverse-configuration:
   ==: com.onarandombox.MultiverseCore.MultiverseCoreConfiguration
 
   # If value is set to false, Multiverse will NOT enforce
-  # world access permissions
+  # world access permissions.
+  # Basically permissions to access all worlds.
   enforceaccess: 'false'
 
   # If this is set to true, we will prefix the chat with
@@ -56,7 +57,7 @@ multiverse-configuration:
   # In Milliseconds - Default is '5000' which is 5 Seconds. 
   messagecooldown: '5000'
 
-  # How fast are people allowed to use /MVTP (NOT YET IMPLEMENTED)
+  # How fast are people allowed to use /MVTP
   # In Milliseconds - Default is '1000' which is 1 Second.
   # If you have 'teleportintercept' set to 'true', this will limit
   # ANY plugin that uses the onTeleport method.
