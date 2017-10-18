@@ -38,7 +38,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
 ## Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
-[`/mv`](#help)
+`/mv`
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
