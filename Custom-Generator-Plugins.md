@@ -105,6 +105,17 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/24791/
 
 ---
 
+##[MapGrid](https://github.com/jonthesquirrel/MapGrid)
+__Description__: Generates a flat checkerboard world aligned to the map grid
+
+__Author__: [jonthesquirrel](https://github.com/jonthesquirrel)
+
+__Github Wiki__: [Wiki](https://github.com/jonthesquirrel/MapGrid/wiki)
+
+__Source__: https://github.com/jonthesquirrel/MapGrid
+
+---
+
 ##[Null Terrain](http://forums.bukkit.org/threads/27362/)
 __Description__: Generates an empty landscape! Look mum, no terrain! Useful for space areas and voids.
 
