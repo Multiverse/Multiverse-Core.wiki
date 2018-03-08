@@ -1,4 +1,4 @@
-#Installation
+# Installation
 <table width="100%"><tr><td><h3><center>
 Installation -> [[Basics]] -> [[Permissions]] -> [[Others?]]
 </center></h3></td></tr></table>
@@ -9,10 +9,10 @@ For an english language video tutorial [check here](http://www.youtube.com/watch
 
 For a spanish language video tutorial [check here](http://www.youtube.com/watch?v=VJYISGaFuCw) - thanks to LastWishSpain
 
-##Prerequisites
+## Prerequisites
 There are a few things to verify before installing Multiverse.
 
-###Required
+## Required Prerequisites
 Depending on what build of CraftBukkit you're running, you'll need the matching version of Multiverse. See the table below for  details:
 
 <center><table>
@@ -36,7 +36,7 @@ Look closely at the first line, near the end you can see `Implementing API versi
 
 ---
 
-###Optional:
+## Optional Prerequisites
 We highly recommend a permissions plugin. All testing occurs with [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/), however you can use any plugin that implements the SuperPerms API. Here are a few others:
 
  - [bPerms](http://dev.bukkit.org/server-mods/bpermissions/)
