@@ -8,8 +8,8 @@ People have requested this page get made. It may be outdated. See the [[Complete
 ---
 
 ##### Access Permissions
-<code>[multiverse.access.NAME](Permissions#wiki-perm)</code> - Allows users to use the specified portal  
-<code>[multiverse.exempt.NAME](Permissions#wiki-perm)</code> - Allows users to be exempted from paying for the portal  
+<code>[multiverse.access.NAME](Permissions#wiki-perm)</code> - Allows users to use the specified world    
+<code>[multiverse.exempt.NAME](Permissions#wiki-perm)</code> - Allows users to be exempted from paying for the world    
 <code>[mv.bypass.gamemode.NAME](FAQ#wiki-modeenforce)</code> - Allows users to bypass the configured `gamemode` when accessing the world
 
 ---
