@@ -26,7 +26,7 @@ Complete!
 
 ---
 
-### [Banana Image To Map](http://forums.bukkit.org/threads/22623/)
+### [Banana Image To Map](http://forums.bukkit.org/threads/22623/) __[ABANDONED]__
 
 __Description__: Turn any image into a world! (With custom generator features like stone mushrooms and random torches!)
 
@@ -40,7 +40,7 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/22623/
 
 ---
 
-### [BananaGen](http://forums.bukkit.org/threads/30579/)
+### [BananaGen](http://forums.bukkit.org/threads/30579/) __[ABANDONED]__
 
 __Description__: Long description coming soon!
 
@@ -54,7 +54,7 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/30579/
 
 ---
 
-### [BananaSpace](http://forums.bukkit.org/threads/32546/)
+### [BananaSpace](http://forums.bukkit.org/threads/32546/) __[ABANDONED]__
 
 __Description__: Space worlds.
 
@@ -68,7 +68,7 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/32546/
 
 ---
 
-### [BukkitFullOfMoon](https://github.com/Dinnerbone/BukkitFullOfMoon)
+### [BukkitFullOfMoon](https://github.com/Dinnerbone/BukkitFullOfMoon) __[ABANDONED]__
 
 __Description__: Generates a moon made of sponge with cool little US flags.
 
@@ -94,7 +94,7 @@ __bukkit.org Thread__: http://dev.bukkit.org/bukkit-plugins/cityworld/
 
 ---
 
-### [Cleanroom Generator](http://forums.bukkit.org/threads/24791/)
+### [Cleanroom Generator](http://forums.bukkit.org/threads/24791/) __[ABANDONED]__
 
 __Description__: Generates a nice flat landscape for building anything you could want!
 
@@ -108,7 +108,7 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/24791/
 
 ---
 
-### [MapGrid](https://github.com/jonthesquirrel/MapGrid)
+### [MapGrid](https://github.com/jonthesquirrel/MapGrid) __[ABANDONED]__
 
 __Description__: Generates a flat checkerboard world aligned to the map grid
 
@@ -120,7 +120,7 @@ __Source__: https://github.com/jonthesquirrel/MapGrid
 
 ---
 
-### [Null Terrain](http://forums.bukkit.org/threads/27362/)
+### [Null Terrain](http://forums.bukkit.org/threads/27362/) __[ABANDONED]__
 
 __Description__: Generates an empty landscape! Look mum, no terrain! Useful for space areas and voids.
 
@@ -134,7 +134,7 @@ __bukkit.org Thread__: http://forums.bukkit.org/threads/27362/
 
 ---
 
-##[PermaWorldGenerator](http://dev.bukkit.org/bukkit-plugins/permaworldgenerator/)
+### [PermaWorldGenerator](http://dev.bukkit.org/bukkit-plugins/permaworldgenerator/) __[ABANDONED]__
 
 __Description__: Permanent world generator plugin for Bukkit.
 
@@ -148,9 +148,9 @@ __Bukkit Dev__: http://dev.bukkit.org/bukkit-plugins/permaworldgenerator/
 
 ---
 
-### [Terrain Control](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/)
+### [Terrain Control](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/) __[NOT MAINTAINED]__
 
-__Description__:  is a mod based off of Phoenix Terrain Mod which was based on Bucyruss's BiomeTerrainMod. It basically allows you to customize Minecraft's terrain generation to control ore spawns, terrain types, biome size, basically everything.
+__Description__: is a mod based off of Phoenix Terrain Mod which was based on Bucyruss's BiomeTerrainMod. It basically allows you to customize Minecraft's terrain generation to control ore spawns, terrain types, biome size, basically everything.
 
 __Author__: [Wickth](https://github.com/Wickth)
 
@@ -162,7 +162,7 @@ __bukkit.org Thread__: http://dev.bukkit.org/bukkit-plugins/terrain-control/foru
 
 ---
 
-### [OneHundredGenerator](http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/)
+### [OneHundredGenerator](http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/) __[ABANDONED]__
 
 __Description__: Minecraft 1.0.0 world generator plugin for Bukkit.
 
@@ -176,7 +176,7 @@ __Bukkit Dev__: http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/
 
 ---
 
-### [Nordic](http://forums.bukkit.org/threads/wgen-nordic-v0-1-4-add-nordic-landscapes-to-your-server-1-1-r4.33060/)
+### [Nordic](http://forums.bukkit.org/threads/wgen-nordic-v0-1-4-add-nordic-landscapes-to-your-server-1-1-r4.33060/) __[ABANDONED]__
 
 __Description__: Nordic is a Worldgenerator which creates a world that will have a nordic looking
 
@@ -186,7 +186,9 @@ __Source__: https://github.com/s1mpl3x/Nordic
 
 __bukkit.org Thread__: http://forums.bukkit.org/threads/wgen-nordic-v0-1-4-add-nordic-landscapes-to-your-server-1-1-r4.33060/
 
-### [GlowWorld](http://dev.bukkit.org/bukkit-plugins/glowworld/)
+---
+
+### [GlowWorld](http://dev.bukkit.org/bukkit-plugins/glowworld/) __[ABANDONED]__
 __Description__: Cool twisty Glowstone terrain with random chests containing random items!
 
 __Author__: [jtjj222](https://github.com/jtjj222)
@@ -195,7 +197,7 @@ __Source__: [https://github.com/jtjj222/GlowWorld](https://github.com/jtjj222/Gl
 
 ---
 
-### [Underdark](http://dev.bukkit.org/bukkit-plugins/underdark/)
+### [Underdark](http://dev.bukkit.org/bukkit-plugins/underdark/) __[ABANDONED]__
 
 __Description__: Generates an ominous underground world full of tunnels, bridges, and stalactites, loosely based on D&D's underdark.
 
