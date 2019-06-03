@@ -2,7 +2,7 @@ First off, we're sorry you're here. We try to perform as many user tests as poss
 
 **Please be sure that you've read through the rest of the wiki to ensure that your issue is actually a bug and not a usage confusion.**
 
-You can also ask us questions on IRC at #multiverse on irc.esper.net - if we determine your issue there is actually a bug, we can help you with filing it.  (Check out http://www.esper.net/publicirc.php to chat from your browser.  Just enter a nickname and the channel `#multiverse`.)
+You can also ask us questions on our Discord at https://discord.gg/NZtfKky (Please use the #support text-channel) - if we determine your issue there is actually a bug, we can help you with filing it.
 
 Bug reports that do not conform to the standard below may be linked to this page, and **we may not help you until you provide all the info below.**
 
