@@ -1,2 +1,2 @@
-## WorldGuard / CommandBook
-exact-spawn: true will cause players on death to spawn back at the worlds original spawn point. Please set this to false in both WorldGuard and CommandBook if you want to spawn where you set `mvspawn` location at.  (NO LONGER AN OPTION IN THE LASTEST MULTIVERSE-CORE BUILD)
+## Known issues
+All known (confirmed and unconfirmed) issues can be found here: https://github.com/Multiverse/Multiverse-Core/issues?q=is%3Aopen+is%3Aissue+label%3ABug
