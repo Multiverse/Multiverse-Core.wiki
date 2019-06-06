@@ -1,2 +1,2 @@
 ## Known issues
-All known (confirmed and unconfirmed) issues can be found here: https://github.com/Multiverse/Multiverse-Core/issues?q=is%3Aopen+is%3Aissue+label%3ABug
+All known & confirmed issues can be found here: https://github.com/Multiverse/Multiverse-Core/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3ABug+-label%3AUnconfirmed+-label%3A%22Unrelated+to+MV%22
