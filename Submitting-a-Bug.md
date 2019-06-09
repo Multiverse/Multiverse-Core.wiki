@@ -10,7 +10,7 @@ Bug reports that do not conform to the standard below may be linked to this page
 ### (feel free to copy the lines below this to start your own bug report!)
 ### Problem
 Hello,
-I'm having some trouble getting X, Y, and Z to work with Multiverse-Core. I'm doing A and I expect to see B, but instead I get C.
+I'm having some trouble getting X, Y, and Z to work with Multiverse-Core. I'm doing A and I expect to see B, but instead, I get C.
 
 ### Simple Steps to reproduce
 
