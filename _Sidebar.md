@@ -32,7 +32,7 @@
     * [Known Issues](Known-Conflicts)
     * [Plugins of Multiverse 2](Plugins-of-Multiverse-2)
 
-![MV-Portals](https://user-images.githubusercontent.com/8557785/59570937-dcf9d280-9064-11e9-9dff-4092823135fc.png)
+![MV-Portals](https://user-images.githubusercontent.com/8557785/59570996-aa040e80-9065-11e9-91fc-b211b8f96ae0.png)
   * **Getting Started**
     * [Install](https://github.com/Multiverse/Multiverse-Portals/wiki/Installing-Portals)
     * [Basics](https://github.com/Multiverse/Multiverse-Portals/wiki/Basic-portal-tutorial)
@@ -43,7 +43,7 @@
   * **Configuration**
     * [Config.yml](https://github.com/Multiverse/Multiverse-Portals/wiki/config.yml)
 
-![MV-SignPortals](https://user-images.githubusercontent.com/8557785/59570936-dcf9d280-9064-11e9-9753-d0eb3c858319.png)
+![MV-SignPortals](https://user-images.githubusercontent.com/8557785/59570999-aa9ca500-9065-11e9-95e0-9324572c7edd.png)
   * **Getting Started**
     * [Install](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Installing-sign-portals)
     * [Permissions](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Big-list-o-permissions)
@@ -57,7 +57,7 @@
     * [Invalid SignPortal](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Invalid-signportal)
 	* [Redstone Teleporting](https://github.com/Multiverse/Multiverse-SignPortals/wiki/RedstoneTeleporting)
 
-![MV-Inventories](https://user-images.githubusercontent.com/8557785/59570939-dcf9d280-9064-11e9-8c47-e78762d07e88.png)
+![MV-Inventories](https://user-images.githubusercontent.com/8557785/59570998-aa040e80-9065-11e9-85f0-f9324316a17f.png)
   * **Getting Started**
     * [Install](https://github.com/Multiverse/Multiverse-Inventories/wiki/Install-Inventories)
 	* [Basics](https://github.com/Multiverse/Multiverse-Inventories/wiki/Basic-Multiverse-Inventories-Tutorial)
