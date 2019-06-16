@@ -1,4 +1,4 @@
-##Permissions
+# Permissions
 <table width="100%"><tr><td><h3><center>
 [[Installation|install]] -> [[Basics]] -> Permissions
 </center></h3></td></tr></table>
