@@ -1,7 +1,7 @@
 ![MV](https://user-images.githubusercontent.com/8557785/59570782-0d407180-9063-11e9-900f-70eaa4f21f41.png)
   * [Home](Home)
 
-![MV-Core](https://user-images.githubusercontent.com/8557785/59570806-614b5600-9063-11e9-92c5-67f10d438a92.png)
+![MV-Core](https://user-images.githubusercontent.com/8557785/59570938-dcf9d280-9064-11e9-85f7-e73ee678e252.png)
   * **Getting Started**
     * [Install](Install)
     * [Basics](Basics)
@@ -32,7 +32,7 @@
     * [Known Issues](Known-Conflicts)
     * [Plugins of Multiverse 2](Plugins-of-Multiverse-2)
 
-![MV-Portals](https://user-images.githubusercontent.com/8557785/59570829-a96a7880-9063-11e9-90a8-5666facc98b0.png)
+![MV-Portals](https://user-images.githubusercontent.com/8557785/59570937-dcf9d280-9064-11e9-9dff-4092823135fc.png)
   * **Getting Started**
     * [Install](https://github.com/Multiverse/Multiverse-Portals/wiki/Installing-Portals)
     * [Basics](https://github.com/Multiverse/Multiverse-Portals/wiki/Basic-portal-tutorial)
@@ -43,7 +43,7 @@
   * **Configuration**
     * [Config.yml](https://github.com/Multiverse/Multiverse-Portals/wiki/config.yml)
 
-![MV-SignPortals](https://user-images.githubusercontent.com/8557785/59570840-c606b080-9063-11e9-938d-389279c5fee5.png)
+![MV-SignPortals](https://user-images.githubusercontent.com/8557785/59570936-dcf9d280-9064-11e9-9753-d0eb3c858319.png)
   * **Getting Started**
     * [Install](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Installing-sign-portals)
     * [Permissions](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Big-list-o-permissions)
@@ -57,7 +57,7 @@
     * [Invalid SignPortal](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Invalid-signportal)
 	* [Redstone Teleporting](https://github.com/Multiverse/Multiverse-SignPortals/wiki/RedstoneTeleporting)
 
-![MV-Inventories](https://user-images.githubusercontent.com/8557785/59570844-d585f980-9063-11e9-97c0-6cb3895a4e56.png)
+![MV-Inventories](https://user-images.githubusercontent.com/8557785/59570939-dcf9d280-9064-11e9-8c47-e78762d07e88.png)
   * **Getting Started**
     * [Install](https://github.com/Multiverse/Multiverse-Inventories/wiki/Install-Inventories)
 	* [Basics](https://github.com/Multiverse/Multiverse-Inventories/wiki/Basic-Multiverse-Inventories-Tutorial)
