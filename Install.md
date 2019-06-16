@@ -1,6 +1,6 @@
 # Installation
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]]]
+Installation -> [[Basics]] -> [[Permissions]]
 </center></h3></td></tr></table>
 
 Welcome. We're glad you're here at our humble little wiki. This is a _very_ brief installation guide as there isn't much to do!
@@ -62,5 +62,5 @@ Place it in your plugins folder like so:
 ## Step 2
 Start your server. That's it. Seriously.
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]]]
+Installation -> [[Basics]] -> [[Permissions]]
 </center></h3></td></tr></table>
