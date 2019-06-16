@@ -21,7 +21,7 @@ Do you have a question? See if it's answered in the [[FAQ]]!
 
  * Add some more functionality with the [[Plugins of Multiverse 2]]
  * Generate some awesome new terrain with a [[Custom Generator Plugins]]
- * Having trouble? Check out the [[Known Conflicts]] :(
+ * Having trouble? Check out the [[known conflicts]]
  * See the default `config.yml` file.
 
 ## Advanced
@@ -34,5 +34,3 @@ Do you have a question? See if it's answered in the [[FAQ]]!
 
 ## Related
  * Want to update ALL the plugins at once! If you're on a Linux/Mac server, here's a [Shell Script to update MV2](https://gist.github.com/f43a6c1eeded0bf7f795)
- * Looking for a decent multiworld chat solution? [ChatSuite](http://dev.bukkit.org/server-mods/chatsuite/) is probably a good choice.
-   * ...and here's the [development server config file](https://gist.github.com/1381359)
