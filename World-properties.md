@@ -179,7 +179,7 @@ __Example:__
 `generator: BukkitFullOfMoon`
 
 __In Game Usage:__   
-<code>[/mv create moon NORMAL -g BukkitFullOfMoon](Command-Reference#create-command)</code>
+<code>[/mv create moon NORMAL -g BukkitFullOfMoon](Command-Reference#create-command)</code>   
 [Back to Top](#wiki-top)
 
 ---
