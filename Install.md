@@ -39,7 +39,7 @@ Look closely at the first line, near the end you can see `Implementing API versi
 ---
 -->
 ## Optional Prerequisites
-We highly recommend a permissions plugin. You can use any plugin that implements the SuperPerms API. Here are some known and up to date permission plugins:
+We highly recommend a permissions plugin. You can use any plugin that implements the SuperPerms API. Here are some known working permission plugins (as of 6/16/2019):
 <!-- Outdated:
  - [bPerms](http://dev.bukkit.org/server-mods/bpermissions/)
  - [GroupManager](http://dev.bukkit.org/server-mods/groupmanager/)
