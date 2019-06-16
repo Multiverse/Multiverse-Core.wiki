@@ -1,7 +1,7 @@
 ![MV](https://user-images.githubusercontent.com/8557785/59570782-0d407180-9063-11e9-900f-70eaa4f21f41.png)
   * [Home](Home)
 
-![MV-Core](https://user-images.githubusercontent.com/8557785/59570938-dcf9d280-9064-11e9-85f7-e73ee678e252.png)
+![MV-Core](https://user-images.githubusercontent.com/8557785/59570997-aa040e80-9065-11e9-8ac0-3526cdaf2ea0.png)
   * **Getting Started**
     * [Install](Install)
     * [Basics](Basics)
