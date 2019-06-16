@@ -1,4 +1,4 @@
-![](https://camo.githubusercontent.com/66114b00a0bec8364a4bbfa7b39e075dd18cfc82/687474703a2f2f7374617469632e6f6e6172616e646f6d626f782e636f6d2f6d762d6c6f676f2e706e67)
+![MV](https://user-images.githubusercontent.com/8557785/59570782-0d407180-9063-11e9-900f-70eaa4f21f41.png)
   * [Home](Home)
 ###  Multiverse-Core
   * **Getting Started**
