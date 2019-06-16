@@ -1,6 +1,6 @@
 #Permissions
 <table width="100%"><tr><td><h3><center>
-[[Installation|install]] -> [[Basics]] -> Permissions]
+[[Installation|install]] -> [[Basics]] -> Permissions
 </center></h3></td></tr></table>
 
 _NOTE: Are you looking for [[the List of all MV Permissions|Big List O Permissions]]?_
@@ -106,5 +106,5 @@ A lot of people seem to have trouble understanding how the access permissions wo
 ```
 
 <table width="100%"><tr><td><h3><center>
-[[Installation|install]] -> [[Basics]] -> Permissions]
+[[Installation|install]] -> [[Basics]] -> Permissions
 </center></h3></td></tr></table>
