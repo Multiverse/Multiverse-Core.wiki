@@ -140,11 +140,11 @@ You should read this as "Monsters __can not__ spawn __except__ for creepers."
 You should read this as "Monsters __can__ spawn __except__ for creepers."
 
 **In Game Usage:**   
-<code>[/mv modify set monsters true](FIXME)</code>- Enables monster spawning in the current world (and disables auto-heal).   
-<code>[/mv modify set monsters false](FIXME)</code>- Disables monster spawning in the current world (and enables auto-heal).   
-<code>[/mv modify add creeper monsters](FIXME)</code> - Adds the monster type `creeper` to the exemption list.   
-<code>[/mv modify remove creeper monsters](FIXME)</code> - Removes the monster type `creeper` to the exemption list.   
-<code>[/mv modify clear monsters](FIXME)</code> - Clears the monster exemption list.
+<code>[/mv modify set monsters true](Command-Reference#wiki-modify-command-set)</code>- Enables monster spawning in the current world (and disables auto-heal).   
+<code>[/mv modify set monsters false](Command-Reference#wiki-modify-command-set)</code>- Disables monster spawning in the current world (and enables auto-heal).   
+<code>[/mv modify add creeper monsters](Command-Reference#wiki-modify-command-set)</code> - Adds the monster type `creeper` to the exemption list.   
+<code>[/mv modify remove creeper monsters](Command-Reference#wiki-modify-command-set)</code> - Removes the monster type `creeper` to the exemption list.   
+<code>[/mv modify clear monsters](Command-Reference#wiki-modify-command-set)</code> - Clears the monster exemption list.
 
 [Back to Top](#wiki-top)
 
@@ -160,8 +160,8 @@ __Example:__
 `environment: NORMAL`
 
 __In Game Usage:__   
-`[[/mv create myworld NORMAL|Command-Reference#wiki-create]]`   
-`[[/mv import mynether NETHER|Command-Reference#wiki-import]]`
+<code>[mv create myworld NORMAL](Command-Reference#create-command)</code>
+<code>[mv import mynether NETHER](Command-Reference#import-command)</code>
 
 [Back to Top](#wiki-top)
 
@@ -170,7 +170,7 @@ __In Game Usage:__
 ## <a name="generator" href="#wiki-generator">•</a>Generators
 Multiverse 2 allows you to use custom world generators via a [[Custom Generator Plugin|Custom-Generator-Plugins]]. This line contains the information multiverse needs to load your worlds properly. You __should not__ touch this value unless you know what you're doing.
 
-This value may or may not be present. That's ok.
+This value may or may not be present. That's okay.
 
 __Type__:   
 `String`
@@ -179,8 +179,7 @@ __Example:__
 `generator: BukkitFullOfMoon`
 
 __In Game Usage:__   
-`[[/mv create moon NORMAL -g BukkitFullOfMoon|Command-Reference#wiki-create]]`
-
+<code>[/mv create moon NORMAL -g BukkitFullOfMoon](Command-Reference#create-command)</code>
 [Back to Top](#wiki-top)
 
 ---
@@ -233,7 +232,7 @@ __In Game Usage:__
 ## <a name="alias" href="#wiki-alias">•</a>Alias
 World aliases allow you to name a world differently than what the folder name is. This lets you choose fancy names for your worlds while keeping the folders nice and neat. 
 
-The alias attribute can also include a color and a style. Worlds will show up colored and styled when your users chat and via `[[/mv list|Command-Reference#wiki-list]]` or `[[/mv who|Command-Reference#wiki-who]]`.
+The alias attribute can also include a color and a style. Worlds will show up colored and styled when your users chat and via <code>[/mv list](Command-Reference#list-command)</code> or <code>[/mv who](Command-Reference#who-command)</code>.
 
 The color must be one of these:   
 `AQUA, BLACK, BLUE, DARKAQUA, DARKBLUE, DARKGRAY, DARKGREEN, DARKPURPLE, DARKRED, GOLD, GRAY, GREEN, LIGHTPURPLE, RED, YELLOW, WHITE`
@@ -241,7 +240,7 @@ The color must be one of these:
 The style must be one of these:
 `NORMAL, MAGIC, BOLD, STRIKETHROUGH, UNDERLINE, ITALIC`
 
-![Example of World Aliases With Color](http://i.minus.com/ielLOjTOP.png)
+![Example of world aliases with color](https://user-images.githubusercontent.com/8557785/59570127-01e84880-9059-11e9-853f-acc1a3349ad6.png)
 
 ### Example: Set alias to _<font color="green">FernWorld</font>_ (italic, green)
 
