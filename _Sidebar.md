@@ -32,7 +32,7 @@
     * [Known Issues](Known-Conflicts)
     * [Plugins of Multiverse 2](Plugins-of-Multiverse-2)
 
-###  Multiverse-Portals
+![MV-Portals](https://user-images.githubusercontent.com/8557785/59570829-a96a7880-9063-11e9-90a8-5666facc98b0.png)
   * **Getting Started**
     * [Install](https://github.com/Multiverse/Multiverse-Portals/wiki/Installing-Portals)
     * [Basics](https://github.com/Multiverse/Multiverse-Portals/wiki/Basic-portal-tutorial)
