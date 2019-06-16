@@ -10,7 +10,9 @@ For an English language video tutorial [check here](http://www.youtube.com/watch
 For a Spanish language video tutorial [check here](http://www.youtube.com/watch?v=VJYISGaFuCw) - thanks to LastWishSpain
 
 ## Prerequisites
-There are a few things to verify before installing Multiverse.
+<!--There are a few things to verify before installing Multiverse.-->
+* When running other Multiverse modules (such as Portals, SignPortals, Inventories), ensure they're all on the same version. For example, Multiverse-Portals 4.0.0 should be run with Multiverse-Core.
+
 <!--
 ## Required Prerequisites
 Depending on what build of CraftBukkit you're running, you'll need the matching version of Multiverse. See the table below for  details:
