@@ -45,9 +45,9 @@ The final ProfileEntry string defines the name in the config file itself, not ju
 
 ##I want to get all the groups for a world
 
-Unfinished Wiki, Saving for tomorrow
+_Unfinished Wiki_
 
 ## I want to check a default or my own shareables presence
 
-Unfinished Wiki, Saving for tomorrow
+_Unfinished Wiki_
 
