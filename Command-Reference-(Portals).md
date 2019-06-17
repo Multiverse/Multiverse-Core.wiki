@@ -1,5 +1,9 @@
 # Portals Command Reference
 
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(Portals)]] -> [[Basics|Basics-(Portals)]] -> [[Permissions|Permissions-(Portals)]] -> Command Reference
+</center></h3></td></tr></table>
+
 If you're looking for the [Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 ## <a name="top" href="#wiki-top">•</a>Index
@@ -151,3 +155,7 @@ Instead of teleporting you to a place when you walk into a portal you will see t
 `mvp debug, mvpd, mvpdebug`
 #### Permission:
 `multiverse.portal.debug`
+
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(Portals)]] -> [[Basics|Basics-(Portals)]] -> [[Permissions|Permissions-(Portals)]] -> Command Reference
+</center></h3></td></tr></table>
