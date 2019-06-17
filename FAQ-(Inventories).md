@@ -1,3 +1,5 @@
+# FAQ for Multiverse-Inventories
+
 ## <a name="what" href="#wiki-what">•</a>What is Multiverse-Inventories?
 Multiverse-Inventories is a plugin that allows groups of worlds to have their own set of inventories/stats for each player.  Multiverse-Inventories is a module for Multiverse-Core, which means you MUST be running Multiverse-Core to use Multiverse-Inventories. See the [[Basic Multiverse Inventories Tutorial|Basics-(Inventories)]] for a very brief overview!
 
