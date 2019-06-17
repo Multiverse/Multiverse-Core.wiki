@@ -1,5 +1,9 @@
 # Multiverse Command Reference
 
+<table width="100%"><tr><td><h3><center>
+[[Installation|install]] -> [[Basics]] -> [[Permissions]] -> Command Reference
+</center></h3></td></tr></table>
+
 If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 **Looking for just the permissions?**   
@@ -740,3 +744,6 @@ Takes you to the last bed you slept in.
 Takes you to the last bed you slept in.
 
 [Back to Top](#wiki-top)
+<table width="100%"><tr><td><h3><center>
+[[Installation|install]] -> [[Basics]] -> [[Permissions]] -> Command Reference
+</center></h3></td></tr></table>
