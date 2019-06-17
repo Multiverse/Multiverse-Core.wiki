@@ -1,3 +1,6 @@
+# Multiverse Inventories Config
+
+```none
 # Multiverse-Inventories Settings
 
 # ===[ Multiverse Inventories Config ]===
@@ -27,3 +30,4 @@ shares:
   # You must specify optional shares you wish to use here or they will be ignored.
   # The only built in optional share is "economy"
   use_optionals: []
+```
