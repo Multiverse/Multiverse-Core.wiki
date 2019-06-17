@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Multiverse/Multiverse-Core/master/config/multiverse-square.png" width="100" height="100" title="Multiverse Logo">
+<p align="center"><img src="https://raw.githubusercontent.com/Multiverse/Multiverse-Core/master/config/multiverse-square.png" width="70" height="70" title="Multiverse Logo"></p>
 
   * [Home](Home)
 
