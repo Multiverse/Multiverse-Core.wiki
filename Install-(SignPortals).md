@@ -1,6 +1,6 @@
 # Installation
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics|Basics-(SignPortals)]] -> [[Permissions|Permissions-(SignPortals)]]
+Installation -> [[Permissions|Permissions-(SignPortals)]]
 </center></h3></td></tr></table>
 
 ## Prerequisites
@@ -23,5 +23,5 @@ Place it in your plugins folder like so:
 ## Step 2
 Start your server and make some portal signs!
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics|Basics-(SignPortals)]] -> [[Permissions|Permissions-(SignPortals)]]
+Installation -> [[Permissions|Permissions-(SignPortals)]]
 </center></h3></td></tr></table>
