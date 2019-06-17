@@ -57,22 +57,21 @@
 
 ## Multiverse-Inventories
   * **Getting Started**
-    * [Install](https://github.com/Multiverse/Multiverse-Inventories/wiki/Install-Inventories)
-	* [Basics](https://github.com/Multiverse/Multiverse-Inventories/wiki/Basic-Multiverse-Inventories-Tutorial)
-    * [Permissions](https://github.com/Multiverse/Multiverse-Inventories/wiki/Big-List-O-Permissions)
-	* [Shares List](https://github.com/Multiverse/Multiverse-Inventories/wiki/Big-List-O-Shares)
-    * [Command Reference](https://github.com/Multiverse/Multiverse-Inventories/wiki/Command-reference)
+    * [Install](Install-(Inventories))
+    * [Basics](Basics-(Inventories))
+    * [Permissions](Permissions-(Inventories))
+    * [Shares List](Shares-List-(Inventories))
+    * [Command Reference](Command-Reference-(Inventories))
 
   * **Configuration**
-    * [Config.yml](https://github.com/Multiverse/Multiverse-Inventories/wiki/Config.yml)
+    * [Config.yml](Config.yml-(Inventories))
 
   * **Help**
-    * [FAQ](https://github.com/Multiverse/Multiverse-Inventories/wiki/FAQ)
-	* [Sharing Details](https://github.com/Multiverse/Multiverse-Inventories/wiki/Sharing-Details)
+    * [FAQ](FAQ-(Inventories))
 
   * **Advanced**
-    * [Developer API](https://github.com/Multiverse/Multiverse-Inventories/wiki/Developer-API)
-
+    * [Developer API](Developer-API-(Inventories))
+    * [Sharing Details](Sharing-Details-(Inventories))
 
 
 A great place to get help is from Multiverse's Discord (Click the logo for invite link):
