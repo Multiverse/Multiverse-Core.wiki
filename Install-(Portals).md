@@ -12,7 +12,7 @@ There are a few things to verify before installing [Multiverse-Portals](https://
 
 ## Step 1
 Grab the jar.
-Download the Multiverse-Core JAR from the [release site](http://dev.bukkit.org/projects/multiverse-core/files/) or grab a dev build from [the Multiverse 2 Jenkins](http://ci.onarandombox.com/job/Multiverse-Core/)
+Download the Multiverse-Portals JAR from the [release site](http://dev.bukkit.org/projects/multiverse-portals/files/) or grab a dev build from [the Multiverse 2 Jenkins](http://ci.onarandombox.com/job/Multiverse-Portals/)
 
 There is NO Zip package available. Multiverse-Core (and MV Plugins) will create default configs for you __on the first run__.
 
