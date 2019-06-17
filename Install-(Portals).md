@@ -1,6 +1,6 @@
 # Installation
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]]
+Installation -> [[Basics|Basics-(Portals)]] -> [[Permissions|Permissions-(Portals)]]
 </center></h3></td></tr></table>
 
 For an English language video tutorial [check here](https://www.youtube.com/watch?v=gZuO6CG_5pc) - thanks to Koz4Christ
@@ -25,5 +25,5 @@ Place it in your plugins folder like so:
 ## Step 2
 Start your server and make some portals!
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]]
+Installation -> [[Basics|Basics-(Portals)]] -> [[Permissions|Permissions-(Portals)]]
 </center></h3></td></tr></table>
