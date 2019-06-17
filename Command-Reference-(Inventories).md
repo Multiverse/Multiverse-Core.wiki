@@ -1,4 +1,9 @@
 # Inventories Command Reference
+
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(Inventories)]] -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]]-> Command Reference
+</center></h3></td></tr></table>
+
 ## <a name="top" href="#wiki-top">•</a>Index
 1. [Group Command](#wiki-group)
 1. [Info Command](#wiki-info)
@@ -100,3 +105,7 @@ Reloads config file
 Does exactly what it says.
 
 [Back to Top](#wiki-top)
+
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(Inventories)]] -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]]-> Command Reference
+</center></h3></td></tr></table>
