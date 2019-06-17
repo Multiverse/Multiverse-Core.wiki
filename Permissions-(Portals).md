@@ -2,7 +2,8 @@
 <table width="100%"><tr><td><h3><center>
 [[Installation|Basics-(Portals)]] -> [[Basics|Basics-(Portals)]] -> Permissions
 </center></h3></td></tr></table>
-_NOTE: Are you looking for [[the List of all MV Portals Permissions|Big-list-of-permissions]]?_
+
+_**NOTE:** Are you looking for [[the list of all Multiverse-Portals permissions|Permissions-List-(Portals)]]?_
 
 ## <a name="perm" href="#wiki-perm">•</a>Multiverse Portals Permissions
 Multiverse-Portals allows you to control who can use portals via permissions! When you create a portal, it automatically creates a permission: `multiverse.portal.access.PORTALNAME`. If a player _has_ `multiverse.portal.access.PORTALNAME`, then they can use that portal.
