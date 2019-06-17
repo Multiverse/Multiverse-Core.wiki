@@ -1,4 +1,7 @@
-## Multiverse-Inventories Permissions
+## Inventories Permissions
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(Inventories)]] -> [[Basics|Basics-(Inventories)]] -> Permissions
+</center></h3></td></tr></table>
 
 <a name="command-permissions" href="#command-permissions">•</a> **Command Permissions**  
 [[multiverse.inventories.info|Command-Reference#wiki-info]]  
@@ -18,3 +21,6 @@
 `mvinv.bypass.*` for all groups and worlds
 
 Please note you must "negate" these nodes if you have '*' permissions in your permission manager if you do not want to bypass the features of the plugin.
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(Inventories)]] -> [[Basics|Basics-(Inventories)]] -> Permissions
+</center></h3></td></tr></table>
