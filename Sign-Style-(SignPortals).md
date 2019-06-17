@@ -9,10 +9,10 @@ Place A sign. Type text in the same format as this (make sure [mv] is on the sec
 [[https://github.com/Multiverse/Multiverse-SignPortals/wiki/images/create_sign.png]]
 
 ## Step 3
-If your `[mv]` turns green, your SignPortal is ready to use. If it [[turns red|https://github.com/Multiverse/Multiverse-Core/wiki/Sign-Style-%28SignPortals%29/_edit#invalid-signportal]], re-read step 1 and do that.
+If your `[mv]` turns green, your SignPortal is ready to use. If it [[turns red|#wiki-red]], re-read step 1 and do that.
 [[https://github.com/Multiverse/Multiverse-SignPortals/wiki/images/valid_sign.png]]
 
-# Invalid SignPortal
+# <a name="red" href="#wiki-red">a</a>Invalid SignPortal
 **Did your SignPortal turn RED?**
 
 [[https://github.com/Multiverse/Multiverse-SignPortals/wiki/images/invalid_sign.png]]
