@@ -1,6 +1,6 @@
 # Inventories Basics
 <table width="100%"><tr><td><h3><center>
-[[Installation|Install-(Inventories)]] -> Basics -> [[Permissions|Permissions-(Inventories)]]
+[[Installation|Install-(Inventories)]] -> Basics -> [[Permissions|Permissions-(Inventories)]] -> [[Command Reference|Command-Reference-(Inventories)]]
 </center></h3></td></tr></table>
 
 First, [[Install Multiverse-Inventories|Install-(Inventories)]]!
@@ -10,5 +10,5 @@ Once it is installed and your server is running, find the Multiverse-Inventories
 Please refer to the [[frequently asked questions|FAQ-(Inventories)]] for an understanding of how groups and shares work!
 
 <table width="100%"><tr><td><h3><center>
-[[Installation|Install-(Inventories)]] -> Basics -> [[Permissions|Permissions-(Inventories)]]
+[[Installation|Install-(Inventories)]] -> Basics -> [[Permissions|Permissions-(Inventories)]] -> [[Command Reference|Command-Reference-(Inventories)]]
 </center></h3></td></tr></table>
