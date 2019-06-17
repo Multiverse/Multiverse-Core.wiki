@@ -1,4 +1,4 @@
-# Inventories
+# Inventories Command Reference
 ## <a name="top" href="#wiki-top">•</a>Index
 1. [Group Command](#wiki-group)
 1. [Info Command](#wiki-info)
