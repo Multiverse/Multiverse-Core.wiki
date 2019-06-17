@@ -1,4 +1,4 @@
-## Why are there more than 1 plugin for Multiverse?
+## Why is there more than 1 plugin for Multiverse?
 We decided to break Multiverse up for many reasons, the simplest being for development. It's a lot easier to pin down issues with portals since there's enough code for that to be its own plugin.
 
 ## [Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki)
@@ -28,6 +28,12 @@ __NetherPortals allows you to:__
  * Customize where the NetherPortals in a world go.
  * Auto link worlds that have a specified naming pattern (ex: WORLD and WORLD_nether)
 
-## Multiverse-SignPortals - Coming Soon!
+## [Multiverse-SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki)
+Multiverse-SignPortals gives you the ability to link signs to destinations and link portals to destinations using a sign!
 
-## Multiverse-Layers - Coming Soon!
+__SignPortals allows you to:__
+
+ * Slap a sign on a standard Nether Portal and it [goes where the sign says!](Portal-style)
+ * Place a sign anywhere else and users can [right click to go to the destination!](Sign-style)
+<!--
+## Multiverse-Layers - Coming Soon!-->
