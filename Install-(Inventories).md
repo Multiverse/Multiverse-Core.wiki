@@ -1,6 +1,6 @@
 # Installation
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]]
+Installation -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]] -> [[Command Reference|Command-Reference-(Inventories)]]
 </center></h3></td></tr></table>
 
 For an English language video tutorial [check here](https://www.youtube.com/watch?v=PaUCL_bagXE) - thanks to Koz4Christ
@@ -24,5 +24,5 @@ Place it in your plugins folder like so:
 ## Step 2
 Start your server and enjoy your seperated (and shared) inventories per world!
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]]
+Installation -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]] -> [[Command Reference|Command-Reference-(Inventories)]]
 </center></h3></td></tr></table>
