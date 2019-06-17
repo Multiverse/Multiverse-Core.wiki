@@ -1,5 +1,5 @@
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]]
+[[Installation|Install-(Portals)]] -> Basics -> [[Permissions|Permissions-(Portals)]]
 </center></h3></td></tr></table>
 
 Multiverse-Portals is a complement to Multiverse that is relatively easy to use (like Multiverse-Core). Here is a short outline of how to use Multiverse-Portals to create gateways to your worlds!
@@ -82,5 +82,5 @@ So you're sick of your portal and want it gone? Well, destroying the edge blocks
 And your original portal is destroyed. Note all portals linking to it will now be **broken**!
 
 <table width="100%"><tr><td><h3><center>
-Installation -> [[Basics]] -> [[Permissions]]
+[[Installation|Install-(Portals)]] -> Basics -> [[Permissions|Permissions-(Portals)]]
 </center></h3></td></tr></table>
