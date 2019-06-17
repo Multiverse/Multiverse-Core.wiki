@@ -1,4 +1,4 @@
-![MV](https://raw.githubusercontent.com/Multiverse/Multiverse-Core/master/config/multiverse-square.png)
+![MV](https://raw.githubusercontent.com/Multiverse/Multiverse-Core/master/config/multiverse2-short-small.png)
   * [Home](Home)
 
 ##  Multiverse-Core
