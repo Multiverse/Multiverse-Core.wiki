@@ -75,6 +75,7 @@
   * **Advanced**
     * [Developer API](https://github.com/Multiverse/Multiverse-Inventories/wiki/Developer-API)
 
-[![Multiverse's Discord](https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg) Click here to go to Multiverse's Discord.](https://discord.gg/NZtfKky)
 
-A great place to get help!
+A great place to get help is from Multiverse's Discord (Click logo for invite link):
+
+[![Multiverse's Discord](https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg)](https://discord.gg/NZtfKky)
