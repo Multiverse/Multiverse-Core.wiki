@@ -1,6 +1,6 @@
 # Portal Permissions
 <table width="100%"><tr><td><h3><center>
-[[Installation|Basics-(Portals)]] -> [[Basics|Basics-(Portals)]] -> Permissions
+[[Installation|Install-(Portals)]] -> [[Basics|Basics-(Portals)]] -> Permissions
 </center></h3></td></tr></table>
 
 _**NOTE:** Are you looking for [[the list of all Multiverse-Portals permissions|Permissions-List-(Portals)]]?_
@@ -39,5 +39,5 @@ NOTE: These var names may not be right... Need to double check the names...
 
 `/mvp conf enforceportalaccess false`
 <table width="100%"><tr><td><h3><center>
-[[Installation|Basics-(Portals)]] -> [[Basics|Basics-(Portals)]] -> Permissions
+[[Installation|Install-(Portals)]] -> [[Basics|Basics-(Portals)]] -> Permissions
 </center></h3></td></tr></table>
