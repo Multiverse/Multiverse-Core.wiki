@@ -60,11 +60,12 @@
     * [Install](Install-(Inventories))
     * [Basics](Basics-(Inventories))
     * [Permissions](Permissions-(Inventories))
-    * [Shares List](Shares-List-(Inventories))
+    
     * [Command Reference](Command-Reference-(Inventories))
 
   * **Configuration**
     * [Config.yml](Config.yml-(Inventories))
+    * [Shares List](Shares-List-(Inventories))
 
   * **Help**
     * [FAQ](FAQ-(Inventories))
