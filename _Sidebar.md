@@ -34,14 +34,14 @@
 
 ## Multiverse-Portals
   * **Getting Started**
-    * [Install](https://github.com/Multiverse/Multiverse-Portals/wiki/Installing-Portals)
-    * [Basics](https://github.com/Multiverse/Multiverse-Portals/wiki/Basic-portal-tutorial)
-    * [Permissions](https://github.com/Multiverse/Multiverse-Portals/wiki/Permissions)
-      * [Permissions List](https://github.com/Multiverse/Multiverse-Portals/wiki/Big-list-of-permissions)
-    * [Command Reference](https://github.com/Multiverse/Multiverse-Portals/wiki/Command-Reference)
+    * [Install](Install-(Portals))
+    * [Basics](Basics-(Portals))
+    * [Permissions](Permissions-(Portals))
+      * [Permissions List](Permissions-List-(Portals))
+    * [Command Reference](Command-Reference-(Portals))
 
   * **Configuration**
-    * [Config.yml](https://github.com/Multiverse/Multiverse-Portals/wiki/config.yml)
+    * [Config.yml](config.yml-(Portals))
 
 ## Multiverse-SignPortals
   * **Getting Started**
