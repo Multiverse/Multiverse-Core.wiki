@@ -1,4 +1,4 @@
-#Shares List for Multiverse-Inventories
+# Shares List for Multiverse-Inventories
 
 This is a complete list of everything that is sharable in Multiverse-Inventories.
 
