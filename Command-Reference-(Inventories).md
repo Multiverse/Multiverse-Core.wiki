@@ -1,4 +1,4 @@
-# Inventories Command Reference
+# Command Reference for Multiverse-Inventories
 
 <table width="100%"><tr><td><h3><center>
 [[Installation|Install-(Inventories)]] -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]] -> Command Reference
