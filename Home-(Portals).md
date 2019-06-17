@@ -2,7 +2,7 @@
 
 <p align="center">
 
-## Core | [Portals](Home-(Portals)) | [NetherPortals](Home-(NetherPortals)) | [SignPortals](Home-(SignPortals)) | [Inventories](Home-(Inventories))
+## [Core](Home) |  Portals | [NetherPortals](Home-(NetherPortals)) | [SignPortals](Home-(SignPortals)) | [Inventories](Home-(Inventories))
 
 </p>
 
@@ -10,15 +10,15 @@
 ---
 Need help? Get support on our [Discord](https://discord.gg/NZtfKky).
 
-**Start Here >> [[Tutorial|Basic portal tutorial]] << Start Here**
+**Start Here >> [[Tutorial|Basics-(Portals)]] << Start Here**
 
 ## Basics
  
- * Installing [[Multiverse-Portals|Installing-Portals]]
- * A [[Basic portal tutorial]]
+ * Installing [[Multiverse-Portals|Install-(Portals)]]
+ * A [[Basic portal tutorial|Basics-(Portals)]]
 
 ## Advanced
 
- * A complete [[Command Reference]]
+ * A complete [[Command Reference|Command-Reference-(Portals)]]
  * Find out all the different types of places portals can go: [The Multiverse Destination Guide](https://github.com/Multiverse/Multiverse-Core/wiki/Destinations)
- * Let only some users use specific portals with [[permissions]].
+ * Let only some users use specific portals with [[permissions|Permissions-(Portals)]].
