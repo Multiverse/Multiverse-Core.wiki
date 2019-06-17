@@ -17,7 +17,7 @@ Multiverse will **always** migrate your configs for you if we change the format 
 ---
 
 ## Multiverse 2 Core Sample Config
-```
+```yml
 # This is the base tag. DON'T TOUCH IT.
 multiverse-configuration:
 
