@@ -1,11 +1,11 @@
 # Permissions
 <table width="100%"><tr><td><h3><center>
-[[Installation|install]] -> [[Basics]] -> Permissions
+[[Installation|install]] -> [[Basics]] -> Permissions -> [[Command Reference]]
 </center></h3></td></tr></table>
 
-_NOTE: Are you looking for [[the List of all MV Permissions|Big List O Permissions]]?_
+_NOTE: Are you looking for [[the list of all MV Permissions|Big List O Permissions]]?_
 ## Multiverse Permissions Plugin Support
-Multiverse supports any plugin that adheres to the SuperPerms Bukkit Permissions API. As of now (6/16/2019) the working permission plugins are: [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) and [PermissionsEx](https://dev.bukkit.org/projects/permissionsEx).
+Multiverse supports any plugin that adheres to the SuperPerms Bukkit Permissions API. As of now (6/16/2019) the working permission plugins are [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) and [PermissionsEx](https://dev.bukkit.org/projects/permissionsEx).
 
 ## Multiverse World Permissions
 Multiverse allows you to control who can enter worlds via permissions! When you create a world or import a world into Multiverse-Core, it automatically creates a permission: `multiverse.access.WORLDNAME`. If a player _has_ `multiverse.access.WORLDNAME`, then they can enter that world.
@@ -106,5 +106,5 @@ A lot of people seem to have trouble understanding how the access permissions wo
 ```
 
 <table width="100%"><tr><td><h3><center>
-[[Installation|install]] -> [[Basics]] -> Permissions
+[[Installation|install]] -> [[Basics]] -> Permissions -> [[Command Reference]]
 </center></h3></td></tr></table>
