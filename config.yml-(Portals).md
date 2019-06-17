@@ -13,7 +13,7 @@ XX:XX:XX [INFO] [Multiverse-Core] [Multiverse-Portals] Dumping Portal Values: (v
 This is the current version of your config. If it does not match the version in the example, please [grab an updated version of Multiverse-Portals](http://ci.onarandombox.com/job/Multiverse-Portals).
 
 ## Multiverse 2 Portals Sample Config
-```
+```yml
 # This is the item ID of the wand that you'll use for 
 # portal selections. You can find a list of item IDs 
 # at the minecraft wiki: 
