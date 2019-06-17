@@ -1,7 +1,11 @@
 # Welcome to the Multiverse 2 wiki
 
+<p align="center">
 
-## Core | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki) | [Inventories(β)](https://github.com/Multiverse/Multiverse-Inventories/wiki)
+## Core | [Portals](Home-(Portals)) | [NetherPortals](Home-(NetherPortals)) | [SignPortals](Home-(SignPortals)) | [Inventories](Home-(Inventories))
+
+</p>
+
 ![Multiverse 2 Logo](http://static.onarandombox.com/mv-logo.png)
 ---
 Do you have a question? See if it's answered in the [[FAQ]]! 
