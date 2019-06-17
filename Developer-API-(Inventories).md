@@ -43,7 +43,7 @@ This document outlines the basics of how plugin developers can use multiverse-in
     
 The final ProfileEntry string defines the name in the config file itself, not just internally. The altName(String) function allows you to specify other values in the config file that would equate to the same internal name for the share. 
 
-##I want to get all the groups for a world
+## I want to get all the groups for a world
 
 _Unfinished Wiki_
 
