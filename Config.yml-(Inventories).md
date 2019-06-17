@@ -1,6 +1,6 @@
 # Multiverse Inventories Config
 
-```none
+```yml
 # Multiverse-Inventories Settings
 
 # ===[ Multiverse Inventories Config ]===
