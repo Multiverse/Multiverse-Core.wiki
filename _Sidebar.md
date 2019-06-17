@@ -45,17 +45,15 @@
 
 ## Multiverse-SignPortals
   * **Getting Started**
-    * [Install](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Installing-sign-portals)
-    * [Permissions](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Big-list-o-permissions)
-    * [Command Reference](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Command-reference)
+    * [Install](Install-(SignPortals))
+    * [Permissions](Permissions-(SignPortals))
 
   * **Configuration**
-    * [Portal Style](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Portal-style)
-	* [Sign Style](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Sign-style)
+    * [Portal Style](Portal-style-(SignPortals))
+    * [Sign Style](Sign-style-(SignPortals))
 
   * **Help**
-    * [Invalid SignPortal](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Invalid-signportal)
-	* [Redstone Teleporting](https://github.com/Multiverse/Multiverse-SignPortals/wiki/RedstoneTeleporting)
+    * [Redstone Teleporting](RedstoneTeleporting-(SignPortals))
 
 ## Multiverse-Inventories
   * **Getting Started**
