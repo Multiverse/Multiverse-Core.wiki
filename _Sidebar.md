@@ -60,7 +60,6 @@
     * [Install](Install-(Inventories))
     * [Basics](Basics-(Inventories))
     * [Permissions](Permissions-(Inventories))
-    
     * [Command Reference](Command-Reference-(Inventories))
 
   * **Configuration**
