@@ -1,4 +1,4 @@
-# Portal Basics
+# Inventories Basics
 <table width="100%"><tr><td><h3><center>
 [[Installation|Install-(Inventories)]] -> Basics -> [[Permissions|Permissions-(Inventories)]]
 </center></h3></td></tr></table>
