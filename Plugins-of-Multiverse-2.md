@@ -33,7 +33,7 @@ Multiverse-SignPortals gives you the ability to link signs to destinations and l
 
 __SignPortals allows you to:__
 
- * Slap a sign on a standard Nether Portal and it [goes where the sign says!](Portal-style)
- * Place a sign anywhere else and users can [right click to go to the destination!](Sign-style)
+ * Slap a sign on a standard Nether Portal and it [goes where the sign says!](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Portal-style)
+ * Place a sign anywhere else and users can [right click to go to the destination!](https://github.com/Multiverse/Multiverse-SignPortals/wiki/Sign-style)
 <!--
 ## Multiverse-Layers - Coming Soon!-->
