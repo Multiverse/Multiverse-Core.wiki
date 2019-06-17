@@ -1,3 +1,5 @@
+#Developer API for Multiverse-Inventories
+
 This document outlines the basics of how plugin developers can use multiverse-inventories to both add custom shares to be used by their plugins, as well as how to use multiverse-inventories to check for a default or a share setup by another plugin.
 
 ## I want to add my own custom shareable config entry.
