@@ -1,5 +1,4 @@
 # Portal Basics
-
 <table width="100%"><tr><td><h3><center>
 [[Installation|Install-(Portals)]] -> Basics -> [[Permissions|Permissions-(Portals)]]
 </center></h3></td></tr></table>
@@ -82,7 +81,6 @@ So you're sick of your portal and want it gone? Well, destroying the edge blocks
 `/mvp remove newportal`
 
 And your original portal is destroyed. Note all portals linking to it will now be **broken**!
-
 <table width="100%"><tr><td><h3><center>
 [[Installation|Install-(Portals)]] -> Basics -> [[Permissions|Permissions-(Portals)]]
 </center></h3></td></tr></table>
