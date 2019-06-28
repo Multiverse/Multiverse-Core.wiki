@@ -12,7 +12,7 @@
 
   * **Configuration**
     * [Config.yml](config.yml)
-    * [World Properties](World-properies)
+    * [World Properties](World-properties)
     * [Destinations](Destinations)
     * [Currency](Money)
 
