@@ -1,0 +1,1 @@
+See: https://github.com/Multiverse/Multiverse-Core/wiki/World-properties
