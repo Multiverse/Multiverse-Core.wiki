@@ -8,7 +8,7 @@ This document details how sharing works in Multiverse-Inventories.  If you do no
 * A **Sharable** is a _thing_ (statistics mostly) that remains the same for a player when they move between worlds listed in a **WorldGroup**.  A **Sharable** should really be thought of as that value for purposes of this document.
 * A **Sharable** has two main responsibilities.  It saves the appropriate value from the Minecraft player to a profile file and it loads that value from a profile file to the Minecraft player.  Read about Share Handling below for more details on this.
 * Some **Sharables** are optional (Such as economy) which are _only_ considered if they're added to the optional shares list (Not covered here.)
-* A **Sharable** can be _negative_ which means a group is specifically NOT sharing that **Sharable**.  This can be useful to share "all" and then simply remove a few instead of listing all but those.  Negative **Sharables** are indicated by a negative symbol (-) in front of the name (example: -inventory).  This is not to be confused with a yaml list entry (example: - inventory).
+* A **Sharable** can be _negative_ which means a group is specifically NOT sharing that **Sharable**.  This can be useful to share "all" and then simply remove a few instead of listing all but those.  Negative **Sharables** are indicated by a negative symbol (-) in front of the name (example: `-inventory`).  This is not to be confused with a yaml list entry (example: `- inventory`).
 * A **WorldGroup** has an optional "spawn" setting (setup not covered here) which will cause players in that group to respawn at the world listed in the setting.
 
 ## Share Handling ##
