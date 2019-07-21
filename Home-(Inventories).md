@@ -2,7 +2,7 @@
 
 <p align="center">
 
-## [Core](Home) |  [Portals](Home-(Portals)) | [NetherPortals](Home-NetherPortals) | [SignPortals](Home-(SignPortals)) | Inventories
+## [Core](Home) |  [Portals](Home-(Portals)) | [NetherPortals](Home-(NetherPortals)) | [SignPortals](Home-(SignPortals)) | Inventories
 
 </p>
 
