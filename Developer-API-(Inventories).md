@@ -21,9 +21,9 @@ This document outlines the basics of how plugin developers can use multiverse-in
 
         public class MySharables {
             
-            public static final Sharable<ItemStack[]> MySharable = new Sharable.Builder<ItemStack[].class>("mySharable",ItemStack[].class, new SharableHander<ItemStack[]>() {
+            public static final Sharable<ItemStack[]> MySharable = new Sharable.Builder<ItemStack[]>("mySharable", ItemStack[].class, new SharableHandler<ItemStack[]>() {
                     @Override
-                    public boolean updateProfile(PlayerProfile profile, Player player) {
+                    public void updateProfile(PlayerProfile profile, Player player) {
                         profile.set(MySharable, player.getInventory().getContents());
                     }
                     
