@@ -32,6 +32,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 
 ##### Create Permissions
 <code>[multiverse.core.create](Command-Reference#create-command)</code> - Allows users to create worlds  
+<code>[multiverse.core.clone](Command-Reference#clone-command)</code> - Allows users to copy worlds
 <code>[multiverse.core.import](Command-Reference#import-command)</code> - Allows users to import worlds  
 <code>[multiverse.core.modify](Command-Reference#modify-command)</code> - Allows users to modify worlds  
 <code>[multiverse.core.modify.add](Command-Reference#modify-command-addremove)</code> - Allows users to use the add portion of the modify command  
