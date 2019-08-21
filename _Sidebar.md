@@ -20,7 +20,6 @@
     * [FAQ](FAQ)
     * [How to get help](How-to-get-help)
     * [Troubleshooting](Troubleshooting)
-    * [Fix for Multiverse Spawn](Fix-for-Multiverse-Spawn)
     * [How to upgrade](How-to-upgrade)
 
   * **Advanced**
