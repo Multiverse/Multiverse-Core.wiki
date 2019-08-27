@@ -36,7 +36,6 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
 20. [Gamerule Command](#gamerule-command)
 21. [Environment Command](#environment-command)
 22. [Silent Command](#silent-command)
-23. [Sleep Command - **DISABLED**](#sleep-command)
 
 [↑ Back to Top ↑](#wiki-top)
 
