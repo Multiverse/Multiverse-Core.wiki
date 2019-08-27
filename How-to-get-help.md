@@ -4,7 +4,7 @@ Our [Discord server](https://discord.gg/NZtfKky) is a great place to go for help
 
 1. Rule \#1: **Be Polite and Patient**. Talking with experienced users is a privilege, not a right. If you're rude, ignore advice, a dick, mean or just plain unpleasant, you will be kicked.
 1. We all have lives and when you arrive, __someone may not answer you right away__. Hang around. Someone will help out. 
- - If it has been a while (1 hours+) feel free to ask your question again.
+ - If it has been a while (1 day+) feel free to ask your question again.
  - If no one answers still, it may be best to come back later.
 1. On Discord we like to communicate as quickly as possible to help out as many people as we can. When you enter, **simply ask your question**. No need for "Hi, can anyone help me?"
 1. If you spam the channel you will be kicked. If you do it again, you will be banned. Simple.
