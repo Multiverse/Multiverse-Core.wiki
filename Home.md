@@ -1,10 +1,7 @@
-
-
-Since no admin responded on discord i removed everything i saved a copy in that hastebin i will send the haste bin in discord to before someone removes it
-
--    Discord is J3fftw#5725
--    https://hasteb.in/wuteyuro.md
-- ur side bar https://hasteb.in/bepucuha.md
+Since no admin responded on discord I removed everything and I saved a copy in that hastebin link. I will send the haste bin link in discord too before someone removes it from here.
+- My Discord is J3fftw#5725
+- https://hasteb.in/wuteyuro.md
+- The sidebar that got deleted: https://hasteb.in/bepucuha.md
 
 
 # Welcome to the Multiverse 2 wiki
