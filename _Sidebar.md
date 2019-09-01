@@ -80,3 +80,4 @@ A great place to get help is from Multiverse's Discord (Click the logo for invit
 
 By the way, anybody can edit this github project, I don't know if that is intended :P
 - therbz
+- _lagpc_ [Donate](Paypal.me/j3fftw)
