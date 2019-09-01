@@ -74,6 +74,9 @@
     * [Sharing Details](Sharing-Details-(Inventories))
 
 
-A great place to get help is from Multiverse's Discord (Click the logo for invite link): ree
+A great place to get help is from Multiverse's Discord (Click the logo for invite link):
 
 [![Multiverse's Discord](https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg)](https://discord.gg/NZtfKky)
+
+By the way, anybody can edit this github project, I don't know if that is intended :P
+- therbz
