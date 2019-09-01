@@ -4,7 +4,7 @@ Since no admin responded on discord i removed everything i saved a copy in that 
 
 -    Discord is J3fftw#5725 Donata
 -    https://hasteb.in/wuteyuro.md
-
+- ur side bar https://hasteb.in/bepucuha.md
 
 
 # Welcome to the Multiverse 2 wiki
