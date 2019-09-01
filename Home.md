@@ -3,6 +3,4 @@ Since no admin responded on discord i removed everything i saved a copy in that 
 - https://hasteb.in/wuteyuro.md
 
 
-mv-c's discord (official): https://discord.gg/NZtfKky
-
-therbz is a cutie
+mv-c's discord (official) because it got deleted by the guy above: https://discord.gg/NZtfKky
