@@ -1,5 +1,7 @@
 # Welcome to the Multiverse 2 wiki
 
+TIP: If you're using Linux, disable root login via SSH!
+
 <p align="center">
 
 ## Core | [Portals](Home-(Portals)) | [NetherPortals](Home-(NetherPortals)) | [SignPortals](Home-(SignPortals)) | [Inventories](Home-(Inventories))
