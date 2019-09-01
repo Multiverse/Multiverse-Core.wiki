@@ -2,7 +2,7 @@
 
 Since no admin responded on discord i removed everything i saved a copy in that hastebin i will send the haste bin in discord to before someone removes it
 
--    Discord is J3fftw#5725 Donata
+-    Discord is J3fftw#5725
 -    https://hasteb.in/wuteyuro.md
 - ur side bar https://hasteb.in/bepucuha.md
 
