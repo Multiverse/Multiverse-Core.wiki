@@ -19,7 +19,6 @@
   * **Help**
     * [FAQ](FAQ)
     * [How to get help](How-to-get-help)
-    * [Troubleshooting](Troubleshooting)
     * [How to upgrade](How-to-upgrade)
 
   * **Advanced**
