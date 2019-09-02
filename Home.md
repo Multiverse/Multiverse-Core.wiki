@@ -23,7 +23,7 @@ Do you have a question? See if it's answered in the [[FAQ]]!
 
 ## Intermediate
 
- * Add some more functionality with the [[Plugins of Multiverse 2]]
+ * Add some more functionality with the sub plugins: Portals, NetherPortals, SignPortals,  Inventories
  * Generate some awesome new terrain with a [[Custom Generator Plugins]]
  * Having trouble? Check out the [[known conflicts]]
  * See the default `config.yml` file.
