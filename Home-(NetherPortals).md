@@ -11,8 +11,8 @@
 Need help? Get support on our [Discord](https://discord.gg/NZtfKky).
 
 ## Basics
- * Installing [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Installing-Nether-Portals)
- * The [[simple tutorial|https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Simple-tutorial]]
+ * Installing [[Multiverse-NetherPortals|Install-(NetherPortals)]]
+ * The [[simple tutorial|Basics-(NetherPortals)]]
 
 ## Note
- * It's likely this module will be merged with Multiverse-Core. Not sure when.
+ * It's likely this module will be merged with Multiverse-Core. No ETA; however.
