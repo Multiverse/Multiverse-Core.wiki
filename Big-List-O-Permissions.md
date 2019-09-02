@@ -37,7 +37,7 @@ People have requested this page get made. It may be outdated. See the [[Complete
 <code>[multiverse.core.modify](Command-Reference#modify-command)</code> - Allows users to modify worlds  
 <code>[multiverse.core.modify.add](Command-Reference#modify-command-addremove)</code> - Allows users to use the add portion of the modify command  
 <code>[multiverse.core.modify.clear](Command-Reference#modify-command-clear)</code> - Allows users to use the clear portion of the modify command  
-<code>[multiverse.core.modify.modify](Command-Reference#modify-command-addremove)</code> **FERN: Look at this.**  
+<code>[multiverse.core.modify.modify](Command-Reference#modify-command-addremove)</code>
 <code>[multiverse.core.modify.remove](Command-Reference#modify-command-addremove)</code>  
 <code>[multiverse.core.modify.set](Command-Reference#modify-command-set)</code> - Allows users to use the `set` portion of the modify command 
 <code>[multiverse.core.reload](Command-Reference#reload-command)</code> - Allows users to reload the config files
