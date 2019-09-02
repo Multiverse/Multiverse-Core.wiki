@@ -1,17 +1,22 @@
-The Nether is an important part of Minecraft - without it, players wouldn't get some of the coolest (and rarest) materials in the game, nor the chance to fight zombie pigmen and ghasts. But should Multiverse stop you from using the Nether? **Of course not!** This article explains an easy way of **setting up multiple Nether worlds managed by Multiverse**.
+# Nether Portals Basics
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(NetherPortals)]] -> Basics -> [[Command Reference|Command Reference-(NetherPortals)]]
+</center></h3></td></tr></table>
+<!--(Probably not necessary) The Nether and the end are an important part of Minecraft - without it, players wouldn't get some of the coolest (and rarest) materials in the game, nor the chance to fight zombie pigmen and ghasts. But should Multiverse stop you from using the Nether? **Of course not!** This article explains an easy way of **setting up multiple Nether worlds managed by Multiverse**.
+-->
 
 ## Summary
 
 * Create Nether portals like you would in single-player.
 * Nether portals in world `X` look for a world called `X_nether`, and take you there if it exists.
 * Nether portals in world `X_nether` look for a world called `X`, and take you there if it exists.
-* Redirect Nether portals by "linking" two worlds: `[[/mvnp link X Y|Command-Reference#link]]`.
+* Redirect Nether portals by "linking" two worlds: [`/mvnp link X Y`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-%28NetherPortals%29#link).
 
 ## What you need
 
 Before you begin to use Nether portals, you'll need...
 
-* [[To install Multiverse-NetherPortals|Installing-Nether-Portals]].
+* [[To install Multiverse-NetherPortals|Install-(NetherPortals)]].
 
 ## Getting started
 
@@ -28,7 +33,7 @@ You should see the inside of your obsidian frame light up with purple portal til
 
 ## Behavior
 
-By default, Nether portals behave similarly to how they do in single player: they take you to a Nether world. However, with Multiverse 2.0, there are some added features you can use to make your Nether portals even better; moreover, Multiverse 2.0 makes one Nether per world a reality, instead of having one Nether overall.
+By default, Nether portals behave similarly to how they do in single-player: they take you to a Nether world. However, with Multiverse 2.0, there are some added features you can use to make your Nether portals even better; moreover, Multiverse 2.0 makes one Nether per world a reality, instead of having one Nether overall.
 
 ### Standard
 
@@ -89,3 +94,6 @@ How does this work? Look at the math:
 * For Alice: `dist(Y) = (2 / 1) * 100 = 200`
 * For Bob: `dist(X) = (1 / 2) * 100 = 50`
 
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(NetherPortals)]] -> Basics -> [[Command Reference|Command Reference-(NetherPortals)]]
+</center></h3></td></tr></table>
