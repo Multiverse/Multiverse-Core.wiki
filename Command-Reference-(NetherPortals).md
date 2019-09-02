@@ -1,4 +1,9 @@
-If you're looking for the [Multiverse-core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference) or [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/Command-Reference) Command References, click the links!
+# Nether Portals Command Reference
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(NetherPortals)]] -> [[Basics|Basics-(NetherPortals)]] -> Command Reference
+</center></h3></td></tr></table>
+
+If you're looking for the [Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference) or [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(Portals)) Command References, click the links!
 ## <a name="top"></a>Index
 1. [Introduction](#wiki-intro)
 1. [Link Command](#wiki-link)
@@ -8,7 +13,7 @@ If you're looking for the [Multiverse-core](https://github.com/Multiverse/Multiv
 ## <a name="intro"></a>Introduction
 For a complete reference on how to read this page, please refer to the [Multiverse-Core Command Reference Intro](https://github.com/Multiverse/Multiverse-Core/wiki#intro)
 
-The biggest difference with these commands is the __base__ command will be `/mvnp` rather than `/mv`. This is so you can determine which plugin a command belongs to. `/mvnp` comes from __M__ulti__v__erse-__N__ether__P__ortals. If you want to see the in-game help for only the NetherPortals commands, you can type: [`/mv help mvnp`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-help)
+The biggest difference with these commands is the __base__ command will be `/mvnp` rather than `/mv`. This is so you can determine which plugin a command belongs to. `/mvnp` comes from Multiverse-NetherPortals. If you want to see the in-game help for only the NetherPortals commands, you can type: [`/mv help mvnp`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-help)
 
 ## <a name="link"></a>Link Command
 #### Description:
@@ -30,7 +35,7 @@ Sets the destination world of nether portals in another
 #### Details:
 The link command allows you to basically set the destination of end or nether portals in a certain world.  Before specifying any worlds you must specify if this link is for End portals or Nether portals.  This will set ALL end or nether portals in the `FROM_WORLD` to the `TO_WORLD`. If a `FROM_WORLD` is not specified, the current world is used. The console requires both parameters.
 
-This will **override** the standard [[Multiverse-NetherPortals config]].
+This will **override** the standard [[Multiverse-NetherPortals Config|config.yml-(NetherPortals)]].
 
 [Back to Top](#wiki-top)
 
@@ -92,3 +97,6 @@ If this value is NOT set, for a given world, NetherPortals will first try spawni
 This setup will make all portals in `world` go to `world_nether` and all portals in `world_nether` AND `world_sky` will go to world.
 
 [Back to Top](#wiki-top)
+<table width="100%"><tr><td><h3><center>
+[[Installation|Install-(NetherPortals)]] -> [[Basics|Basics-(NetherPortals)]] -> Command Reference
+</center></h3></td></tr></table>
