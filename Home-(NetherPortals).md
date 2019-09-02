@@ -15,4 +15,4 @@ Need help? Get support on our [Discord](https://discord.gg/NZtfKky).
  * The [[simple tutorial|Basics-(NetherPortals)]]
 
 ## Note
- * It's likely this module will be merged with Multiverse-Core. No ETA; however.
+ * It's likely this module will be merged with Multiverse-Core. No ETA, however.
