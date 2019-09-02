@@ -8,7 +8,7 @@ In order to get the Multiverse source and build a plugin, your system must alrea
 
 <table>
 <tr><th>Software</th><th>Required</th><th>Recommended</th></tr>
-<tr><td><a href="http://java.com/">Java</a></td><td>6.0</td><td>7.0</td></tr>
+<tr><td><a href="http://java.com/">Java</a></td><td>6.0</td><td>8.0</td></tr>
 <tr><td><a href="http://maven.apache.org/">Maven</a></td><td>2.2</td><td>3.0</td></tr>
 <tr><td><a href="http://git-scm.com/">Git</a></td><td>1.6</td><td>1.7</td></tr>
 </table>
