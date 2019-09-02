@@ -49,7 +49,10 @@ clearonremove: false
 # Determines whether vehicles can teleport through portals.
 teleportvehicles: true
 
+#
+framematerials: []
+
 # This just signifies the version number so we can see what version of config you have.
 # NEVER TOUCH THIS VALUE
-version: 2.6
+version: 2.7
 ```
