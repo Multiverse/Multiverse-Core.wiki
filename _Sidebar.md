@@ -83,6 +83,7 @@
   * [Developer API](Developer-API-(Inventories))
   * [Sharing Details](Sharing-Details-(Inventories))
 
+***
 
 A great place to get help is from Multiverse's Discord (Click the logo for invite link):
 
