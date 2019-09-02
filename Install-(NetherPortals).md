@@ -16,4 +16,4 @@ Go.
 
 <table width="100%"><tr><td><h3><center>
 Installation -> [[Basics|Basics-(NetherPortals)]] -> [[Command Reference|Command Reference-(NetherPortals)]]
-</center></h3></td></tr></table>z
+</center></h3></td></tr></table>
