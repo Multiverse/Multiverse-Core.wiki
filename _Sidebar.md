@@ -39,7 +39,7 @@
    * [Command Reference](Command-Reference-(Portals))
 
   **Configuration**
-   * [Config.yml](config.yml-(Portals))
+  * [Config.yml](config.yml-(Portals))
 
 ## Multiverse-NetherPortals
   **Getting Started**
@@ -54,34 +54,34 @@
   * [FAQ](FAQ-(NetherPortals))
 
 ## Multiverse-SignPortals
-  * **Getting Started**
-    * [Install](Install-(SignPortals))
-    * [Permissions](Permissions-(SignPortals))
+  **Getting Started**
+   * [Install](Install-(SignPortals))
+   * [Permissions](Permissions-(SignPortals))
 
-  * **Configuration**
-    * [Portal Style](Portal-style-(SignPortals))
-    * [Sign Style](Sign-style-(SignPortals))
+  **Configuration**
+   * [Portal Style](Portal-style-(SignPortals))
+   * [Sign Style](Sign-style-(SignPortals))
 
-  * **Help**
-    * [Redstone Teleporting](RedstoneTeleporting-(SignPortals))
+  **Help**
+  * [Redstone Teleporting](RedstoneTeleporting-(SignPortals))
 
 ## Multiverse-Inventories
-  * **Getting Started**
-    * [Install](Install-(Inventories))
-    * [Basics](Basics-(Inventories))
-    * [Permissions](Permissions-(Inventories))
-    * [Command Reference](Command-Reference-(Inventories))
+  **Getting Started**
+  * [Install](Install-(Inventories))
+  * [Basics](Basics-(Inventories))
+  * [Permissions](Permissions-(Inventories))
+  * [Command Reference](Command-Reference-(Inventories))
 
-  * **Configuration**
-    * [Config.yml](Config.yml-(Inventories))
-    * [Shares List](Shares-List-(Inventories))
+  **Configuration**
+  * [Config.yml](Config.yml-(Inventories))
+  * [Shares List](Shares-List-(Inventories))
 
-  * **Help**
-    * [FAQ](FAQ-(Inventories))
+  **Help**
+  * [FAQ](FAQ-(Inventories))
 
-  * **Advanced**
-    * [Developer API](Developer-API-(Inventories))
-    * [Sharing Details](Sharing-Details-(Inventories))
+  **Advanced**
+  * [Developer API](Developer-API-(Inventories))
+  * [Sharing Details](Sharing-Details-(Inventories))
 
 
 A great place to get help is from Multiverse's Discord (Click the logo for invite link):
