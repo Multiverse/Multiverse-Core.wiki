@@ -43,6 +43,18 @@
   * **Configuration**
     * [Config.yml](config.yml-(Portals))
 
+## Multiverse-NetherPortals
+  * **Getting Started**
+    * [Install](Install-(NetherPortals))
+    * [Basics](Basics-(NetherPortals))
+    * [Command Reference](Command-Reference-(NetherPortals))
+
+  * **Configuration**
+    * [Config.yml](config.yml-(NetherPortals))
+
+  * **Help**
+    * [FAQ](FAQ-(NetherPortals))
+
 ## Multiverse-SignPortals
   * **Getting Started**
     * [Install](Install-(SignPortals))
