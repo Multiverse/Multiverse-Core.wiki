@@ -6,7 +6,7 @@
   * **Getting Started**
     * [Install](Install)
     * [Basics](Basics)
-    * [Permissions](Permissions)
+    * [Permissions Setup](Permissions)
       * [Permissions List](Big-List-O-Permissions)
     * [Command Reference](Command-Reference)
 
