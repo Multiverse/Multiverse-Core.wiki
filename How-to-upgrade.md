@@ -61,7 +61,7 @@ Start your server! Everything should look good!
 
 ## What's next?
 
-Now that you've successfully migrated to the Multiverse 2 system, you may want to install the [[Plugins of Multiverse 2]] or check out some very cool [[Custom Generator Plugins]].
+Now that you've successfully migrated to the Multiverse 2 system, you may want to install the sub plugins of Multiverse 2 listed below.
 
 ## Why is there more than 1 plugin for Multiverse?
 We decided to break Multiverse up for many reasons, the simplest being for development. It's a lot easier to pin down issues with portals since there's enough code for that to be its own plugin.
