@@ -14,7 +14,7 @@
     * [Config.yml](config.yml)
     * [World Properties](World-properties)
     * [Destinations](Destinations)
-    * [Currency](Money)
+    * [Currency](Currency)
 
   * **Help**
     * [FAQ](FAQ)
