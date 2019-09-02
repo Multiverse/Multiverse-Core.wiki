@@ -19,7 +19,6 @@
   * **Help**
     * [FAQ](FAQ)
     * [How to get help](How-to-get-help)
-    * [How to upgrade](How-to-upgrade)
 
   * **Advanced**
     * [Building](Building)
@@ -29,7 +28,7 @@
     * [How can I help](How-can-I-help)
     * [Submitting a Bug](Submitting-a-Bug)
     * [Known Issues](Known-Conflicts)
-    * [Plugins of Multiverse 2](Plugins-of-Multiverse-2)
+    * [(Old) Guide to update from MV1 to MV2](How-to-upgrade)
 
 ## Multiverse-Portals
   * **Getting Started**
