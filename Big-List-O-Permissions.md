@@ -52,6 +52,7 @@
 ##### Delete Permissions
 <code>[multiverse.core.delete](Command-Reference#delete-command)</code>  
 <code>[multiverse.core.purge](Command-Reference#purge-command)</code>  
+<code>[multiverse.core.regen](Command-Reference#regen-command)</code>  
 <code>[multiverse.core.remove](Command-Reference#remove-command)</code>  
 <code>[multiverse.core.unload](Command-Reference#unload-command)</code>
 
