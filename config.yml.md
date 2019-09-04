@@ -46,6 +46,7 @@ multiverse-configuration:
   teleportintercept: 'true'
 
   # If true, Multiverse will use the firstspawnworld value as the world new players will join.
+  # Set to false if you use another spawn plugin.
   firstspawnoverride: 'true'
 
   # If this is set to true, users will be notified of what permission(s)
