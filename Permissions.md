@@ -54,6 +54,10 @@ Multiverse has the courtesy to show which permission node is needed for a comman
 
     /lp <group/user> <group name or username> permission set multiverse.core.list true
 
+For example:
+
+    /lp group member permission set multiverse.core.list true
+
 will add the permission to your admin group and voila! you have permission to use that command. MV has a lot of commands and permissions, so adding them in a need-to-use basis can sometimes be easier.
 
 ## Setting OP's
