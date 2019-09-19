@@ -33,7 +33,7 @@ Do you have a question? See if it's answered in the [[FAQ]]!
  * A simple [[Big List O Permissions]]
  * A list of all [[World Properties that you can edit|World-Properties]]
  * Various [[Destinations]] you can teleport to
- * [[Charge users|Money]] money or items to enter a world
+ * [[Charge users|Currency]] money or items to enter a world
  * Developer? Just motivated? [[Build|Building]] Multiverse yourself!
 
 ## Related
