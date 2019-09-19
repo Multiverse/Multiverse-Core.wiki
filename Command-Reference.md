@@ -784,10 +784,10 @@ Provides detailed information on what the plugin is doing in console. Helpful fo
 #### Permission:
 `multiverse.core.debug`
 #### Details:
-0 - Off
-1 - 
-2 - 
-3 - All details
+0 - Off   
+1 -    
+2 -    
+3 - All details   
 
 [Back to Top](#wiki-top)
 
@@ -799,13 +799,13 @@ Anchors should be used if you have a place you want to go frequently. Using the 
 #### Usage:
 `/mv anchor NAME [-d]`
 #### Examples:
-`/mv anchor` - Lists the current anchors
-`/mv anchor NAME` - Creates the anchor with the name "NAME"
-`/mv anchor NAME -d` - Deletes the anchor "NAME"
+`/mv anchor` - Lists the current anchors    
+`/mv anchor NAME` - Creates the anchor with the name "NAME"    
+`/mv anchor NAME -d` - Deletes the anchor "NAME"    
 #### Aliases:
 None
 #### Permission:
-`multiverse.teleport.self.a`
+`multiverse.teleport.self.a`    
 `multiverse.teleport.other.a`
 #### Details:
 A destination for frequently used teleports.
