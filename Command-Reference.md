@@ -37,8 +37,8 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
 21. [Gamerule Command](#gamerule-command)
 22. [Environment Command](#environment-command)
 23. [Silent Command](#silent-command)
-24. [Debug Command](#silent-command)
-25. [Anchor Command](#silent-command)
+24. [Debug Command](#debug-command)
+25. [Anchor Command](#anchor-command)
 
 [↑ Back to Top ↑](#wiki-top)
 
