@@ -30,7 +30,7 @@ Do you have a question? See if it's answered in the [[FAQ]]!
 
 ## Advanced
  * A complete [[Command Reference]]
- * A simple [[Big List Of Permissions]]
+ * A simple [[Big List O Permissions]]
  * A list of all [[World Properties that you can edit|World-Properties]]
  * Various [[Destinations]] you can teleport to
  * [[Charge users|Currency]] money or items to enter a world
