@@ -9,7 +9,7 @@ In the meantime, if you want to figure them out for yourselves, here's a list of
 <code>multiverse.portal.access._(PORTALNAME)_</code> - Allows a player to use a portal.<br>
 <code>multiverse.portal.config</code> - Allows you to set global MV portal values.<br>
 <code>[multiverse.portal.create](Command-Reference-(Portals)#create-portal)</code> - Allows a player to create a portal.<br>
-<code>[multiverse.portal.debug](Command-Reference-(Portals)#debug-mode)</code> - Extra information regarding protal use is sent to consule for error checking.<br>
+<code>[multiverse.portal.debug](Command-Reference-(Portals)#debug-mode)</code> - Extra information regarding portal use is sent to consule for error checking.<br>
 <code>multiverse.portal.exempt.\*</code> - Allows a player to use all portals free of charge.<br>
 <code>multiverse.portal.exempt._(PORTALNAME)_</code> - Allows a player to use a portal free of charge.<br>
 <code>multiverse.portal.fill.\*</code> - Allows player to fill all portals with lava/water.<br>
