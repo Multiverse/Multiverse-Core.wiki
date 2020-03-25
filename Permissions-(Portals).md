@@ -32,8 +32,7 @@ Player `fernferret` **has**:
 He will be **denied access** to use *Portal C*.
 
 ## Note 2
-If you would like to **let all of your users use _all portals_ and go to _all worlds_**, use the following commands:   
-NOTE: These var names may not be right... Need to double check the names...
+If you would like to **let all of your users use _all portals_ and go to _all worlds_**, use the following commands:
 
 `/mv conf enforceaccess false`
 
