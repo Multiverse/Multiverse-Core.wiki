@@ -175,6 +175,8 @@ __Source__: https://github.com/PG85/OpenTerrainGenerator
 
 __Discord__: https://discordapp.com/invite/8vGBd2
 
+---
+
 
 ### [OneHundredGenerator](http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/) __[ABANDONED]__
 
