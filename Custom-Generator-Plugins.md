@@ -162,6 +162,20 @@ __bukkit.org Thread__: http://dev.bukkit.org/bukkit-plugins/terrain-control/foru
 
 ---
 
+### [OpenTerrainGenerator](https://www.curseforge.com/minecraft/mc-mods/open-terrain-generator)
+
+__Description__: Based off Terrain Generator. Allows you to customise basically everything.
+
+__Author__: [PG85](https://github.com/PG85)
+
+__Fandom Wiki__: https://openterraingen.fandom.com/wiki/Home
+__Github Wiki__: https://github.com/PG85/OpenTerrainGenerator/wiki
+
+__Source__: https://github.com/PG85/OpenTerrainGenerator
+
+__Discord__: https://discordapp.com/invite/8vGBd2
+
+
 ### [OneHundredGenerator](http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/) __[ABANDONED]__
 
 __Description__: Minecraft 1.0.0 world generator plugin for Bukkit.
