@@ -608,7 +608,7 @@ The modify command lets you set the variables for your Multiverse worlds in game
 * respawnWorld - String
   - This value can either be the Name of a world or the Alias of that world. Space CAN be used.
 * mode/gamemode - String
-  - Sets the mode for all players in a world. Must be `creative` or `survival`
+  - Sets the mode for all players in a world. Must be `creative`, `survival` or `adventure`
 * diff/difficulty - String/Integer
   - Sets the difficulty of a world. You can use string or integers:
   - Possible values are PEACEFUL - 0, EASY - 1, NORMAL - 2, HARD - 3 
