@@ -7,7 +7,7 @@
    * [Install](Install)
    * [Basics](Basics)
    * [Permissions Setup](Permissions)
-     * [Permissions List](Big-List-O-Permissions)
+     * [Permissions List](Big-List-O'-Permissions)
    * [Command Reference](Command-Reference)
 
   **Configuration**
