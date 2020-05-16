@@ -19,8 +19,8 @@ This is the current version of your config. If it does not match the version in 
 # at the minecraft wiki: 
 # http://www.minecraftwiki.net/wiki/Item_id
 # The default is a Wooden Axe
-# IF YOU USE WORLDEDIT, CHANGING THIS WILL HAVE NO EFFECT
-# If worlded is detected, we'll just use their tool.
+# IF YOU USE WORLDEDIT (or FAWE), CHANGING THIS WILL HAVE NO EFFECT
+# If WorldEdit (or FAWE) is detected, we'll just use their tool.
 wand: 271
 
 # There are 2 types of portals, Vanilla style and MV style.
