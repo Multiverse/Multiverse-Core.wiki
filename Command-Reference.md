@@ -35,6 +35,7 @@ If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Mul
     * [Remove](#modify-command-addremove)
     * [Clear](#modify-command-clear)
 21. [Gamerule Command](#gamerule-command)
+21. [Gamerules Command](#gamerules-command)
 22. [Environment Command](#environment-command)
 23. [Silent Command](#silent-command)
 24. [Debug Command](#debug-command)
@@ -730,6 +731,25 @@ All the game rules are case sensitive.
   - Whether the player should keep items in their inventory if they die.
 * mobGriefing - Boolean
   - Whether creepers, endermen, ghasts, and withers should be able to change blocks or zombies, skeletons, and zombie pigmen can pick up items.
+
+[Back to Top](#wiki-top)
+
+---
+
+## Gamerules Command
+#### Description:
+Lists the set gamerules for a given world.
+#### Usage:
+`/mv gamerules [WORLD]`
+#### Aliases:
+`/mv gamerules`
+`/mvgamerules`
+`/mv rules`
+`/mvrules`
+#### Permission:
+`multiverse.core.gamerule.list`
+#### Details:
+Lists all the gamerules with set values for a given world.
 
 [Back to Top](#wiki-top)
 
