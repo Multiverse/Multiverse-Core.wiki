@@ -6,9 +6,9 @@
 ---
 
 ##### Access Permissions
-<code>[multiverse.access.NAME](Permissions#wiki-perm)</code> - Allows users to use the specified world<br>
-<code>[multiverse.exempt.NAME](Permissions#wiki-perm)</code> - Allows users to be exempted from paying for the world<br>
-<code>[mv.bypass.gamemode.NAME](FAQ#wiki-modeenforce)</code> - Allows users to bypass the configured `gamemode` when accessing the world<br>
+<code>[multiverse.access.WORLDNAME](Permissions#wiki-perm)</code> - Allows users to use the specified world<br>
+<code>[multiverse.exempt.WORLDNAME](Permissions#wiki-perm)</code> - Allows users to be exempted from paying for the world<br>
+<code>[mv.bypass.gamemode.GAMEMODE](FAQ#wiki-modeenforce)</code> - Allows users to bypass the configured `gamemode` when accessing the world<br>
 
 ---
 
