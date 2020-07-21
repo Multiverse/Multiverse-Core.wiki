@@ -2,10 +2,10 @@
 
   * [Home](Home)
 
-##  Multiverse-Core
-  **Getting Started**
-   * [Install](Install)
-   * [Basics](Basics)
+##  상명대 마인크래프트 서버
+  **시작하기**
+   * [Install](설치)
+   * [Basics](기초)
    * [Permissions Setup](Permissions)
      * [Permissions List](Big-List-O'-Permissions)
    * [Command Reference](Command-Reference)
