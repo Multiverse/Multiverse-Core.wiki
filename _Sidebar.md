@@ -7,9 +7,8 @@
    * [Install](Install)
    * [Basics](Basics)
    * [Permissions Setup](Permissions)
-   * [Permissions List](Big-List-O'-Permissions)
+     * [Permissions List](Big-List-O'-Permissions)
    * [Command Reference](Command-Reference)
-
   **Configuration**
    * [Config.yml](config.yml)
    * [World Properties](World-properties)
