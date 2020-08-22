@@ -30,7 +30,7 @@
    * [Known Issues](Known-Conflicts)
    * [(Old) Guide to update from MV1 to MV2](How-to-upgrade)
 
-## Multiverse-Portals
+## Multiverse-Portals (Gustav was here)
   **Getting Started**
    * [Install](Install-(Portals))
    * [Basics](Basics-(Portals))
@@ -41,7 +41,7 @@
   **Configuration**
   * [Config.yml](config.yml-(Portals))
 
-## Multiverse-NetherPortals
+## Multiverse-NetherPortals (Gustav was here)
   **Getting Started**
   * [Install](Install-(NetherPortals))
   * [Basics](Basics-(NetherPortals))
@@ -53,7 +53,7 @@
   **Help**
   * [FAQ](FAQ-(NetherPortals))
 
-## Multiverse-SignPortals
+## Multiverse-SignPortals (Gustav was here)
   **Getting Started**
    * [Install](Install-(SignPortals))
    * [Permissions](Permissions-(SignPortals))
@@ -65,7 +65,7 @@
   **Help**
   * [Redstone Teleporting](RedstoneTeleporting-(SignPortals))
 
-## Multiverse-Inventories
+## Multiverse-Inventories (Gustav was here)
   **Getting Started**
   * [Install](Install-(Inventories))
   * [Basics](Basics-(Inventories))
