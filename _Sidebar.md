@@ -2,7 +2,7 @@
 
   * [Home](Home)
 
-##  Multiverse-Core (Gustav was here)
+##  Multiverse-Core
   **Getting Started**
    * [Install](Install)
    * [Basics](Basics)
@@ -30,7 +30,7 @@
    * [Known Issues](Known-Conflicts)
    * [(Old) Guide to update from MV1 to MV2](How-to-upgrade)
 
-## Multiverse-Portals (Gustav was here)
+## Multiverse-Portals
   **Getting Started**
    * [Install](Install-(Portals))
    * [Basics](Basics-(Portals))
@@ -41,7 +41,7 @@
   **Configuration**
   * [Config.yml](config.yml-(Portals))
 
-## Multiverse-NetherPortals (Gustav was here)
+## Multiverse-NetherPortals
   **Getting Started**
   * [Install](Install-(NetherPortals))
   * [Basics](Basics-(NetherPortals))
@@ -53,7 +53,7 @@
   **Help**
   * [FAQ](FAQ-(NetherPortals))
 
-## Multiverse-SignPortals (Gustav was here)
+## Multiverse-SignPortals
   **Getting Started**
    * [Install](Install-(SignPortals))
    * [Permissions](Permissions-(SignPortals))
@@ -65,7 +65,7 @@
   **Help**
   * [Redstone Teleporting](RedstoneTeleporting-(SignPortals))
 
-## Multiverse-Inventories (Gustav was here)
+## Multiverse-Inventories
   **Getting Started**
   * [Install](Install-(Inventories))
   * [Basics](Basics-(Inventories))
