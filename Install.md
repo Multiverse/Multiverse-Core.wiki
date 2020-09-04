@@ -56,7 +56,7 @@ Download the Multiverse-Core JAR from the [release site](http://dev.bukkit.org/p
 
 There is NO Zip package available. Multiverse-Core (and MV Plugins) will create default configs for you __on the first run__.
 
-__*Optional:__ Install the [Multiverse-Portals](http://dev.bukkit.org/projects/multiverse-portals/files/) or [Multiverse-NetherPortals](http://dev.bukkit.org/projects/multiverse-netherportals/files/) plugins!
+__*Optional:__ Install the [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Core/wiki/Install-(Portals)) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-Core/wiki/Install-(NetherPortals)) plugins!
 
 Place it in your plugins folder like so:
 [[/images/install/step1.png]]
