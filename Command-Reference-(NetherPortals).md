@@ -37,6 +37,8 @@ The link command allows you to basically set the destination of end or nether po
 
 This will **override** the standard [[Multiverse-NetherPortals Config|config.yml-(NetherPortals)]].
 
+Another thing to note is that linking a given portal type in a world to itself will disable any of those portals in that world.
+
 [Back to Top](#wiki-top)
 
 ## <a name="unlink"></a>Unlink Command
