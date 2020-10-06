@@ -65,7 +65,7 @@ After that command, Nether or End portals in world `X` will once again lead to w
 
 Linking and unlinking works in both normal and nether worlds - you can leave world `X` pointing to `X_nether`, then link `X_nether` to world `Y`. More complicated configurations like this can literally let your users walk "through hell and into another world."
 
-Another thing to note is that linking a world to itself, will disable whichever portal type is linked in that world.
+Another thing to note is that linking a given portal type in a world to itself will disable any of those portals in that world.
 
 ## World scaling
 
