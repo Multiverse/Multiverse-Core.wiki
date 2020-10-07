@@ -673,7 +673,7 @@ Clears all values from a list property
 #### Usage:
 `/mv modify clear {PROPERTY} [WORLD]`
 #### Examples:
-`/mv modify clear playerwhitelist`   
+`/mv modify clear worldblacklist`   
 `/mv modify clear monsters world_nether`
 #### Aliases:
 `/mvmodify clear ...`   
