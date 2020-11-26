@@ -6,7 +6,7 @@
 
 </p>
 
-![Multiverse 2 Logo](http://static.onarandombox.com/mv-logo.png)
+![Multiverse 2 Logo](https://static.onarandombox.com/mv-logo.png)
 ---
 Do you have a question? See if it's answered in the [[FAQ]]! 
 
