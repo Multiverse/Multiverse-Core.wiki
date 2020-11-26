@@ -6,7 +6,7 @@
 
 </p>
 
-![Multiverse 2 Logo](http://static.onarandombox.com/mv-logo.png)
+![Multiverse 2 Logo](https://static.onarandombox.com/mv-logo.png)
 ---
 Need help? Get support on our [Discord](https://discord.gg/NZtfKky).
 
