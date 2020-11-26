@@ -10,7 +10,7 @@
 ---
 Do you have a question? See if it's answered in the [[FAQ]]! 
 
-### Start Here >> [[Tutorial|install]] << Start Here
+**Start Here >> [[Tutorial|install]] << Start Here**
 
 ## Basics
 
