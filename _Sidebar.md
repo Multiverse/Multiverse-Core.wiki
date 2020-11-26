@@ -25,7 +25,7 @@
    * [Custom Generator Plugins](Custom-Generator-Plugins)
 
   **Other**
-   * [How can I help](https://discord.gg/Jcm6u6w)
+   * [How can I help](How-can-I-help)
    * [Submitting a Bug](Submitting-a-Bug)
    * [Known Issues](Known-Conflicts)
    * [(Old) Guide to update from MV1 to MV2](How-to-upgrade)
