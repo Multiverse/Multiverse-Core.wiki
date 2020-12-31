@@ -248,7 +248,6 @@ Imports an existing world folder.
 `/mv import my_world NORMAL`   
 `/mv import my_hell NETHER`   
 `/mv import my_cloud_world SKYLANDS`   
-`/mv import "My World with spaces in the name" NORMAL`[***](#a-note-about-spaces-in-world-names)   
 `/mv import moon NORMAL -g BukkitFullOfMoon`
 #### Aliases:
 `/mv import ...`   
