@@ -7,6 +7,7 @@ The shares will be listed first with all the possible keywords you may use to in
 ### Individual Shares - These represent ONE "value"
 
 * **inventory_contents** - the contents of a player's inventory NOT including armor.
+* **off_hand** - Item that player is holding on their off-hand. (**shield**)
 * **armor_contents** - the player's armor. (**armor**)
 * **ender_chest** - The contents of a player's Ender Chest.
 * **hit_points** - the player's health. (**health**, **hp**, **hitpoints**)
