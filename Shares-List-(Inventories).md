@@ -38,4 +38,4 @@ The shares will be listed first with all the possible keywords you may use to in
 * **hunger** - includes: food_level, saturation, exhaustion
 * **air** - includes: remaining_air, maximum_air (**breath**)
 * **experience** - includes: xp, total_xp, lvl (**exp**, **level**)
-* **inventory** - includes: inventory_contents, armor_contents (**inv**, **inventories**)
+* **inventory** - includes: inventory_contents, armor_contents, ender_chest, off_hand (**inv**, **inventories**)
