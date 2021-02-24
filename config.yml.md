@@ -54,6 +54,9 @@ multiverse-configuration:
   # they are denied silently.
   displaypermerrors: 'true'
 
+  # If true, MV will attempt to enable Buscript. This may fail on more recent versions of Java.
+  enablebuscript: 'true'
+
   # This is our debug flag. Its value can be 0-3. It can be used to determine permission issues and more. 
   # Otherwise, there's no need to touch this. If not instructed by a wiki page or developer.
   # 0 - Off, no debug messages.
