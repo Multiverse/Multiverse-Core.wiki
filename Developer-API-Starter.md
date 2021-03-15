@@ -89,5 +89,5 @@ We have curated a bunch of common usages for the various multiverse modules:
 * [Multiverse-Portals API Usage](API-Usages-(Portals))
 * [Multiverse-NetherPortals API Usage](API-Usages-(NetherPortals))
 
-#### Questions/Help
+### Questions/Help
 Feel free to join our [discord](https://discord.gg/NZtfKky) or [open a issue](https://github.com/Multiverse/Multiverse-Core/issues/new/choose), people who can help will reply ;)
