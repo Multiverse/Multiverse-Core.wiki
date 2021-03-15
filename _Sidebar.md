@@ -22,6 +22,7 @@
 
   **Advanced**
    * [Building](Building)
+   * [Developer API][Developer-API]
    * [Custom Generator Plugins](Custom-Generator-Plugins)
 
   **Other**
