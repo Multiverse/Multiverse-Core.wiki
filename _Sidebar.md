@@ -25,7 +25,7 @@
 
   **Developers**
    * [Building](Building)
-   * [Developer API](Developer-API)
+   * [Developer API Starter](Developer-API-Starter)
 
   **Other**
    * [Known Issues](Known-Conflicts)
