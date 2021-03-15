@@ -38,6 +38,6 @@ After that operation completes, you should have the complete source tree checked
 
 Once the source is cloned, building is easy. Simply run Maven to fetch all the other dependencies for Multiverse, run the tests, and generate a JAR file with your plugin:
 
-    $ mvn install
+    $ mvn package
 
 The final plugin will be in the `target` folder. Enjoy!
