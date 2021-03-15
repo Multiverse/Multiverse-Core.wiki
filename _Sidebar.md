@@ -54,18 +54,6 @@
   **Help**
   * [FAQ](FAQ-(NetherPortals))
 
-## Multiverse-SignPortals
-  **Getting Started**
-   * [Install](Install-(SignPortals))
-   * [Permissions](Permissions-(SignPortals))
-
-  **Configuration**
-   * [Portal Style](Portal-style-(SignPortals))
-   * [Sign Style](Sign-style-(SignPortals))
-
-  **Help**
-  * [Redstone Teleporting](RedstoneTeleporting-(SignPortals))
-
 ## Multiverse-Inventories
   **Getting Started**
   * [Install](Install-(Inventories))
@@ -83,6 +71,16 @@
   **Advanced**
   * [Developer API](Developer-API-(Inventories))
   * [Sharing Details](Sharing-Details-(Inventories))
+
+## Multiverse-SignPortals
+  **Getting Started**
+   * [Install](Install-(SignPortals))
+   * [Permissions](Permissions-(SignPortals))
+
+  **Configuration**
+   * [Portal Style](Portal-style-(SignPortals))
+   * [Sign Style](Sign-style-(SignPortals))
+   * [Redstone Teleporting](RedstoneTeleporting-(SignPortals))
 
 ***
 
