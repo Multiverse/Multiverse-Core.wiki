@@ -3,8 +3,6 @@ Here you will find a list of __open source__ generator plugins. If there is no s
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
 
-These are listed in _alphabetical_ order.
-
 ---
 
 ## How to use generator plugins with Multiverse
