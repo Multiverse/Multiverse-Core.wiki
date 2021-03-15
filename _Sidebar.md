@@ -78,7 +78,6 @@
 
   **Developers**
   * [API Usages](API-Usages-(Inventories))
-  * [Developer API](Developer-API-(Inventories))
 
 ## Multiverse-SignPortals
   **Getting Started**
