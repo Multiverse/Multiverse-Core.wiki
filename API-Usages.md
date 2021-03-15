@@ -67,12 +67,13 @@ Things to note:
 
 ### Modifying and getting world alias
 World alias allows you to display the world to players with fancy colours and styles.
+<br />
 Setting alias:
 ```java
 creativeWorld.setAlias("&cCreative Wonder");
 ```
 Sending alias to a player.
-```
+```java
 public void tellMeWhereAmI(MultiverseWorld world, Player player) {
     String worldAlias = world.getColoredWorldString();
     player.sendMessage("You are at " + worldAlias);
