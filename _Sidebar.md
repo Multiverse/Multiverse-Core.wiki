@@ -26,6 +26,7 @@
   **Developers**
    * [Building](Building)
    * [Developer API Starter](Developer-API-Starter)
+   * [API Usages](API-Usages)
 
   **Other**
    * [Known Issues](Known-Conflicts)
@@ -42,6 +43,9 @@
   **Configuration**
   * [Config.yml](config.yml-(Portals))
 
+  **Developers**
+  * [API Usages](API-Usages-(Portals))
+
 ## Multiverse-NetherPortals
   **Getting Started**
   * [Install](Install-(NetherPortals))
@@ -53,6 +57,9 @@
 
   **Help**
   * [FAQ](FAQ-(NetherPortals))
+
+  **Developers**
+  * [API Usages](API-Usages-(NetherPortals))
 
 ## Multiverse-Inventories
   **Getting Started**
@@ -66,11 +73,12 @@
   * [Shares List](Shares-List-(Inventories))
 
   **Help**
+  * [Sharing Details](Sharing-Details-(Inventories))
   * [FAQ](FAQ-(Inventories))
 
-  **Advanced**
+  **Developers**
+  * [API Usages](API-Usages-(Inventories))
   * [Developer API](Developer-API-(Inventories))
-  * [Sharing Details](Sharing-Details-(Inventories))
 
 ## Multiverse-SignPortals
   **Getting Started**
