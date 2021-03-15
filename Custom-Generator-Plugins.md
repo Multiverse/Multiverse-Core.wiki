@@ -68,6 +68,21 @@ __Source__: https://github.com/nvx/CleanroomGenerator
 
 ---
 
+### [OpenTerrainGenerator](https://www.curseforge.com/minecraft/mc-mods/open-terrain-generator)
+
+__Description__: Based off Terrain Generator. Allows you to customise basically everything.
+
+__Author__: [PG85](https://github.com/PG85)
+
+__Fandom Wiki__: https://openterraingen.fandom.com/wiki/Home
+__Github Wiki__: https://github.com/PG85/OpenTerrainGenerator/wiki
+
+__Source__: https://github.com/PG85/OpenTerrainGenerator
+
+__Discord__: https://discordapp.com/invite/8vGBd2
+
+---
+
 ### [Banana Image To Map](http://forums.bukkit.org/threads/22623/) __[ABANDONED]__
 
 __Description__: Turn any image into a world! (With custom generator features like stone mushrooms and random torches!)
@@ -189,22 +204,6 @@ __Source__: https://github.com/Wickth/TerrainControl/
 __bukkit.org Thread__: http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/
 
 ---
-
-### [OpenTerrainGenerator](https://www.curseforge.com/minecraft/mc-mods/open-terrain-generator)
-
-__Description__: Based off Terrain Generator. Allows you to customise basically everything.
-
-__Author__: [PG85](https://github.com/PG85)
-
-__Fandom Wiki__: https://openterraingen.fandom.com/wiki/Home
-__Github Wiki__: https://github.com/PG85/OpenTerrainGenerator/wiki
-
-__Source__: https://github.com/PG85/OpenTerrainGenerator
-
-__Discord__: https://discordapp.com/invite/8vGBd2
-
----
-
 
 ### [OneHundredGenerator](http://dev.bukkit.org/bukkit-plugins/onehundredgenerator/) __[ABANDONED]__
 
