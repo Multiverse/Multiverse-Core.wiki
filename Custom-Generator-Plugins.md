@@ -1,5 +1,5 @@
 ## About this page
-Here you will find a list of __open source__ generator plugins. If there is no source, the plugin will not be listed. Github is preferred for code hosting. Do not put JAR downloads here.
+Here you will find a list of __open source__ generator plugins. Do not put JAR downloads here.
 
 You may add your plugin using the BukkitFullOfMoon template, but be warned, if you don't post the source, your entry will be deleted.
 
@@ -53,6 +53,18 @@ __Description__: All in one super lightweight Void World Generator
 __Author__: [xtkq](https://www.spigotmc.org/resources/authors/xtkq.35246/)
 
 __Discord__: https://discord.com/invite/jDbKhu7
+
+---
+
+### [CleanroomGenerator](https://dev.bukkit.org/projects/cleanroomgenerator)
+
+__Description__: Generates a nice flat landscape for building anything you could want!
+
+__Author__: [NVX](https://github.com/NVX)
+
+__Github Wiki__: [Wiki](https://github.com/nvx/CleanroomGenerator/wiki)
+
+__Source__: https://github.com/nvx/CleanroomGenerator
 
 ---
 
@@ -110,7 +122,7 @@ __bukkit.org Thread__: N/A
 
 ---
 
-### [CityWorld](http://dev.bukkit.org/bukkit-plugins/cityworld/)
+### [CityWorld](http://dev.bukkit.org/bukkit-plugins/cityworld/) __[ABANDONED]__
 
 __Description__: A world of cities.
 
@@ -121,20 +133,6 @@ __Github Wiki__: [Wiki](https://github.com/echurchill/CityWorld/wiki) is very em
 __Source__: https://github.com/echurchill/CityWorld
 
 __bukkit.org Thread__: http://dev.bukkit.org/bukkit-plugins/cityworld/
-
----
-
-### [Cleanroom Generator](http://forums.bukkit.org/threads/24791/) __[ABANDONED]__
-
-__Description__: Generates a nice flat landscape for building anything you could want!
-
-__Author__: [NVX](https://github.com/NVX)
-
-__Github Wiki__: [Wiki](https://github.com/nvx/CleanroomGenerator/wiki)
-
-__Source__: https://github.com/nvx/CleanroomGenerator
-
-__bukkit.org Thread__: http://forums.bukkit.org/threads/24791/
 
 ---
 
