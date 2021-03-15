@@ -15,19 +15,19 @@
    * [World Properties](World-properties)
    * [Destinations](Destinations)
    * [Currency](Currency)
+   * [Custom Generator Plugins](Custom-Generator-Plugins)
 
   **Help**
    * [FAQ](FAQ)
+   * [How can I help](How-can-I-help)
    * [How to get help](How-to-get-help)
+   * [Submitting a Bug](Submitting-a-Bug)
 
-  **Advanced**
+  **Developers**
    * [Building](Building)
    * [Developer API](Developer-API)
-   * [Custom Generator Plugins](Custom-Generator-Plugins)
 
   **Other**
-   * [How can I help](How-can-I-help)
-   * [Submitting a Bug](Submitting-a-Bug)
    * [Known Issues](Known-Conflicts)
    * [(Old) Guide to update from MV1 to MV2](How-to-upgrade)
 
