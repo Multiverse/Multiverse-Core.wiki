@@ -1,0 +1,85 @@
+This document outlines the basics of how plugin developers can read and modify Multiverse data to enhance world management on their server.
+
+
+## Adding Multiverse-Core to your project
+All Multiverse modules are hosted on our very own [nexus repository](http://repo.onarandombox.com/content/groups/public).
+
+To replace the placeholders with the various artifactId for Multiverse modules are:
+* Multiverse-Core
+* Multiverse-Inventories
+* Multiverse-Portals
+* Multiverse-NetherPortals
+* Multiverse-SignPortals
+
+As for the version, use the latest release version based on their respective Bukkit site.
+
+#### Maven
+```xml
+<repositories>
+    <repository>
+        <id>OnARandomBox</id>
+        <url>http://repo.onarandombox.com/content/groups/public/</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>com.onarandombox.multiversecore</groupId>
+        <artifactId>Multiverse-[MODULE]</artifactId> <!-- Don't forget to replace this -->
+        <version>[VERSION]</version> <!-- Replace this as well -->
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+#### Gradle
+```
+repositories {
+    maven { url = "http://repo.onarandombox.com/content/groups/public/" }
+}
+
+dependencies {
+    compileOnly 'com.onarandombox.multiversecore:Multiverse-[MODULE]:[VERSION]'
+}
+```
+
+#### Mannual
+If you wish to download the dependency to classpath, you can do the following:
+1. Navigate to https://repo.onarandombox.com/content/groups/public/com/onarandombox/.
+1. Download the Multiverse modules you wish to have.
+1. Select the `Multiverse-[MODULE]-[VERSION].jar`
+
+## Getting the Multiverse plugin instances
+* Multiverse-Core:
+```java
+MultiverseCore core = (MultiverseCore) Bukkit.getServer().getPluginManager().getPlugin("Multiverse-Core");
+```
+
+Multiverse-Inventories
+```java
+MultiverseInventories inventories = (MultiverseCore) Bukkit.getServer().getPluginManager().getPlugin("Multiverse-Inventories");
+```
+
+Multiverse-Portals
+```java
+MultiversePortals portals = (MultiversePortals) Bukkit.getServer().getPluginManager().getPlugin("Multiverse-Portals");
+```
+
+Multiverse-NetherPortals
+```java
+MultiverseNetherPortals netherportals = (MultiverseNetherPortals) Bukkit.getServer().getPluginManager().getPlugin("Multiverse-NetherPortals");
+```
+
+## Useful information
+
+#### Make sure Multiverse is loaded
+To ensure that getting the plugin instance of Multiverse does not result in an NPE, for all the modules you use, you need to add them as [`depend` or `softdepend` in `plugins.yml](https://bukkit.gamepedia.com/Plugin_YAML)`. As example as follows:
+```yaml
+name: FlyPerms
+main: dev.benergy10.flyperms
+authors: benwoo1110
+softdepend: ['Multiverse-Core', 'Multiverse-Inventories']
+```
+It is also possible to listen to [`PluginEnableEvent`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/server/PluginEnableEvent.html) and [`PluginDisableEvent`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/server/PluginDisableEvent.html) to detect when a Multiverse module is enabled/disabled.
+
+#### Next steps
