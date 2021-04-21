@@ -57,7 +57,7 @@ MultiverseCore core = (MultiverseCore) Bukkit.getServer().getPluginManager().get
 
 Multiverse-Inventories
 ```java
-MultiverseInventories inventories = (MultiverseCore) Bukkit.getServer().getPluginManager().getPlugin("Multiverse-Inventories");
+MultiverseInventories inventories = (MultiverseInventories) Bukkit.getServer().getPluginManager().getPlugin("Multiverse-Inventories");
 ```
 
 Multiverse-Portals
