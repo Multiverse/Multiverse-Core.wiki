@@ -14,7 +14,7 @@ Anchors can be created using `/mv anchor <name>` for example `/mv anchor info`
 
 Anchors can be teleported to using `/mvtp a:<Anchor Name>` for example `/mvtp a:info` for the one we just made
 
-![`/mvtp a:info` command](https://i.imgur.com/Xq1qPtG.png)
+![`/mvtp a:info` command](https://i.imgur.com/n1VZJPF.png)
 
 ## Removing Anchors
 
