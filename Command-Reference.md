@@ -352,6 +352,10 @@ Even if you have the `multiverse.teleport.other.w` permission, you can only tele
 
 Please see the [FAQ](FAQ#wiki-tp-perms) for why this change was made (Old permissions were simply `multiverse.core.tp.[self|other]`!
 
+#### Destinations:
+
+`/mvtp` can be used with Destinations as seen in [Destinations](https://github.com/Multiverse/Multiverse-Core/wiki/Destinations)
+
 [Back to Top](#wiki-top)
 
 ---
