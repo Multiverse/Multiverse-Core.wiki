@@ -3,7 +3,7 @@
 [[Installation|Install-(NetherPortals)]] -> [[Basics|Basics-(NetherPortals)]] -> Command Reference
 </center></h3></td></tr></table>
 
-If you're looking for the [Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference) or [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(Portals)) Command References, click the links!
+If you're looking for the [Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference), [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(Portals)) or [Multiverse-Inventories](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(Inventories)) Command References, click the links!
 ## <a name="top"></a>Index
 1. [Introduction](#wiki-intro)
 1. [Link Command](#wiki-link)
