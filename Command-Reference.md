@@ -4,7 +4,7 @@
 [[Installation|install]] -> [[Basics]] -> [[Permissions]] -> Command Reference
 </center></h3></td></tr></table>
 
-If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Portals/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
+If you're looking for the [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(Portals)), [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(NetherPortals)) or [Multiverse-Inventories](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(Inventories)) Command References, click the links!
 
 **Looking for just the permissions?**   
 [Click here to go the Big List O' Permissions!](Big-List-O'-Permissions)
