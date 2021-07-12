@@ -4,6 +4,7 @@
 [[Installation|Install-(Inventories)]] -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]] -> Command Reference
 </center></h3></td></tr></table>
 
+If you're looking for the [Multiverse-Core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference), [Multiverse-Portals](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(Portals)) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference-(NetherPortals)) Command References, click the links!
 ## <a name="top" href="#wiki-top">•</a>Index
 1. [Group Command](#wiki-group)
 1. [Info Command](#wiki-info)
