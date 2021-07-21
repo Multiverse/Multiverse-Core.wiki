@@ -15,6 +15,7 @@
    * [Currency](Currency)
    * [Custom Generator Plugins](Custom-Generator-Plugins)
    * [Anchor Tutorial](Anchor-Tutorial)
+   * [Placeholders](Placeholders)
 
   **Help**
    * [FAQ](FAQ)
