@@ -46,7 +46,7 @@ __Author__: [Dann](https://www.spigotmc.org/resources/authors/the3rdnumber.3606/
 
 ---
 
-### [VoidGenerator](https://www.spigotmc.org/resources/voidgenerator.25391/)
+### [VoidGen](https://www.spigotmc.org/resources/voidgenerator.25391/)
 
 __Description__: All in one super lightweight Void World Generator
 
