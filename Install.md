@@ -46,7 +46,7 @@ We highly recommend a permissions plugin. You can use any plugin that implements
  - [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/)
  - [Privileges](http://dev.bukkit.org/server-mods/privileges/)
 -->
- - [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)
+ - [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) (recommended)
  - [PermissionsEx](https://dev.bukkit.org/projects/permissionsEx)
 
 This guide (on the right) will take you through setting up permissions, but if you want to go there now, [click here](permissions).
