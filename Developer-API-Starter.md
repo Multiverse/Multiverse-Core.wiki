@@ -89,5 +89,9 @@ We have curated a bunch of common usages for the various multiverse modules:
 * [Multiverse-Portals API Usage](API-Usages-(Portals))
 * [Multiverse-NetherPortals API Usage](API-Usages-(NetherPortals))
 
+### Plugins that uses MV's API
+* https://github.com/benwoo1110/Multiverse-CommandDestination
+* https://github.com/benwoo1110/Multiverse-Patches
+
 ### Questions/Help
-Feel free to join our [discord](https://discord.gg/NZtfKky) or [open a issue](https://github.com/Multiverse/Multiverse-Core/issues/new/choose), people who can help will reply ;)
+Feel free to join our [discord](https://discord.gg/NZtfKky) or [open an issue](https://github.com/Multiverse/Multiverse-Core/issues/new/choose), people who can help will reply ;)
