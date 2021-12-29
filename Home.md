@@ -1,6 +1,6 @@
 # Welcome to the Multiverse 2 wiki
 
-<p align="center">
+<p align="center"> 
 
 ## Core | [Portals](Home-(Portals)) | [NetherPortals](Home-(NetherPortals)) | [SignPortals](Home-(SignPortals)) | [Inventories](Home-(Inventories))
 
