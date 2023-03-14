@@ -51,7 +51,7 @@ To go to a world: `/mvp create newportal w:world:se`
 To go to a world with coordinates: `/mvp create newportal e:world:23,43,1`  
 To go to another portal: `/mvp create newportal p:otherportal`
 
-These are just a __few__ examples. Please see the [[Create Command|Command-Reference#wiki-create]] for more details.
+These are just a __few__ examples. Please see the [[Create Command|Command-Reference-(Portals)#create]] for more details.
 
 After you type one of these you should receive a message:
 
