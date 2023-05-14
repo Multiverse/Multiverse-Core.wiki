@@ -43,6 +43,17 @@ dependencies {
 }
 ```
 
+### Gradle (Kotlin DSL)
+```kotlin
+repositories {
+    maven("https://repo.onarandombox.com/content/groups/public/")
+}
+
+dependencies {
+    compileOnly("com.onarandombox.multiverse[MODULE]:multiverse-[MODULE]:[VERSION]")
+}
+```
+
 ### Manual
 If you wish to download the dependency to classpath, you can do the following:
 1. Navigate to https://repo.onarandombox.com/content/groups/public/com/onarandombox/.
