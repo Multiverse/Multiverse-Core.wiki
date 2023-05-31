@@ -4,12 +4,12 @@ This document outlines the basics of how plugin developers can read and modify M
 ## Adding Multiverse-Core to your project
 All Multiverse modules are hosted on our very own [nexus repository](https://repo.onarandombox.com/content/groups/public).
 
-To replace the placeholders with the various artifactId for Multiverse modules are:
-* Multiverse-Core
-* Multiverse-Inventories
-* Multiverse-Portals
-* Multiverse-NetherPortals
-* Multiverse-SignPortals
+Replace the [MODULE] placeholders with the various Multiverse modules:
+* Core
+* Inventories
+* Portals
+* NetherPortals
+* SignPortals
 
 As for the version, use the latest release version based on their respective Bukkit site.
 
@@ -25,8 +25,20 @@ As for the version, use the latest release version based on their respective Buk
 <dependencies>
     <dependency>
         <groupId>com.onarandombox.multiverse[MODULE]</groupId> <!-- Don't forget to replace this -->
-        <artifactId>multiverse-[MODULE]</artifactId> <!-- Replace this as well -->
+        <artifactId>Multiverse-[MODULE]</artifactId> <!-- Replace this as well -->
         <version>[VERSION]</version> <!-- This too -->
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+Example
+```xml
+<dependencies>
+    <dependency>
+        <groupId>com.onarandombox.multiversecore</groupId>
+        <artifactId>Multiverse-Core</artifactId>
+        <version>4.3.1</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
