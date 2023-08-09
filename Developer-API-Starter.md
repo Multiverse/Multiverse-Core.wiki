@@ -51,7 +51,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.onarandombox.multiverse[MODULE]:multiverse-[MODULE]:[VERSION]'
+    compileOnly 'com.onarandombox.multiverse[MODULE]:Multiverse-[MODULE]:[VERSION]'
 }
 ```
 
@@ -62,7 +62,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.onarandombox.multiverse[MODULE]:multiverse-[MODULE]:[VERSION]")
+    compileOnly("com.onarandombox.multiverse[MODULE]:Multiverse-[MODULE]:[VERSION]")
 }
 ```
 
