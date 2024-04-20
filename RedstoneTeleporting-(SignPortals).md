@@ -15,7 +15,7 @@ then the option for **what** to teleport:
 * ALL - all living entities
 Followed by a ```:```, then a number representing the "radius" of the cuboid (The length/width/height of the cuboid will be double the radius).
 
-Optionall, follow the raidus with another ```:```,
+Optional, follow the raidus with another `:`,
 then the option for the direction of the cuboid:
 * UP - cuboid above the sign, including the sign's y-level as the base
 * DOWN - cuboid below the sign, including the sign's y-level as the top
@@ -26,7 +26,7 @@ then the option for the direction of the cuboid:
 
 (Not entering this optional part will cause the cuboid to be centered on the sign)
 
-Finally, end the line with a ```]```
+Finally, end the line with a `]`
 
 Examples:
 ```
