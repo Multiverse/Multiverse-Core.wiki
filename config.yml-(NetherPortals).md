@@ -3,17 +3,17 @@ Here is the default config that ships with MV-NetherPortals. Note the version nu
 
 ## Multiverse 2 Portals Sample Config
 ```yaml
-# Allows custom prefix/suffix for auto-nether detection.
-netherportals:
-    name:
-        prefix: null
-        suffix: _nether
-
-# Don't touch this. Use /mvnp link ?
-# instead.
+bounceback: true
+teleport_entities: true
+send_no_destination_message: true
+send_disabled_portal_message: true
+portal-auto-link-when:
+  nether:
+    prefix: ''
+    suffix: _nether
+  end:
+    prefix: ''
+    suffix: _the_end
 worlds: {}
 
-# If set to true, players will be bounced back when they try 
-# to enter a portal where the destination does not exist
-bounceback: true
 ```
