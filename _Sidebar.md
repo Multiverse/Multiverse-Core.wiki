@@ -3,7 +3,7 @@
 ##  Multiverse-Core
   **Getting Started**
    * [Install](Install)
-   * [Basics](Basics)
+   * [Basics](Basics)d
    * [Permissions Setup](Permissions)
      * [Permissions List](Big-List-O'-Permissions)
    * [Command Reference](Command-Reference)
