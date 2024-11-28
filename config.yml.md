@@ -98,7 +98,7 @@ multiverse-configuration:
   # offered by Multiverse-NetherPortals.
   portalsearchradius: '128'
 
-  # If true, purge with be automatic. 
+  # If true, purge will be automatic. 
   autopurge: 'true'
 
   # If true, the donation link shown in the console will no longer show on startup.
