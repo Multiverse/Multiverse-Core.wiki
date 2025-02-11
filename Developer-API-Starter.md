@@ -65,7 +65,16 @@ dependencies {
     compileOnly("com.onarandombox.multiverse[MODULE]:Multiverse-[MODULE]:[VERSION]")
 }
 ```
+Example
+```kotlin
+repositories {
+    maven("https://repo.onarandombox.com/content/groups/public/")
+}
 
+dependencies {
+    compileOnly("com.onarandombox.multiversecore:multiverse-core:4.3.14")
+}
+```
 ### Manual
 If you wish to download the dependency to classpath, you can do the following:
 1. Navigate to https://repo.onarandombox.com/content/groups/public/com/onarandombox/.
