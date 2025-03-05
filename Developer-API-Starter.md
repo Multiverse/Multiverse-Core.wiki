@@ -2,7 +2,7 @@ This document outlines the basics of how plugin developers can read and modify M
 
 
 ## Adding Multiverse-Core to your project
-All Multiverse modules are hosted on our very own [nexus repository](https://repo.onarandombox.com/content/groups/public).
+All Multiverse modules are hosted on our very own [nexus repository](https://repo.onarandombox.com/).
 
 Replace the [MODULE] placeholders with the various Multiverse modules:
 * Core
