@@ -25,8 +25,8 @@ As for the version, use the latest release version based on their respective Buk
 <dependencies>
     <dependency>
         <groupId>com.onarandombox.multiverse[MODULE]</groupId> <!-- Don't forget to replace this -->
-        <artifactId>Multiverse-[MODULE]</artifactId> <!-- Replace this as well -->
-        <version>[VERSION]</version> <!-- This too -->
+        <artifactId>multiverse-[module]</artifactId> <!-- Replace this as well -->
+        <version>[version]</version> <!-- This too -->
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -37,8 +37,8 @@ Example
 <dependencies>
     <dependency>
         <groupId>com.onarandombox.multiversecore</groupId>
-        <artifactId>Multiverse-Core</artifactId>
-        <version>4.3.1</version>
+        <artifactId>multiverse-core</artifactId>
+        <version>4.3.14</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -51,7 +51,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.onarandombox.multiverse[MODULE]:Multiverse-[MODULE]:[VERSION]'
+    compileOnly 'com.onarandombox.multiverse[module]:multiverse-[module]:[version]'
 }
 ```
 
@@ -62,7 +62,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.onarandombox.multiverse[MODULE]:Multiverse-[MODULE]:[VERSION]")
+    compileOnly("com.onarandombox.multiverse[module]:multiverse-[module]:[version]")
 }
 ```
 Example
