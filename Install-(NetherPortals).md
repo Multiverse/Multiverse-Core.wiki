@@ -1,4 +1,8 @@
 # Installation
+
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org/netherportals/
+
 <table width="100%"><tr><td><h3><center>
 Installation -> [[Basics|Basics-(NetherPortals)]] -> [[Command Reference|Command Reference-(NetherPortals)]]
 </center></h3></td></tr></table>
