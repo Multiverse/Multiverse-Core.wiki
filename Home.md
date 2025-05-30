@@ -1,5 +1,8 @@
 # Welcome to the Multiverse 2 wiki
 
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 <p align="center"> 
 
 ## Core | [Portals](Home-(Portals)) | [NetherPortals](Home-(NetherPortals)) | [SignPortals](Home-(SignPortals)) | [Inventories](Home-(Inventories))
