@@ -1,4 +1,8 @@
 # Installation
+
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org/core/fundamentals/installation/
+
 <table width="100%"><tr><td><h3><center>
 Installation -> [[Basics]] -> [[Permissions]] -> [[Command Reference]]
 </center></h3></td></tr></table>
