@@ -1,4 +1,8 @@
 # Installation
+
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org/inventories/
+
 <table width="100%"><tr><td><h3><center>
 Installation -> [[Basics|Basics-(Inventories)]] -> [[Permissions|Permissions-(Inventories)]] -> [[Command Reference|Command-Reference-(Inventories)]]
 </center></h3></td></tr></table>
