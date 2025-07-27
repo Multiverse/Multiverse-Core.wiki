@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 ## Multiverse Portals Config
 Here is the default config that ships with MV-Portals. Note the version number at the bottom. We will (try to) update this page with newer configs when they ship.
 
