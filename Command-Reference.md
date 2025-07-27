@@ -1,4 +1,10 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 # Multiverse Command Reference
+
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
 
 <table width="100%"><tr><td><h3><center>
 [[Installation|install]] -> [[Basics]] -> [[Permissions]] -> Command Reference
