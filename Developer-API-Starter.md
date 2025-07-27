@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 This document outlines the basics of how plugin developers can read and modify Multiverse data to enhance world management on their server.
 
 
