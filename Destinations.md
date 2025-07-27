@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 ## Destination Types:
 
  * [[World|Destinations#world-destinations]]
