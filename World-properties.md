@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 Here are the various properties of worlds that can be set in `worlds.yml`. __Normally you should not have to edit this__, but if you are an advanced user, you may. This is a typical plugin configuration file and follows the same syntax. __All of these settings can be changed from in-game__ using [[Modify Command|Command-Reference#wiki-modify-command]]
 
 ## Index
