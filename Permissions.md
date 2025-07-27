@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 # Permissions
 <table width="100%"><tr><td><h3><center>
 [[Installation|install]] -> [[Basics]] -> Permissions -> [[Command Reference]]
