@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 # Portal Basics
 <table width="100%"><tr><td><h3><center>
 [[Installation|Install-(Portals)]] -> Basics -> [[Permissions|Permissions-(Portals)]] -> [[Command Reference|Command-Reference-(Portals)]]
