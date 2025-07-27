@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 # FAQ for Multiverse-Inventories
 
 ## <a name="what" href="#wiki-what">•</a>What is Multiverse-Inventories?
