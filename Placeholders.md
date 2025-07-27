@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> The WIKI is now moved to https://mvplugins.org
+
 # Placeholders
 ### this is not offically supported by Multiverse
 
